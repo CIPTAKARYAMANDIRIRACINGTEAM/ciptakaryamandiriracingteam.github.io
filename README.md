@@ -19,3 +19,6 @@ node --check script.js
 ```
 
 Open http://localhost:8000, verify mobile/desktop layout, product filtering, cart quantities, removal, reload persistence, WhatsApp message preview and navigation. Confirm the published WhatsApp number belongs to CKMRT before using the shop. No automated payment or backend is configured.
+
+## Regression suite
+Run `python -m pip install playwright`, `python -m playwright install chromium`, and `python scripts/test_browser.py`. The browser suite intercepts WhatsApp navigation; no real messages are sent. Automated tests are not a substitute for checking the actual contact number and final deployment.

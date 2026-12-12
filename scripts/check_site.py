@@ -1,32 +1,55 @@
 from pathlib import Path
 from html.parser import HTMLParser
 from urllib.parse import urlsplit, unquote
+import json, re
 root = Path(__file__).resolve().parents[1]
 class Page(HTMLParser):
     def __init__(self, path):
         super().__init__(convert_charrefs=True)
-        self.path, self.ids, self.links = path, set(), []
+        self.path, self.ids, self.links, self.adds = path, set(), [], []
+        self.headings = 0
         self.feed(path.read_text(encoding="utf-8"))
     def handle_starttag(self, tag, attrs):
         a = dict(attrs)
         if "id" in a:
             assert a["id"] not in self.ids, (self.path, a["id"])
             self.ids.add(a["id"])
+        if tag == "h1":
+            self.headings += 1
+        if tag == "img":
+            assert a.get("alt"), (self.path, "missing alt")
+        if "data-add" in a:
+            self.adds.append(a["data-add"])
         for attr in ("href", "src"):
             if attr in a:
                 self.links.append(a[attr])
 pages = {p.resolve(): Page(p) for p in root.glob("*.html")}
+assert len(pages) == 8
+refs, checks = set(), 0
 for path, page in pages.items():
     content = path.read_text(encoding="utf-8").lower()
     assert "ghs41" in content
     assert "bmc" not in content and "rahmatech" not in content
-    assert 'name="viewport"' in content
+    assert 'name="viewport"' in content and '<html lang="id">' in content
+    assert page.headings == 1, path
     for link in page.links:
         u = urlsplit(link)
         if u.scheme or u.netloc:
+            assert u.scheme == "https", (path, link)
             continue
         dest = ((root if u.path.startswith("/") else path.parent) / unquote(u.path.lstrip("/"))).resolve() if u.path else path
         assert dest.is_file(), (path, link)
         if u.fragment and dest in pages:
             assert unquote(u.fragment) in pages[dest].ids, (path, link)
-print(f"PASS: {len(pages)} pages, unique IDs, local assets/links/anchors, partner branding")
+        if root / "img" in dest.parents:
+            refs.add(dest)
+        checks += 1
+assert {p.resolve() for p in (root / "img").rglob("*") if p.is_file()} == refs, "unused historical media"
+assert len(refs) == 20
+assert not (root / "relasi.css").exists()
+script = (root / "script.js").read_text(encoding="utf-8")
+products = json.loads(re.search(r"const products=(\[.*?\]);", script).group(1))
+shop = pages[root / "product.html"]
+assert set(shop.adds) == {p["id"] for p in products}
+assert len(shop.adds) == 4
+print(f"PASS: {len(pages)} pages, {checks} local links, 20 approved archive images, 4 catalog items, unique IDs and current partner branding")

@@ -1,0 +1,108 @@
+"""Run locally against the static site, without sending real WhatsApp messages."""
+from contextlib import contextmanager
+from http.server import ThreadingHTTPServer, SimpleHTTPRequestHandler
+from threading import Thread
+from pathlib import Path
+from functools import partial
+from urllib.parse import urlparse, parse_qs
+from playwright.sync_api import sync_playwright, expect
+ROOT = Path(__file__).resolve().parents[1]
+@contextmanager
+def server():
+    http = ThreadingHTTPServer(("127.0.0.1", 0), partial(SimpleHTTPRequestHandler, directory=str(ROOT)))
+    thread = Thread(target=http.serve_forever, daemon=True)
+    thread.start()
+    try:
+        yield f"http://127.0.0.1:{http.server_port}"
+    finally:
+        http.shutdown()
+        http.server_close()
+
+def run(base, browser):
+    errors = []
+    for width in (320, 390, 768, 1440):
+        ctx = browser.new_context(viewport={"width": width, "height": 900})
+        page = ctx.new_page()
+        page.on("pageerror", lambda err: errors.append(str(err)))
+        for path in ("/", "/about.html", "/product.html", "/contact.html", "/New%20product2.html", "/New%20product3.html", "/productDetail.html", "/404.html"):
+            response = page.goto(base + path)
+            assert response.status == 200, path
+            expect(page.locator("h1")).to_have_count(1)
+            assert page.evaluate("document.documentElement.scrollWidth <= innerWidth + 1"), (width, path)
+            assert page.get_by_text("GHS41", exact=True).count() >= 1, path
+            assert not page.locator('img[src*="wawang"],img[src*="banner"],video').count()
+            page.locator("img").evaluate_all("(imgs) => imgs.forEach(i => i.loading = 'eager')")
+            page.wait_for_function("Array.from(document.images).every(i => i.complete && i.naturalWidth > 0)")
+        ctx.close()
+    ctx = browser.new_context()
+    page = ctx.new_page()
+    page.on("pageerror", lambda err: errors.append(str(err)))
+    requests = []
+    def intercept(route):
+        requests.append(route.request.url)
+        route.fulfill(status=200, content_type="text/plain", body="WhatsApp preview intercepted")
+    ctx.route("https://wa.me/**", intercept)
+    page.goto(base + "/product.html")
+    expect(page.locator("[data-checkout]")).to_be_disabled()
+    page.locator("#filter").fill("wire")
+    expect(page.locator("[data-products] .card:visible")).to_have_count(2)
+    page.locator("#filter").fill("nothing")
+    expect(page.locator("[data-products] .card:visible")).to_have_count(0)
+    page.locator("#filter").fill("")
+    expect(page.locator("[data-products] .card:visible")).to_have_count(4)
+    page.locator('[data-add="power-x"]').click()
+    page.locator('[data-add="smart-x"]').click()
+    expect(page.locator("[data-total]")).to_contain_text("Rp750.000")
+    expect(page.locator("[data-total]")).to_contain_text("by request")
+    qty = page.get_by_role("spinbutton", name="Jumlah POWER X")
+    qty.fill("3")
+    qty.press("Tab")
+    expect(page.locator("[data-total]")).to_contain_text("Rp2.250.000")
+    qty.fill("100")
+    qty.press("Tab")
+    expect(qty).to_have_value("3")
+    page.reload()
+    expect(page.get_by_role("spinbutton", name="Jumlah POWER X")).to_have_value("3")
+    expect(page.locator("[data-cart-count]")).to_have_text("(4)")
+    page.get_by_role("button", name="Hapus SMART X").click()
+    expect(page.locator("[data-cart-count]")).to_have_text("(3)")
+    page.locator("#customer").fill("   ")
+    page.locator("#motor").fill("CBR250RR 2017")
+    page.locator("[data-checkout]").click()
+    assert not requests
+    expect(page.locator("#customer")).to_have_js_property("validationMessage", "Isian tidak boleh kosong.")
+    page.locator("#customer").fill("Uji & QA")
+    page.locator("#note").fill("Tes + encoding")
+    page.locator("[data-checkout]").click()
+    page.wait_for_url("https://wa.me/**")
+    message = parse_qs(urlparse(requests[-1]).query)["text"][0]
+    assert "Uji & QA" in message and "POWER X x 3" in message and "Tes + encoding" in message
+    page.goto(base + "/product.html")
+    page.locator("[data-clear]").click()
+    expect(page.locator("[data-checkout]")).to_be_disabled()
+    page.evaluate("localStorage.setItem('ckmrt-cart-v1','{\"power-x\":999,\"evil\":2,\"wire-x\":2}')")
+    page.reload()
+    expect(page.locator("[data-cart-count]")).to_have_text("(2)")
+    expect(page.get_by_role("spinbutton")).to_have_count(1)
+    page.goto(base + "/contact.html")
+    page.locator("#nama").fill("QA")
+    page.locator("#pesan").fill("Tes kontak")
+    page.locator("[data-contact] button").click()
+    page.wait_for_url("https://wa.me/**")
+    assert "Tes kontak" in parse_qs(urlparse(requests[-1]).query)["text"][0]
+    ctx.close()
+    ctx = browser.new_context(java_script_enabled=False)
+    page = ctx.new_page()
+    page.goto(base + "/product.html")
+    expect(page.locator('[href^="https://wa.me/"]').first).to_be_visible()
+    assert page.locator("[data-add]:visible").count() == 0
+    ctx.close()
+    assert not errors, errors
+
+with server() as base, sync_playwright() as pw:
+    browser = pw.chromium.launch()
+    try:
+        run(base, browser)
+    finally:
+        browser.close()
+print("PASS: browser navigation, four viewport widths, assets, cart, search, quantity, persistence, validation, intercepted WhatsApp and no-JS fallback")
