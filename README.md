@@ -2,7 +2,7 @@
 
 Official racing team & aftermarket shop: https://ciptakaryamandiriracingteam.github.io/
 
-Workshop support: **GHS41**. Previous partner material is not shown in the active site. Unused historical media remain in Git; do not reuse without review.
+Workshop support: **GHS41**. Previous partner material is not shown in the active site. Unused legacy media and retired workshop imagery have been removed from the active branch; original versions remain in Git history. Only referenced historical catalog product images remain.
 
 ## Pages
 - Beranda, Racing Team, Shop, Kontak
