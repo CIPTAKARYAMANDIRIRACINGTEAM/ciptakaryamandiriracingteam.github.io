@@ -1,4 +1,4 @@
-/* 60 named motion effects; finite decorative loops; reduced motion disables all. */
+/* CKMRT motion system: 91 registered effects; ambient motion pauses offscreen. */
 .menu-toggle span,[data-cart-count],.scroll-cue span,.ticker span:before{display:inline-block}
 @media(prefers-reduced-motion:no-preference){
 /* M01 logo-reveal */
@@ -51,7 +51,7 @@
 .nav{animation:m-nav-entry 350ms both}
 /* M17 nav-active */
 @keyframes m-nav-active{from{scale:0 1}to{scale:1 1}}
-nav a[aria-current]:after{animation:m-nav-active 400ms both}
+#site-nav a[aria-current]:after{animation:m-nav-active 400ms both}
 /* M18 menu-open */
 @keyframes m-menu-open{from{opacity:.35;translate:0 -8px}to{opacity:1;translate:0 0}}
 .nav nav.menu-open{animation:m-menu-open 240ms both}
@@ -297,3 +297,5 @@ details[open] summary::marker{animation:m-detail-chevron 250ms both}
 html.motion-user-paused .ticker-track{width:100%;will-change:auto}
 html.motion-user-paused .ticker-group{min-width:0;width:100%;flex-wrap:wrap;gap:.6rem 1.2rem;justify-content:center}
 html.motion-user-paused .ticker-group[aria-hidden=true],html.motion-user-paused .ticker-toggle{display:none!important}
+
+@media(prefers-reduced-motion:no-preference){.card.motion-in.motion-filter{animation:m-product-reveal 450ms both,m-filter 240ms both}.fx-host.motion-offscreen::before,.fx-host.motion-offscreen::after{animation-play-state:paused!important}}

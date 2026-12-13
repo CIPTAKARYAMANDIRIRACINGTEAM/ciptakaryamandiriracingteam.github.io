@@ -24,7 +24,7 @@ class Page(HTMLParser):
             if attr in a:
                 self.links.append(a[attr])
 pages = {p.resolve(): Page(p) for p in root.rglob("*.html")}
-assert len(pages) == 18
+assert len(pages) == 18 + len(json.loads((root / 'data/team.json').read_text())['news'])
 refs, checks = set(), 0
 for path, page in pages.items():
     content = path.read_text(encoding="utf-8").lower()
@@ -34,7 +34,8 @@ for path, page in pages.items():
     assert 'name="viewport"' in content and '<html lang="id">' in content
     assert page.headings == 1, path
     assert "/assets/ckmrt-logo.jpg" in content, path
-    assert "20261213.7" in content, path
+    assert set(re.findall(r"(?:style\.css|motion\.css|script\.js|catalog\.js)\?v=([^\"]+)", content)) == {"3.0.0"}, path
+    assert "https://ghs41.github.io/" in content, path
     for link in page.links:
         u = urlsplit(link)
         if u.scheme or u.netloc:
@@ -53,7 +54,7 @@ assert not (root / "img" / "produk").exists(), "retired product images must be r
 assert not (root / "relasi.css").exists()
 assert (root / "assets" / "ckmrt-logo.jpg").is_file()
 assert "#b7ff38" not in (root / "style.css").read_text(encoding="utf-8").lower()
-script = (root / "script.js").read_text(encoding="utf-8")
+script = (root / "data/catalog.js").read_text(encoding="utf-8")
 products = json.loads(re.search(r"const products=(\[.*?\]);", script).group(1))
 shop = pages[root / "product.html"]
 assert set(shop.adds) == {p["id"] for p in products}
@@ -71,6 +72,7 @@ print(f"PASS: {len(pages)} pages, {checks} local links, no retired catalog image
 team = json.loads((root / "data/team.json").read_text())
 assert team["partners"][0]["website"] == "https://ghs41.github.io/"
 assert len(team["news"]) >= 3
+assert all(re.fullmatch(r"[a-z0-9-]+", n["id"]) and n["category"] and n["title"] for n in team["news"])
 assert len({n["id"] for n in team["news"]}) == len(team["news"])
 for n in team["news"]:
     assert n["id"] in pages[root / "news.html"].ids

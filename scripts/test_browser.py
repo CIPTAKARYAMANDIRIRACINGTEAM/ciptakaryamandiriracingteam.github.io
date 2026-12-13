@@ -24,7 +24,7 @@ def run(base, browser):
         ctx = browser.new_context(viewport={"width": width, "height": 900})
         page = ctx.new_page()
         page.on("pageerror", lambda err: errors.append(str(err)))
-        for path in ("/", "/about.html", "/product.html", "/contact.html", "/New%20product2.html", "/New%20product3.html", "/productDetail.html", "/404.html", "/racing.html", "/calendar.html", "/results.html", "/gallery.html", "/partners.html", "/news.html", "/performance/power-x.html", "/performance/smart-x.html", "/performance/wire-x.html", "/performance/coil-x.html"):
+        for path in ("/", "/about.html", "/product.html", "/contact.html", "/New%20product2.html", "/New%20product3.html", "/productDetail.html", "/404.html", "/racing.html", "/calendar.html", "/results.html", "/gallery.html", "/partners.html", "/news.html", "/performance/power-x.html", "/performance/smart-x.html", "/performance/wire-x.html", "/performance/coil-x.html", "/news/website-ckmrt.html", "/news/workshop-ghs41.html", "/news/performance-series.html"):
             response = page.goto(base + path)
             assert response.status == 200, path
             expect(page.locator("h1")).to_have_count(1)
@@ -54,10 +54,13 @@ def run(base, browser):
         route.fulfill(status=200, content_type="text/plain", body="WhatsApp preview intercepted")
     ctx.route("https://wa.me/**", intercept)
     page.goto(base + "/news.html")
+    page.locator("[data-header-cart]").click()
+    expect(page.locator("#quick-cart")).to_be_visible()
+    page.locator("[data-close-cart]").click()
     expect(page.locator("[data-news-card]:visible")).to_have_count(3)
     page.locator("#news-category").select_option("Workshop")
     expect(page.locator("[data-news-card]:visible")).to_have_count(1)
-    expect(page.locator("#workshop-ghs41 a").first).to_have_attribute("href", "https://ghs41.github.io/")
+    expect(page.locator("#workshop-ghs41 a[href='https://ghs41.github.io/']")).to_have_count(1)
     page.locator("#news-query").fill("tidak ditemukan xyz")
     expect(page.locator("[data-news-empty]")).to_be_visible()
     page.locator("#news-query").fill("")
@@ -67,6 +70,8 @@ def run(base, browser):
     expect(page.locator("main .workshop-link")).to_have_attribute("href", "https://ghs41.github.io/")
     page.locator('a[href="/news.html#workshop-ghs41"]').click()
     expect(page.locator("#workshop-ghs41")).to_be_visible()
+    page.locator("#workshop-ghs41 h2 a").click()
+    expect(page.locator("h1")).to_have_text("GHS41 mendukung CKMRT")
     page.goto(base + "/partners.html")
     expect(page.locator("main .workshop-link")).to_have_attribute("href", "https://ghs41.github.io/")
     page.goto(base + "/product.html")
