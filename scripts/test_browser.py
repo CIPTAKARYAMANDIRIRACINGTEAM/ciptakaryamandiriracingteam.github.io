@@ -28,7 +28,7 @@ def run(base, browser):
             response = page.goto(base + path)
             assert response.status == 200, path
             expect(page.locator("h1")).to_have_count(1)
-            expect(page.locator("header img[src='/assets/ckmrt-logo.jpg']")).to_have_count(1)
+            expect(page.locator("header img[src='/assets/ckmrt-logo-transparent.png']")).to_have_count(1)
             assert page.evaluate("document.documentElement.scrollWidth <= innerWidth + 1"), (width, path)
             assert page.get_by_text("GHS41", exact=True).count() >= 1, path
             expect(page.locator("nav .workshop-nav")).to_have_attribute("href", "https://ghs41.github.io/")
@@ -47,7 +47,7 @@ def run(base, browser):
                 logo, img = boxes["logo"], boxes["image"]
                 assert abs((img["x"]+img["w"]/2)-(logo["x"]+logo["w"]/2)) <= 2, (width,path,boxes)
                 assert abs((img["y"]+img["h"]/2)-(logo["y"]+logo["h"]/2)) <= 2, (width,path,boxes)
-                assert img["w"]*.54 <= logo["w"]+1 and img["h"]*.45 <= logo["h"]+1, (width,path,boxes)
+                assert img["w"] <= logo["w"]+1 and img["h"] <= logo["h"]+1, (width,path,boxes)
             if width <= 900:
                 page.locator("[data-menu]").click()
                 expect(page.locator("#site-nav")).to_be_visible()
