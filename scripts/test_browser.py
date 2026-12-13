@@ -24,13 +24,18 @@ def run(base, browser):
         ctx = browser.new_context(viewport={"width": width, "height": 900})
         page = ctx.new_page()
         page.on("pageerror", lambda err: errors.append(str(err)))
-        for path in ("/", "/about.html", "/product.html", "/contact.html", "/New%20product2.html", "/New%20product3.html", "/productDetail.html", "/404.html"):
+        for path in ("/", "/about.html", "/product.html", "/contact.html", "/New%20product2.html", "/New%20product3.html", "/productDetail.html", "/404.html", "/racing.html", "/calendar.html", "/results.html", "/gallery.html", "/partners.html", "/news.html", "/performance/power-x.html", "/performance/smart-x.html", "/performance/wire-x.html", "/performance/coil-x.html"):
             response = page.goto(base + path)
             assert response.status == 200, path
             expect(page.locator("h1")).to_have_count(1)
             expect(page.locator("header img[src='/assets/ckmrt-logo.jpg']")).to_have_count(1)
             assert page.evaluate("document.documentElement.scrollWidth <= innerWidth + 1"), (width, path)
             assert page.get_by_text("GHS41", exact=True).count() >= 1, path
+            if width <= 900:
+                page.locator("[data-menu]").click()
+                expect(page.locator("#site-nav")).to_be_visible()
+                page.keyboard.press("Escape")
+                expect(page.locator("#site-nav")).to_be_hidden()
             assert not page.locator('img[src*="wawang"],img[src*="banner"],video,img[src*="/img/produk/"]').count()
             if path in ("/New%20product2.html", "/New%20product3.html", "/productDetail.html"):
                 expect(page.get_by_role("link", name="Buka katalog resmi")).to_have_attribute("href", "/product.html")
@@ -56,6 +61,11 @@ def run(base, browser):
     expect(page.locator("[data-products] .card:visible")).to_have_count(4)
     page.locator('[data-add="power-x"]').click()
     page.locator('[data-add="smart-x"]').click()
+    page.locator("[data-open-cart]").click()
+    expect(page.locator("#quick-cart")).to_be_visible()
+    expect(page.locator("[data-quick-items]")).to_contain_text("POWER X")
+    page.locator("[data-close-cart]").click()
+    expect(page.locator("#quick-cart")).to_be_hidden()
     expect(page.locator("[data-total]")).to_contain_text("Rp750.000")
     expect(page.locator("[data-total]")).to_contain_text("by request")
     qty = page.get_by_role("spinbutton", name="Jumlah POWER X")
@@ -94,6 +104,11 @@ def run(base, browser):
     page.locator("[data-contact] button").click()
     page.wait_for_url("https://wa.me/**")
     assert "Tes kontak" in parse_qs(urlparse(requests[-1]).query)["text"][0]
+    page.goto(base + "/gallery.html")
+    page.locator("[data-lightbox]").click()
+    expect(page.locator("#lightbox")).to_be_visible()
+    page.keyboard.press("Escape")
+    expect(page.locator("#lightbox")).to_be_hidden()
     ctx.close()
     ctx = browser.new_context(reduced_motion="reduce")
     page = ctx.new_page()

@@ -23,8 +23,8 @@ class Page(HTMLParser):
         for attr in ("href", "src"):
             if attr in a:
                 self.links.append(a[attr])
-pages = {p.resolve(): Page(p) for p in root.glob("*.html")}
-assert len(pages) == 8
+pages = {p.resolve(): Page(p) for p in root.rglob("*.html")}
+assert len(pages) == 18
 refs, checks = set(), 0
 for path, page in pages.items():
     content = path.read_text(encoding="utf-8").lower()
@@ -34,7 +34,7 @@ for path, page in pages.items():
     assert 'name="viewport"' in content and '<html lang="id">' in content
     assert page.headings == 1, path
     assert "/assets/ckmrt-logo.jpg" in content, path
-    assert "20261213.3" in content, path
+    assert "20261213.4" in content, path
     for link in page.links:
         u = urlsplit(link)
         if u.scheme or u.netloc:
@@ -58,4 +58,12 @@ products = json.loads(re.search(r"const products=(\[.*?\]);", script).group(1))
 shop = pages[root / "product.html"]
 assert set(shop.adds) == {p["id"] for p in products}
 assert len(shop.adds) == 4
+assert products == json.loads((root / "data/products.json").read_text())
+motion = json.loads((root / "data/motion.json").read_text())
+css = (root / "motion.css").read_text()
+assert len(motion) == len({m["id"] for m in motion}) == 60
+assert all("@keyframes m-" + m["name"] in css and m["selector"] in css for m in motion)
+assert "prefers-reduced-motion:reduce" in css
+for p in products:
+    assert (root / "performance" / (p["id"] + ".html")).is_file()
 print(f"PASS: {len(pages)} pages, {checks} local links, no retired catalog images, 4 catalog items, unique IDs and current partner branding")

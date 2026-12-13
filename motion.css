@@ -1,0 +1,185 @@
+/* 60 named motion effects; finite decorative loops; reduced motion disables all. */
+.menu-toggle span,[data-cart-count],.scroll-cue span,.ticker span:before{display:inline-block}
+@media(prefers-reduced-motion:no-preference){
+/* M01 logo-reveal */
+@keyframes m-logo-reveal{from{opacity:.2;transform:scale(.94)}to{opacity:1;transform:scale(1)}}
+.hero-logo{animation:m-logo-reveal 900ms both}
+/* M02 entry-stripes */
+@keyframes m-entry-stripes{from{scale:0 1}to{scale:1 1}}
+.hero-kicker i{animation:m-entry-stripes 650ms both}
+/* M03 page-entry */
+@keyframes m-page-entry{from{opacity:.7;translate:0 8px}to{opacity:1;translate:0 0}}
+.intro{animation:m-page-entry 450ms both}
+/* M04 logo-sweep */
+@keyframes m-logo-sweep{from{opacity:.2;translate:-20px 0}to{opacity:1;translate:0 0}}
+.hero-art:before{animation:m-logo-sweep 800ms both}
+/* M05 flag-entry */
+@keyframes m-flag-entry{from{opacity:0;translate:10px -10px}to{opacity:1;translate:0 0}}
+.hero-corner{animation:m-flag-entry 750ms both}
+/* M06 hero-copy */
+@keyframes m-hero-copy{from{opacity:.65;translate:0 14px}to{opacity:1;translate:0 0}}
+.hero-copy{animation:m-hero-copy 600ms both}
+/* M07 speed-lines */
+@keyframes m-speed-lines{from{transform:translateX(-16%)}to{transform:translateX(16%)}}
+.speed-lines{animation:m-speed-lines 5s linear 2 alternate both}
+/* M08 orbit */
+@keyframes m-orbit{from{rotate:-15deg}to{rotate:15deg}}
+.track-orbit{animation:m-orbit 9s ease-in-out 2 alternate both}
+/* M09 grid-drift */
+@keyframes m-grid-drift{from{background-position:0 0}to{background-position:32px 32px}}
+.circuit-grid{animation:m-grid-drift 8s linear 2 both}
+/* M10 hero-title */
+@keyframes m-hero-title{from{opacity:.2;translate:-14px 0}to{opacity:1;translate:0 0}}
+.hero-copy h1{animation:m-hero-title 750ms both}
+/* M11 hero-subtitle */
+@keyframes m-hero-subtitle{from{opacity:.3;translate:0 8px}to{opacity:1;translate:0 0}}
+.hero-copy .lead{animation:m-hero-subtitle 850ms both}
+/* M12 hero-actions */
+@keyframes m-hero-actions{from{opacity:.3;translate:0 12px}to{opacity:1;translate:0 0}}
+.hero-copy .actions{animation:m-hero-actions 950ms both}
+/* M13 hero-support */
+@keyframes m-hero-support{from{opacity:.25;translate:-10px 0}to{opacity:1;translate:0 0}}
+.hero-tag{animation:m-hero-support 1s both}
+/* M14 scroll-cue */
+@keyframes m-scroll-cue{from{translate:0 -3px}to{translate:0 4px}}
+.scroll-cue span{animation:m-scroll-cue 800ms ease-in-out 4 alternate}
+/* M15 caption-reveal */
+@keyframes m-caption-reveal{from{opacity:0;translate:0 6px}to{opacity:1;translate:0 0}}
+.art-caption{animation:m-caption-reveal 900ms both}
+/* M16 nav-entry */
+@keyframes m-nav-entry{from{opacity:.7;translate:0 -4px}to{opacity:1;translate:0 0}}
+.nav{animation:m-nav-entry 350ms both}
+/* M17 nav-active */
+@keyframes m-nav-active{from{scale:0 1}to{scale:1 1}}
+nav a[aria-current]:after{animation:m-nav-active 400ms both}
+/* M18 menu-open */
+@keyframes m-menu-open{from{opacity:.35;translate:0 -8px}to{opacity:1;translate:0 0}}
+.nav nav.menu-open{animation:m-menu-open 240ms both}
+/* M19 menu-icon */
+@keyframes m-menu-icon{from{rotate:0deg}to{rotate:90deg}}
+.menu-toggle[aria-expanded=true] span{animation:m-menu-icon 200ms both}
+/* M20 nav-cta */
+@keyframes m-nav-cta{from{filter:brightness(1)}to{filter:brightness(1.2)}}
+.nav-cta:hover{animation:m-nav-cta 250ms both}
+/* M21 button-press */
+@keyframes m-button-press{from{scale:1}to{scale:.97}}
+.button:active{animation:m-button-press 120ms both}
+/* M22 button-focus */
+@keyframes m-button-focus{from{outline-offset:1px}to{outline-offset:4px}}
+.button:focus-visible{animation:m-button-focus 180ms both}
+/* M23 link-arrow */
+@keyframes m-link-arrow{from{translate:0 0}to{translate:3px -3px}}
+.tile-arrow{animation:m-link-arrow 350ms 2 alternate}
+/* M24 top-hover */
+@keyframes m-top-hover{from{translate:0 0}to{translate:0 -4px}}
+.back-top:hover{animation:m-top-hover 220ms both}
+/* M25 ticker-entry */
+@keyframes m-ticker-entry{from{opacity:.45;translate:-8px 0}to{opacity:1;translate:0 0}}
+.ticker{animation:m-ticker-entry 550ms both}
+/* M26 ticker-mark */
+@keyframes m-ticker-mark{from{opacity:.3}to{opacity:1}}
+.ticker span:before{animation:m-ticker-mark 700ms both}
+/* M27 section-reveal */
+@keyframes m-section-reveal{from{opacity:.45;translate:0 12px}to{opacity:1;translate:0 0}}
+.sectionhead.motion-in{animation:m-section-reveal 500ms both}
+/* M28 tile-reveal */
+@keyframes m-tile-reveal{from{opacity:.45;translate:0 15px}to{opacity:1;translate:0 0}}
+.race-tile.motion-in{animation:m-tile-reveal 550ms both}
+/* M29 tile-hover */
+@keyframes m-tile-hover{from{translate:0 0}to{translate:12px 0}}
+.race-tile:hover:before{animation:m-tile-hover 400ms both}
+/* M30 tile-number */
+@keyframes m-tile-number{from{letter-spacing:.15em}to{letter-spacing:.25em}}
+.race-tile:hover .tile-no{animation:m-tile-number 250ms both}
+/* M31 team-card */
+@keyframes m-team-card{from{opacity:.5;translate:0 10px}to{opacity:1;translate:0 0}}
+[data-feed=riders] .panel.motion-in{animation:m-team-card 480ms both}
+/* M32 rider-number */
+@keyframes m-rider-number{from{opacity:0;scale:.8}to{opacity:1;scale:1}}
+.rider-number.motion-in{animation:m-rider-number 480ms both}
+/* M33 calendar */
+@keyframes m-calendar{from{opacity:.5;translate:-10px 0}to{opacity:1;translate:0 0}}
+[data-feed=events] .panel.motion-in{animation:m-calendar 500ms both}
+/* M34 countdown */
+@keyframes m-countdown{from{opacity:.5;scale:.98}to{opacity:1;scale:1}}
+.countdown.motion-tick{animation:m-countdown 250ms both}
+/* M35 results */
+@keyframes m-results{from{opacity:.5;translate:10px 0}to{opacity:1;translate:0 0}}
+[data-feed=results] .panel.motion-in{animation:m-results 500ms both}
+/* M36 stat */
+@keyframes m-stat{from{opacity:.4;translate:0 6px}to{opacity:1;translate:0 0}}
+.race-stat.motion-in{animation:m-stat 400ms both}
+/* M37 gallery-reveal */
+@keyframes m-gallery-reveal{from{opacity:.5;translate:0 12px}to{opacity:1;translate:0 0}}
+.media-card.motion-in{animation:m-gallery-reveal 500ms both}
+/* M38 gallery-zoom */
+@keyframes m-gallery-zoom{from{scale:1}to{scale:1.035}}
+.media-preview:hover img{animation:m-gallery-zoom 350ms both}
+/* M39 lightbox */
+@keyframes m-lightbox{from{opacity:0;scale:.96}to{opacity:1;scale:1}}
+.lightbox[open]{animation:m-lightbox 260ms both}
+/* M40 partner */
+@keyframes m-partner{from{opacity:.35;translate:10px 0}to{opacity:1;translate:0 0}}
+.partner.motion-in{animation:m-partner 550ms both}
+/* M41 partner-shine */
+@keyframes m-partner-shine{from{filter:brightness(1)}to{filter:brightness(1.18)}}
+.partner:hover{animation:m-partner-shine 350ms both}
+/* M42 product-reveal */
+@keyframes m-product-reveal{from{opacity:.55;translate:0 12px}to{opacity:1;translate:0 0}}
+.card.motion-in{animation:m-product-reveal 450ms both}
+/* M43 product-float */
+@keyframes m-product-float{from{translate:0 0}to{translate:0 -5px}}
+.card:hover .product-visual strong{animation:m-product-float 300ms both}
+/* M44 product-tilt */
+@keyframes m-product-tilt{from{rotate:0deg}to{rotate:-.6deg}}
+.card:hover .product-visual{animation:m-product-tilt 300ms both}
+/* M45 product-spotlight */
+@keyframes m-product-spotlight{from{opacity:.4}to{opacity:1}}
+.card:hover .product-visual:before{animation:m-product-spotlight 350ms both}
+/* M46 product-zoom */
+@keyframes m-product-zoom{from{scale:1}to{scale:1.04}}
+.detail-art:hover strong{animation:m-product-zoom 350ms both}
+/* M47 filter */
+@keyframes m-filter{from{opacity:.55;scale:.98}to{opacity:1;scale:1}}
+.card.motion-filter{animation:m-filter 240ms both}
+/* M48 detail-open */
+@keyframes m-detail-open{from{opacity:.4;translate:0 -4px}to{opacity:1;translate:0 0}}
+details[open] p{animation:m-detail-open 250ms both}
+/* M49 add-cart */
+@keyframes m-add-cart{from{scale:1}to{scale:.94}}
+[data-add].motion-add{animation:m-add-cart 160ms 2 alternate}
+/* M50 cart-drawer */
+@keyframes m-cart-drawer{from{translate:100% 0}to{translate:0 0}}
+.quick-cart[open]{animation:m-cart-drawer 300ms both}
+/* M51 cart-count */
+@keyframes m-cart-count{from{scale:.75}to{scale:1}}
+[data-cart-count].motion-count{animation:m-cart-count 220ms both}
+/* M52 cart-row */
+@keyframes m-cart-row{from{opacity:.5;translate:0 5px}to{opacity:1;translate:0 0}}
+.cart-row{animation:m-cart-row 200ms both}
+/* M53 price-total */
+@keyframes m-price-total{from{opacity:.5}to{opacity:1}}
+[data-total].motion-total{animation:m-price-total 260ms both}
+/* M54 form-focus */
+@keyframes m-form-focus{from{box-shadow:0 0 0 0 #00c8f400}to{box-shadow:0 0 0 3px #00c8f435}}
+input:focus,textarea:focus,select:focus{animation:m-form-focus 180ms both}
+/* M55 validation */
+@keyframes m-validation{from{border-color:#66717b}to{border-color:#ff354c}}
+input:user-invalid,textarea:user-invalid{animation:m-validation 250ms both}
+/* M56 feedback */
+@keyframes m-feedback{from{opacity:.25;translate:0 5px}to{opacity:1;translate:0 0}}
+[data-feedback].motion-feedback{animation:m-feedback 250ms both}
+/* M57 whatsapp */
+@keyframes m-whatsapp{from{filter:brightness(1)}to{filter:brightness(1.25)}}
+a[href^='https://wa.me']:hover{animation:m-whatsapp 300ms both}
+/* M58 social */
+@keyframes m-social{from{opacity:.6}to{opacity:1}}
+.foot a:hover{animation:m-social 200ms both}
+/* M59 news */
+@keyframes m-news{from{opacity:.5;translate:0 8px}to{opacity:1;translate:0 0}}
+[data-feed=news] .panel.motion-in{animation:m-news 450ms both}
+/* M60 footer */
+@keyframes m-footer{from{opacity:.5;translate:0 8px}to{opacity:1;translate:0 0}}
+.foot.motion-in{animation:m-footer 450ms both}
+}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}

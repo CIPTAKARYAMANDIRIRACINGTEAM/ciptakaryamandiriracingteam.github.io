@@ -1,27 +1,12 @@
-# CKMRT — Cipta Karya Mandiri Racing Team
+# CKMRT — Factory Racing & Performance
 
-Official racing team & aftermarket shop: https://ciptakaryamandiriracingteam.github.io/
+Official site: https://ciptakaryamandiriracingteam.github.io/. GHS41 is the workshop support. Original logo unchanged. No retired product catalog or old workshop media in the active tree.
 
-Workshop support: **GHS41**. Previous partner material is not shown in the active site. Unused legacy media and retired workshop imagery have been removed from the active branch; original versions remain in Git history. The retired catalog and all its product images have also been removed from the active branch.
+## Content
+18 HTML pages: home, team, racing, calendar, results, shop, gallery, news, partners, contact, four product detail pages, three legacy landing pages and 404. Product references are in data/products.json and the offline fallback in script.js; regression requires equality. Official team entries go in data/team.json (title, description, optional number/result/date ISO). Empty arrays deliberately show honest empty states. Product artwork is typographic until real photos are approved. Prices and contact channel need owner reconfirmation. Cart creates a WhatsApp inquiry, never a confirmed order or payment.
 
-## Pages
-- Beranda, Racing Team, Shop, Kontak
-- Cart persists locally; checkout creates a WhatsApp inquiry, not an order/payment record.
-- Retired catalog URLs display a neutral link to the current shop; no historical products or inquiry links remain.
-- Current product cards use typographic artwork until approved product photos are provided.
-- Starting prices come from the earlier site and require reconfirmation. SMART X is by request. No fabricated specifications, stock, rider names, race results or address.
+## Motion
+60 named motion definitions in motion.css and data/motion.json; 3 require actual rider/event/result data. CSS reduced-motion, finite decorative loops, visibility pause. No artificial blocking loader. Browser checks cover critical interactions, not every motion or real-device performance. Indonesian primary language with English racing labels.
 
-## Run and verify
-```sh
-python -m http.server 8000
-python scripts/check_site.py
-node --check script.js
-```
-
-Open http://localhost:8000, verify mobile/desktop layout, product filtering, cart quantities, removal, reload persistence, WhatsApp message preview and navigation. Confirm the published WhatsApp number belongs to CKMRT before using the shop. No automated payment or backend is configured.
-
-## Regression suite
-Run `python -m pip install playwright`, `python -m playwright install chromium`, and `python scripts/test_browser.py`. The browser suite intercepts WhatsApp navigation; no real messages are sent. Automated tests are not a substitute for checking the actual contact number and final deployment.
-
-## Brand identity
-The original CKMRT logo was restored unchanged from historical commit 3522c3a (original img/banner/IMG_0230.JPEG.jpg) to assets/ckmrt-logo.jpg. The website theme uses red, cyan, silver and black. Motion is progressively enhanced and respects reduced-motion preferences. No retired workshop media have been restored.
+## Verification
+Run python scripts/check_site.py, node --check script.js, and python scripts/test_browser.py after installing Playwright Chromium. GitHub Actions runs these on push. GitHub Pages serves static files; no server-side stock, payments or dashboard. No secrets in frontend.

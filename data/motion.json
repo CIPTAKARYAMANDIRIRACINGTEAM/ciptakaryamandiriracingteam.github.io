@@ -1,0 +1,362 @@
+[
+  {
+    "id": "M01",
+    "name": "logo-reveal",
+    "selector": ".hero-logo",
+    "requiresData": false
+  },
+  {
+    "id": "M02",
+    "name": "entry-stripes",
+    "selector": ".hero-kicker i",
+    "requiresData": false
+  },
+  {
+    "id": "M03",
+    "name": "page-entry",
+    "selector": ".intro",
+    "requiresData": false
+  },
+  {
+    "id": "M04",
+    "name": "logo-sweep",
+    "selector": ".hero-art:before",
+    "requiresData": false
+  },
+  {
+    "id": "M05",
+    "name": "flag-entry",
+    "selector": ".hero-corner",
+    "requiresData": false
+  },
+  {
+    "id": "M06",
+    "name": "hero-copy",
+    "selector": ".hero-copy",
+    "requiresData": false
+  },
+  {
+    "id": "M07",
+    "name": "speed-lines",
+    "selector": ".speed-lines",
+    "requiresData": false
+  },
+  {
+    "id": "M08",
+    "name": "orbit",
+    "selector": ".track-orbit",
+    "requiresData": false
+  },
+  {
+    "id": "M09",
+    "name": "grid-drift",
+    "selector": ".circuit-grid",
+    "requiresData": false
+  },
+  {
+    "id": "M10",
+    "name": "hero-title",
+    "selector": ".hero-copy h1",
+    "requiresData": false
+  },
+  {
+    "id": "M11",
+    "name": "hero-subtitle",
+    "selector": ".hero-copy .lead",
+    "requiresData": false
+  },
+  {
+    "id": "M12",
+    "name": "hero-actions",
+    "selector": ".hero-copy .actions",
+    "requiresData": false
+  },
+  {
+    "id": "M13",
+    "name": "hero-support",
+    "selector": ".hero-tag",
+    "requiresData": false
+  },
+  {
+    "id": "M14",
+    "name": "scroll-cue",
+    "selector": ".scroll-cue span",
+    "requiresData": false
+  },
+  {
+    "id": "M15",
+    "name": "caption-reveal",
+    "selector": ".art-caption",
+    "requiresData": false
+  },
+  {
+    "id": "M16",
+    "name": "nav-entry",
+    "selector": ".nav",
+    "requiresData": false
+  },
+  {
+    "id": "M17",
+    "name": "nav-active",
+    "selector": "nav a[aria-current]:after",
+    "requiresData": false
+  },
+  {
+    "id": "M18",
+    "name": "menu-open",
+    "selector": ".nav nav.menu-open",
+    "requiresData": false
+  },
+  {
+    "id": "M19",
+    "name": "menu-icon",
+    "selector": ".menu-toggle[aria-expanded=true] span",
+    "requiresData": false
+  },
+  {
+    "id": "M20",
+    "name": "nav-cta",
+    "selector": ".nav-cta:hover",
+    "requiresData": false
+  },
+  {
+    "id": "M21",
+    "name": "button-press",
+    "selector": ".button:active",
+    "requiresData": false
+  },
+  {
+    "id": "M22",
+    "name": "button-focus",
+    "selector": ".button:focus-visible",
+    "requiresData": false
+  },
+  {
+    "id": "M23",
+    "name": "link-arrow",
+    "selector": ".tile-arrow",
+    "requiresData": false
+  },
+  {
+    "id": "M24",
+    "name": "top-hover",
+    "selector": ".back-top:hover",
+    "requiresData": false
+  },
+  {
+    "id": "M25",
+    "name": "ticker-entry",
+    "selector": ".ticker",
+    "requiresData": false
+  },
+  {
+    "id": "M26",
+    "name": "ticker-mark",
+    "selector": ".ticker span:before",
+    "requiresData": false
+  },
+  {
+    "id": "M27",
+    "name": "section-reveal",
+    "selector": ".sectionhead.motion-in",
+    "requiresData": false
+  },
+  {
+    "id": "M28",
+    "name": "tile-reveal",
+    "selector": ".race-tile.motion-in",
+    "requiresData": false
+  },
+  {
+    "id": "M29",
+    "name": "tile-hover",
+    "selector": ".race-tile:hover:before",
+    "requiresData": false
+  },
+  {
+    "id": "M30",
+    "name": "tile-number",
+    "selector": ".race-tile:hover .tile-no",
+    "requiresData": false
+  },
+  {
+    "id": "M31",
+    "name": "team-card",
+    "selector": "[data-feed=riders] .panel.motion-in",
+    "requiresData": false
+  },
+  {
+    "id": "M32",
+    "name": "rider-number",
+    "selector": ".rider-number.motion-in",
+    "requiresData": true
+  },
+  {
+    "id": "M33",
+    "name": "calendar",
+    "selector": "[data-feed=events] .panel.motion-in",
+    "requiresData": false
+  },
+  {
+    "id": "M34",
+    "name": "countdown",
+    "selector": ".countdown.motion-tick",
+    "requiresData": true
+  },
+  {
+    "id": "M35",
+    "name": "results",
+    "selector": "[data-feed=results] .panel.motion-in",
+    "requiresData": false
+  },
+  {
+    "id": "M36",
+    "name": "stat",
+    "selector": ".race-stat.motion-in",
+    "requiresData": true
+  },
+  {
+    "id": "M37",
+    "name": "gallery-reveal",
+    "selector": ".media-card.motion-in",
+    "requiresData": false
+  },
+  {
+    "id": "M38",
+    "name": "gallery-zoom",
+    "selector": ".media-preview:hover img",
+    "requiresData": false
+  },
+  {
+    "id": "M39",
+    "name": "lightbox",
+    "selector": ".lightbox[open]",
+    "requiresData": false
+  },
+  {
+    "id": "M40",
+    "name": "partner",
+    "selector": ".partner.motion-in",
+    "requiresData": false
+  },
+  {
+    "id": "M41",
+    "name": "partner-shine",
+    "selector": ".partner:hover",
+    "requiresData": false
+  },
+  {
+    "id": "M42",
+    "name": "product-reveal",
+    "selector": ".card.motion-in",
+    "requiresData": false
+  },
+  {
+    "id": "M43",
+    "name": "product-float",
+    "selector": ".card:hover .product-visual strong",
+    "requiresData": false
+  },
+  {
+    "id": "M44",
+    "name": "product-tilt",
+    "selector": ".card:hover .product-visual",
+    "requiresData": false
+  },
+  {
+    "id": "M45",
+    "name": "product-spotlight",
+    "selector": ".card:hover .product-visual:before",
+    "requiresData": false
+  },
+  {
+    "id": "M46",
+    "name": "product-zoom",
+    "selector": ".detail-art:hover strong",
+    "requiresData": false
+  },
+  {
+    "id": "M47",
+    "name": "filter",
+    "selector": ".card.motion-filter",
+    "requiresData": false
+  },
+  {
+    "id": "M48",
+    "name": "detail-open",
+    "selector": "details[open] p",
+    "requiresData": false
+  },
+  {
+    "id": "M49",
+    "name": "add-cart",
+    "selector": "[data-add].motion-add",
+    "requiresData": false
+  },
+  {
+    "id": "M50",
+    "name": "cart-drawer",
+    "selector": ".quick-cart[open]",
+    "requiresData": false
+  },
+  {
+    "id": "M51",
+    "name": "cart-count",
+    "selector": "[data-cart-count].motion-count",
+    "requiresData": false
+  },
+  {
+    "id": "M52",
+    "name": "cart-row",
+    "selector": ".cart-row",
+    "requiresData": false
+  },
+  {
+    "id": "M53",
+    "name": "price-total",
+    "selector": "[data-total].motion-total",
+    "requiresData": false
+  },
+  {
+    "id": "M54",
+    "name": "form-focus",
+    "selector": "input:focus,textarea:focus,select:focus",
+    "requiresData": false
+  },
+  {
+    "id": "M55",
+    "name": "validation",
+    "selector": "input:user-invalid,textarea:user-invalid",
+    "requiresData": false
+  },
+  {
+    "id": "M56",
+    "name": "feedback",
+    "selector": "[data-feedback].motion-feedback",
+    "requiresData": false
+  },
+  {
+    "id": "M57",
+    "name": "whatsapp",
+    "selector": "a[href^='https://wa.me']:hover",
+    "requiresData": false
+  },
+  {
+    "id": "M58",
+    "name": "social",
+    "selector": ".foot a:hover",
+    "requiresData": false
+  },
+  {
+    "id": "M59",
+    "name": "news",
+    "selector": "[data-feed=news] .panel.motion-in",
+    "requiresData": false
+  },
+  {
+    "id": "M60",
+    "name": "footer",
+    "selector": ".foot.motion-in",
+    "requiresData": false
+  }
+]

@@ -10,7 +10,7 @@ let cart={};
 try{cart=sanitize(JSON.parse(localStorage.getItem(key)||"{}"));}catch{}
 const count=()=>Object.values(cart).reduce((sum,n)=>sum+n,0);
 const save=()=>{try{localStorage.setItem(key,JSON.stringify(cart));}catch{}};
-const updateCount=()=>document.querySelectorAll("[data-cart-count]").forEach(el=>{el.hidden=!count();el.textContent=count()?"("+count()+")":"";});
+const updateCount=()=>document.querySelectorAll("[data-cart-count]").forEach(el=>{el.hidden=!count();el.textContent=count()?"("+count()+")":"";pulse(el,"motion-count");});
 const cartUi=document.querySelector("[data-cart-ui]");
 const cartBox=document.querySelector("[data-cart]");
 const total=document.querySelector("[data-total]");
@@ -24,7 +24,7 @@ function summarize(){
  const known=Object.entries(cart).reduce((sum,[id,n])=>sum+(byId.get(id).price||0)*n,0);
  const unknown=Object.keys(cart).some(id=>byId.get(id).price===null);
  total.textContent=count()?(known?"Subtotal referensi mulai "+price(known)+(unknown?" + produk by request":""):"Harga berdasarkan konfirmasi")+". Belum termasuk biaya lain.":"";
- checkout.disabled=!count();clear.disabled=!count();
+ checkout.disabled=!count();clear.disabled=!count();pulse(total,"motion-total");
 }
 function render(){
  if(cartUi){
@@ -55,7 +55,7 @@ function prepareForm(form){
 }
 const dataText=(data,key)=>String(data.get(key)||"").trim();
 document.querySelectorAll("[data-year]").forEach(el=>el.textContent=new Date().getFullYear());
-document.querySelectorAll("[data-add]").forEach(btn=>{btn.hidden=false;btn.addEventListener("click",()=>{const id=btn.dataset.add;if(!byId.has(id))return;const old=cart[id]||0;cart[id]=Math.min(99,old+1);save();render();if(feedback)feedback.textContent=old===99?"Maksimum 99 unit per produk.":byId.get(id).name+" ditambahkan ke keranjang.";});});
+document.querySelectorAll("[data-add]").forEach(btn=>{btn.hidden=false;btn.addEventListener("click",()=>{const id=btn.dataset.add;if(!byId.has(id))return;const old=cart[id]||0;cart[id]=Math.min(99,old+1);save();render();pulse(btn,"motion-add");if(feedback)feedback.textContent=old===99?"Maksimum 99 unit per produk.":byId.get(id).name+" ditambahkan ke keranjang.";});});
 if(cartUi){
  cartUi.hidden=false;
  clear.addEventListener("click",()=>{cart={};save();render();if(feedback)feedback.textContent="Keranjang dikosongkan.";document.querySelector("[data-add]")?.focus();});
@@ -63,7 +63,7 @@ if(cartUi){
  order.addEventListener("submit",event=>{if(!count()||!validText(order)||!order.reportValidity())return;const d=new FormData(order);const rows=Object.entries(cart).map(([id,n])=>"- "+byId.get(id).name+" x "+n);const message=["Halo CKMRT, saya ingin mengajukan pesanan:","Nama: "+dataText(d,"customer"),"Motor: "+dataText(d,"motor"),...rows,"Catatan: "+(dataText(d,"note")||"-"),"Mohon konfirmasi stok, kompatibilitas, harga akhir dan pengiriman."].join("\n");window.location.assign(wa+"?text="+encodeURIComponent(message));});
 }
 const search=document.querySelector("[data-search]");
-if(search){search.hidden=false;const input=search.querySelector("input"),items=[...document.querySelectorAll("[data-products] .card")];const filter=()=>{const q=input.value.trim().toLocaleLowerCase("id");let n=0;for(const item of items){const name=byId.get(item.id)?.name||"";item.hidden=!name.toLocaleLowerCase("id").includes(q);if(!item.hidden)n++;}search.querySelector("[data-count]").textContent=n+" produk ditemukan.";};input.addEventListener("input",filter);filter();}
+if(search){search.hidden=false;const input=search.querySelector("input"),items=[...document.querySelectorAll("[data-products] .card")];const filter=()=>{const q=input.value.trim().toLocaleLowerCase("id");let n=0;for(const item of items){const name=byId.get(item.id)?.name||"";item.hidden=!name.toLocaleLowerCase("id").includes(q);if(!item.hidden){n++;pulse(item,"motion-filter");}}search.querySelector("[data-count]").textContent=n+" produk ditemukan.";};input.addEventListener("input",filter);filter();}
 const contact=document.querySelector("[data-contact]");
 if(contact){contact.hidden=false;prepareForm(contact);contact.addEventListener("submit",event=>{if(!validText(contact)||!contact.reportValidity())return;const d=new FormData(contact);const message=["Halo CKMRT,","Nama: "+dataText(d,"nama"),"Keperluan: "+dataText(d,"topik"),"Pesan: "+dataText(d,"pesan")].join("\n");window.location.assign(wa+"?text="+encodeURIComponent(message));});}
 window.addEventListener("storage",event=>{if(event.key!==key&&event.key!==null)return;try{cart=sanitize(JSON.parse(event.newValue||"{}"));}catch{cart={};}render();});
@@ -73,7 +73,17 @@ render();
 const motion=window.matchMedia("(prefers-reduced-motion: reduce)");
 if("IntersectionObserver" in window&&!motion.matches){
  const observer=new IntersectionObserver(entries=>{for(const entry of entries){if(entry.isIntersecting){entry.target.classList.add("motion-in");observer.unobserve(entry.target);}}},{threshold:.12});
- document.querySelectorAll(".sectionhead,.card,.support-inner,.split>.panel,.split>div:first-child").forEach(el=>observer.observe(el));
+ document.querySelectorAll(".sectionhead,.card,.support-inner,.split>.panel,.split>div:first-child,.race-tile,.panel,.media-card,.partner,.foot,.rider-number,.race-stat").forEach(el=>observer.observe(el));
 }
 const progress=document.querySelector(".scroll-progress");
 if(progress){let pending=false;const update=()=>{const root=document.documentElement;const max=root.scrollHeight-innerHeight;const value=max>0?Math.max(0,Math.min(1,scrollY/max)):0;progress.style.transform="scaleX("+value+")";pending=false;};const queue=()=>{if(!pending){pending=true;requestAnimationFrame(update);}};addEventListener("scroll",queue,{passive:true});addEventListener("resize",queue,{passive:true});update();}
+
+/* Motion and responsive UI; base content remains accessible without JS. */
+function pulse(el,cls){if(!el||matchMedia("(prefers-reduced-motion: reduce)").matches)return;el.classList.remove(cls);void el.offsetWidth;el.classList.add(cls);}
+const menu=document.querySelector("[data-menu]"),nav=document.querySelector("#site-nav"),mobile=matchMedia("(max-width:900px)");
+if(menu&&nav){const close=()=>{menu.setAttribute("aria-expanded","false");nav.classList.remove("menu-open");nav.hidden=mobile.matches;};const sync=()=>{menu.hidden=!mobile.matches;close();};menu.addEventListener("click",()=>{const open=menu.getAttribute("aria-expanded")!=="true";if(!open){close();return;}nav.hidden=false;nav.classList.add("menu-open");menu.setAttribute("aria-expanded","true");});document.addEventListener("keydown",e=>{if(e.key==="Escape"&&menu.getAttribute("aria-expanded")==="true"){close();menu.focus();}});mobile.addEventListener("change",sync);sync();}
+const quick=document.querySelector("#quick-cart"),openCart=document.querySelector("[data-open-cart]");if(quick&&openCart&&typeof quick.showModal==="function"){openCart.hidden=false;openCart.addEventListener("click",()=>{const items=quick.querySelector("[data-quick-items]");items.replaceChildren();if(!count())items.append(node("p","Keranjang kosong."));for(const [id,n] of Object.entries(cart))items.append(node("p",byId.get(id).name+" × "+n));quick.querySelector("[data-quick-total]").textContent=total.textContent;quick.showModal();});quick.querySelector("[data-close-cart]").addEventListener("click",()=>quick.close());quick.querySelector("[data-go-order]").addEventListener("click",()=>quick.close());}
+const light=document.querySelector("#lightbox"),preview=document.querySelector("[data-lightbox]");if(light&&preview&&typeof light.showModal==="function"){preview.hidden=false;preview.addEventListener("click",()=>light.showModal());light.querySelector("[data-close-lightbox]").addEventListener("click",()=>light.close());}else if(preview){preview.hidden=false;}
+if(feedback)new MutationObserver(()=>pulse(feedback,"motion-feedback")).observe(feedback,{childList:true,characterData:true,subtree:true});
+addEventListener("visibilitychange",()=>document.documentElement.classList.toggle("motion-paused",document.hidden));
+const feeds=[...document.querySelectorAll("[data-feed]")];if(feeds.length)fetch("/data/team.json").then(r=>{if(!r.ok)throw Error("data");return r.json();}).then(data=>{for(const host of feeds){const rows=data[host.dataset.feed];if(!Array.isArray(rows)||!rows.length)continue;const cards=[];for(const item of rows){if(!item||typeof item.title!=="string"||!item.title.trim())continue;const card=node("article","","panel");card.append(node("h2",item.title));if(typeof item.description==="string")card.append(node("p",item.description));if(typeof item.number==="string")card.append(node("p",item.number,"rider-number motion-in"));if(typeof item.result==="string")card.append(node("p",item.result,"race-stat motion-in"));if(host.dataset.feed==="events"&&typeof item.date==="string"&&Number.isFinite(Date.parse(item.date))){const date=node("time",item.date);date.dateTime=item.date;card.append(date);const end=Date.parse(item.date);if(end>Date.now()){const timer=node("p","","countdown");const tick=()=>{const left=Math.max(0,end-Date.now());timer.textContent=left?Math.ceil(left/3600000)+" jam menuju agenda":"Agenda dimulai";pulse(timer,"motion-tick");};tick();setInterval(tick,60000);card.append(timer);}}card.classList.add("motion-in");cards.push(card);}if(cards.length)host.replaceChildren(...cards);}}).catch(()=>{});
