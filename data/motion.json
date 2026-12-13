@@ -370,5 +370,173 @@
     "name": "hero-sweep",
     "selector": ".hero-sweep",
     "requiresData": false
+  },
+  {
+    "id": "M63",
+    "name": "red-streak",
+    "selector": ".fx-hero .fx-red",
+    "requiresData": false
+  },
+  {
+    "id": "M64",
+    "name": "cyan-streak",
+    "selector": ".fx-hero .fx-cyan",
+    "requiresData": false
+  },
+  {
+    "id": "M65",
+    "name": "track-dash",
+    "selector": ".fx-hero .fx-track",
+    "requiresData": false
+  },
+  {
+    "id": "M66",
+    "name": "radar-ring",
+    "selector": ".fx-hero .fx-radar",
+    "requiresData": false
+  },
+  {
+    "id": "M67",
+    "name": "hero-lamp",
+    "selector": ".fx-hero .fx-lamp",
+    "requiresData": false
+  },
+  {
+    "id": "M68",
+    "name": "speed-dots",
+    "selector": ".fx-hero .fx-dots",
+    "requiresData": false
+  },
+  {
+    "id": "M69",
+    "name": "pit-bar",
+    "selector": ".fx-hero .fx-pit",
+    "requiresData": false
+  },
+  {
+    "id": "M70",
+    "name": "hero-frame",
+    "selector": ".fx-hero .fx-frame",
+    "requiresData": false
+  },
+  {
+    "id": "M71",
+    "name": "intro-streak",
+    "selector": ".fx-intro .fx-red",
+    "requiresData": false
+  },
+  {
+    "id": "M72",
+    "name": "intro-grid",
+    "selector": ".fx-intro .fx-grid",
+    "requiresData": false
+  },
+  {
+    "id": "M73",
+    "name": "intro-beam",
+    "selector": ".fx-intro .fx-lamp",
+    "requiresData": false
+  },
+  {
+    "id": "M74",
+    "name": "tile-race",
+    "selector": ".fx-tile .fx-red",
+    "requiresData": false
+  },
+  {
+    "id": "M75",
+    "name": "tile-corner",
+    "selector": ".fx-tile .fx-frame",
+    "requiresData": false
+  },
+  {
+    "id": "M76",
+    "name": "tile-scan",
+    "selector": ".fx-tile .fx-cyan",
+    "requiresData": false
+  },
+  {
+    "id": "M77",
+    "name": "product-beam",
+    "selector": ".fx-product .fx-lamp",
+    "requiresData": false
+  },
+  {
+    "id": "M78",
+    "name": "product-rail",
+    "selector": ".fx-product .fx-cyan",
+    "requiresData": false
+  },
+  {
+    "id": "M79",
+    "name": "product-index",
+    "selector": ".fx-product .fx-dots",
+    "requiresData": false
+  },
+  {
+    "id": "M80",
+    "name": "partner-rail",
+    "selector": ".fx-support .fx-red",
+    "requiresData": false
+  },
+  {
+    "id": "M81",
+    "name": "partner-light",
+    "selector": ".fx-support .fx-lamp",
+    "requiresData": false
+  },
+  {
+    "id": "M82",
+    "name": "footer-rail",
+    "selector": ".fx-footer .fx-cyan",
+    "requiresData": false
+  },
+  {
+    "id": "M83",
+    "name": "section-heading",
+    "selector": ".fx-heading.fx-enter",
+    "requiresData": false
+  },
+  {
+    "id": "M84",
+    "name": "section-label",
+    "selector": ".fx-label.fx-enter",
+    "requiresData": false
+  },
+  {
+    "id": "M85",
+    "name": "section-copy",
+    "selector": ".fx-copy.fx-enter",
+    "requiresData": false
+  },
+  {
+    "id": "M86",
+    "name": "section-action",
+    "selector": ".fx-action.fx-enter",
+    "requiresData": false
+  },
+  {
+    "id": "M87",
+    "name": "detail-cart",
+    "selector": ".detail-cart-pulse",
+    "requiresData": false
+  },
+  {
+    "id": "M88",
+    "name": "card-press",
+    "selector": ".race-tile:active",
+    "requiresData": false
+  },
+  {
+    "id": "M89",
+    "name": "detail-chevron",
+    "selector": "details[open] summary::marker",
+    "requiresData": false
+  },
+  {
+    "id": "M90",
+    "name": "menu-item",
+    "selector": ".menu-open a",
+    "requiresData": false
   }
 ]

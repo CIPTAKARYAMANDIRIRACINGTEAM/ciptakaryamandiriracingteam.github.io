@@ -126,8 +126,17 @@ def run(base, browser):
     expect(page.locator("#lightbox")).to_be_hidden()
     page.goto(base + "/")
     expect(page.locator(".speed-lines")).to_have_css("animation-iteration-count", "infinite")
+    streak = page.locator(".fx-hero .fx-red")
+    expect(streak).to_have_css("animation-name", "m-red-streak")
+    expect(streak).to_have_css("animation-play-state", "running")
+    assert streak.evaluate("(el) => el.getAnimations().length") > 0
+    assert page.locator(".fx-hero i").count() == 8
+    page.locator(".fx-product").first.scroll_into_view_if_needed()
+    expect(page.locator(".fx-product .fx-cyan").first).to_have_css("animation-play-state", "running")
+    expect(streak).to_have_css("animation-play-state", "paused")
     page.locator(".motion-control").click()
     expect(page.locator(".speed-lines")).to_have_css("animation-name", "none")
+    expect(page.locator(".fx-hero .fx-red")).to_have_css("animation-name", "none")
     page.reload()
     expect(page.locator(".motion-control")).to_have_attribute("aria-pressed", "true")
     page.locator(".motion-control").click()
@@ -138,6 +147,7 @@ def run(base, browser):
     page.goto(base + "/")
     expect(page.locator(".hero-logo")).to_be_visible()
     assert page.locator(".hero-logo").evaluate("(el) => getComputedStyle(el).animationName") == "none"
+    expect(page.locator(".fx-hero .fx-red")).to_have_css("animation-name", "none")
     ctx.close()
     ctx = browser.new_context(java_script_enabled=False)
     page = ctx.new_page()

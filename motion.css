@@ -188,3 +188,89 @@ a[href^='https://wa.me']:hover{animation:m-whatsapp 300ms both}
 @keyframes telemetry-bar{0%,100%{scale:1 .25}50%{scale:1 .95}}
 @keyframes hero-sweep{from{translate:-100% 0}to{translate:100% 0}}
 .race-telemetry i{animation:telemetry-bar 1.7s ease-in-out infinite alternate}.race-telemetry i:nth-child(2n){animation-delay:180ms}.race-telemetry i:nth-child(3n){animation-delay:420ms}.race-telemetry i:nth-child(5n){animation-delay:600ms}.hero-sweep{animation:hero-sweep 6s ease-in-out infinite}}
+
+/* 2.2: visible track-inspired ambient movement across all main pages. */
+.fx-host{position:relative;isolation:isolate}
+.fx-layer{position:absolute;inset:0;overflow:hidden;pointer-events:none;z-index:-1;border-radius:inherit}
+.fx-layer i{position:absolute;display:block;pointer-events:none}
+.fx-hero{z-index:1}.fx-hero .fx-red,.fx-hero .fx-cyan{height:3px;width:85%;left:0;transform:skewX(-32deg)}
+.fx-red{top:12%;background:linear-gradient(90deg,transparent,#ff354c,transparent)}
+.fx-cyan{bottom:10%;background:linear-gradient(90deg,transparent,#00c8f4,transparent)}
+.fx-track{inset:9%;border:2px dashed #00c8f43b;border-radius:38% 24%;transform:skewX(-15deg)}
+.fx-radar{width:46%;aspect-ratio:1;right:4%;top:8%;border:2px solid #a5d8ed; border-radius:50%}
+.fx-lamp{inset:0;background:linear-gradient(120deg,transparent 24%,#00c8f41d 47%,transparent 65%);opacity:.25}
+.fx-dots{bottom:17%;left:0;width:calc(100% + 48px);height:4px;background:repeating-linear-gradient(90deg,#00c8f46b 0 12px,transparent 12px 24px)}
+.fx-pit{left:6%;bottom:23%;height:5px;width:30%;background:linear-gradient(90deg,#ff354c,#00c8f4);transform-origin:left}
+.fx-frame{inset:4%;border-top:1px solid #00c8f455;border-right:2px solid #ff354c55;border-bottom:1px solid #00c8f433}
+.fx-intro .fx-grid{inset:-24px;background:repeating-linear-gradient(125deg,transparent 0 22px,#00c8f40b 23px 24px);mask-image:linear-gradient(90deg,transparent,#000)}
+.fx-intro .fx-red,.fx-tile .fx-red,.fx-support .fx-red{height:2px;width:85%;left:0}
+.fx-tile .fx-cyan,.fx-product .fx-cyan,.fx-footer .fx-cyan{height:3px;left:0;width:80%;bottom:0}
+.fx-tile .fx-frame{inset:7px;border-color:#00c8f433}
+.fx-product .fx-dots{bottom:15%;opacity:.55}
+.fx-support .fx-red{top:0}
+.fx-footer .fx-cyan{top:0;bottom:auto}
+.fx-layer:not(.fx-visible) i{animation-play-state:paused!important}
+html.motion-paused .fx-layer i{animation-play-state:paused!important}
+.fx-heading,.fx-label,.fx-copy,.fx-action{animation-delay:var(--fx-delay,0ms)}
+@media(prefers-reduced-motion:no-preference){
+@keyframes m-red-streak{from{translate:120% 0;opacity:0}to{translate:-130% 0;opacity:.85}}
+.fx-hero .fx-red{animation:m-red-streak 3.8s linear infinite}
+@keyframes m-cyan-streak{from{translate:110% 0;opacity:.9}to{translate:-140% 0;opacity:.12}}
+.fx-hero .fx-cyan{animation:m-cyan-streak 5.2s linear infinite}
+@keyframes m-track-dash{from{rotate:-12deg;scale:.94}to{rotate:12deg;scale:1.05}}
+.fx-hero .fx-track{animation:m-track-dash 9s ease-in-out infinite alternate}
+@keyframes m-radar-ring{from{scale:.75;opacity:.18}to{scale:1.2;opacity:.05}}
+.fx-hero .fx-radar{animation:m-radar-ring 5s ease-in-out infinite alternate}
+@keyframes m-hero-lamp{from{opacity:.2;translate:-8% 0}to{opacity:.7;translate:8% 0}}
+.fx-hero .fx-lamp{animation:m-hero-lamp 4s ease-in-out infinite alternate}
+@keyframes m-speed-dots{from{translate:0 0}to{translate:-48px 0}}
+.fx-hero .fx-dots{animation:m-speed-dots 2.4s linear infinite}
+@keyframes m-pit-bar{from{scale:.35 1}to{scale:1 1}}
+.fx-hero .fx-pit{animation:m-pit-bar 2.5s ease-in-out infinite alternate}
+@keyframes m-hero-frame{from{opacity:.25}to{opacity:.85}}
+.fx-hero .fx-frame{animation:m-hero-frame 3.6s ease-in-out infinite alternate}
+@keyframes m-intro-streak{from{translate:95% 0;opacity:.15}to{translate:-80% 0;opacity:.75}}
+.fx-intro .fx-red{animation:m-intro-streak 6s linear infinite}
+@keyframes m-intro-grid{from{translate:0 0}to{translate:-24px 24px}}
+.fx-intro .fx-grid{animation:m-intro-grid 10s linear infinite}
+@keyframes m-intro-beam{from{translate:10% 0;opacity:.15}to{translate:-12% 0;opacity:.55}}
+.fx-intro .fx-lamp{animation:m-intro-beam 5s ease-in-out infinite alternate}
+@keyframes m-tile-race{from{translate:100% 0}to{translate:-100% 0}}
+.fx-tile .fx-red{animation:m-tile-race 5s linear infinite}
+@keyframes m-tile-corner{from{opacity:.25}to{opacity:.8}}
+.fx-tile .fx-frame{animation:m-tile-corner 3s ease-in-out infinite alternate}
+@keyframes m-tile-scan{from{translate:-65% 0}to{translate:85% 0}}
+.fx-tile .fx-cyan{animation:m-tile-scan 7s ease-in-out infinite alternate}
+@keyframes m-product-beam{from{translate:-15% 0;opacity:.15}to{translate:15% 0;opacity:.7}}
+.fx-product .fx-lamp{animation:m-product-beam 4s ease-in-out infinite alternate}
+@keyframes m-product-rail{from{translate:110% 0}to{translate:-110% 0}}
+.fx-product .fx-cyan{animation:m-product-rail 5.5s linear infinite}
+@keyframes m-product-index{from{translate:0 0}to{translate:-48px 0}}
+.fx-product .fx-dots{animation:m-product-index 4s linear infinite}
+@keyframes m-partner-rail{from{translate:100% 0}to{translate:-100% 0}}
+.fx-support .fx-red{animation:m-partner-rail 6s linear infinite}
+@keyframes m-partner-light{from{opacity:.12;translate:12% 0}to{opacity:.55;translate:-10% 0}}
+.fx-support .fx-lamp{animation:m-partner-light 6s ease-in-out infinite alternate}
+@keyframes m-footer-rail{from{translate:110% 0}to{translate:-110% 0}}
+.fx-footer .fx-cyan{animation:m-footer-rail 7s linear infinite}
+@keyframes m-section-heading{from{opacity:.55;translate:0 12px}to{opacity:1;translate:0 0}}
+.fx-heading.fx-enter{animation:m-section-heading 600ms ease-out both}
+@keyframes m-section-label{from{opacity:.35;translate:-9px 0}to{opacity:1;translate:0 0}}
+.fx-label.fx-enter{animation:m-section-label 480ms ease-out both}
+@keyframes m-section-copy{from{opacity:.65;translate:0 8px}to{opacity:1;translate:0 0}}
+.fx-copy.fx-enter{animation:m-section-copy 500ms ease-out both}
+@keyframes m-section-action{from{opacity:.6;translate:0 6px}to{opacity:1;translate:0 0}}
+.fx-action.fx-enter{animation:m-section-action 450ms ease-out both}
+@keyframes m-detail-cart{from{scale:1}to{scale:.96}}
+.detail-cart-pulse{animation:m-detail-cart 150ms 2 alternate}
+@keyframes m-card-press{from{scale:1}to{scale:.985}}
+.race-tile:active{animation:m-card-press 120ms both}
+@keyframes m-detail-chevron{from{color:#aab8c4}to{color:#00c8f4}}
+details[open] summary::marker{animation:m-detail-chevron 250ms both}
+@keyframes m-menu-item{from{opacity:.55;translate:0 -5px}to{opacity:1;translate:0 0}}
+.menu-open a{animation:m-menu-item 260ms ease-out both}
+.menu-open a:nth-child(2){animation-delay:35ms}.menu-open a:nth-child(3){animation-delay:70ms}.menu-open a:nth-child(4){animation-delay:105ms}.menu-open a:nth-child(5){animation-delay:140ms}.menu-open a:nth-child(6){animation-delay:175ms}
+.fx-enter{animation-delay:var(--fx-delay,0ms)!important}
+}
+@media(max-width:520px){.fx-hero .fx-red,.fx-hero .fx-cyan{height:2px}.fx-radar{opacity:.1}.fx-frame{inset:5px}}
+@media(prefers-reduced-motion:reduce){.fx-layer i{animation:none!important}}
