@@ -149,7 +149,7 @@ def run(base, browser):
     expect(ticker).to_have_css("animation-iteration-count", "infinite")
     expect(ticker).to_have_css("animation-play-state", "running")
     initial = ticker.evaluate("(el) => getComputedStyle(el).transform")
-    page.wait_for_function("(initial) => getComputedStyle(document.querySelector('.ticker-track')).transform !== initial", arg=initial)
+    expect(ticker).not_to_have_css("transform", initial, timeout=3000)
     assert page.locator(".ticker-group").count() == 2
     page.locator("[data-ticker-toggle]").click()
     expect(ticker).to_have_css("animation-play-state", "paused")
