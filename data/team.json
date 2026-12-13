@@ -3,11 +3,40 @@
   "events": [],
   "results": [],
   "media": [],
-  "news": [],
+  "news": [
+    {
+      "id": "website-ckmrt",
+      "title": "Website CKMRT diperbarui",
+      "date": "2026-12-13",
+      "category": "Website",
+      "description": "Website CKMRT kini menempatkan informasi tim balap, katalog aftermarket, media dan kontak dalam satu portal resmi. Pemesanan produk tetap melalui konfirmasi WhatsApp.",
+      "href": "/product.html",
+      "label": "Lihat katalog"
+    },
+    {
+      "id": "workshop-ghs41",
+      "title": "GHS41 mendukung CKMRT",
+      "date": "2026-12-13",
+      "category": "Workshop",
+      "description": "GHS41 merupakan bengkel pendukung CKMRT. Akses website bengkel secara langsung untuk informasi layanan dan booking. Tanggal ini adalah tanggal publikasi informasi di portal CKMRT, bukan tanggal awal kemitraan.",
+      "href": "https://ghs41.github.io/",
+      "label": "Website GHS41"
+    },
+    {
+      "id": "performance-series",
+      "title": "Kenali lini CKMRT Performance",
+      "date": "2026-12-13",
+      "category": "Produk",
+      "description": "Katalog CKMRT mencakup POWER X, SMART X, WIRE X, dan COIL X / COIL WIRE X. Spesifikasi, kecocokan motor, ketersediaan, dan harga akhir dikonfirmasi melalui admin.",
+      "href": "/product.html",
+      "label": "Jelajahi produk"
+    }
+  ],
   "partners": [
     {
       "name": "GHS41",
-      "role": "Workshop support"
+      "role": "Workshop support",
+      "website": "https://ghs41.github.io/"
     }
   ]
 }

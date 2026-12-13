@@ -16,3 +16,6 @@ One asset version across all 18 pages, seven browser widths, direct detail-to-ca
 
 ## Release 2.2
 Adds 28 named effects, including 20 continuous decorative tracks across hero, intros, race tiles, products, workshop support and footer, plus reveal/interaction motion. Decorative layers pause outside viewport; user pause and reduced motion override animation. Browser tests verify representative animation names, running/paused states and unchanged commerce behavior. Not a real telemetry display.
+
+## Workshop and news
+GHS41 website is https://ghs41.github.io/ (canonical URL from its own repository). News has three factual dated site updates, static readable cards, anchors, search and category filters. Keep data/team.json and public news cards synchronized; no automatic external news ingestion. Workshop links are direct, not a CKMRT booking intermediary.

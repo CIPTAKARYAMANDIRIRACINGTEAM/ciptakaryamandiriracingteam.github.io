@@ -67,3 +67,14 @@ assert "prefers-reduced-motion:reduce" in css
 for p in products:
     assert (root / "performance" / (p["id"] + ".html")).is_file()
 print(f"PASS: {len(pages)} pages, {checks} local links, no retired catalog images, 4 catalog items, unique IDs and current partner branding")
+
+team = json.loads((root / "data/team.json").read_text())
+assert team["partners"][0]["website"] == "https://ghs41.github.io/"
+assert len(team["news"]) >= 3
+assert len({n["id"] for n in team["news"]}) == len(team["news"])
+for n in team["news"]:
+    assert n["id"] in pages[root / "news.html"].ids
+    assert n["title"] in (root / "news.html").read_text()
+for path in ["index.html", "partners.html", "about.html", "contact.html", "news.html"]:
+    assert "https://ghs41.github.io/" in (root / path).read_text(), path
+print("PASS: workshop direct links and news archive consistency")
