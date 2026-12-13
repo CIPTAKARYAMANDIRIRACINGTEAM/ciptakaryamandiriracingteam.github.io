@@ -544,5 +544,17 @@
     "name": "racing-marquee",
     "selector": ".ticker-track",
     "requiresData": false
+  },
+  {
+    "id": "M92",
+    "name": "cart-flight",
+    "selector": ".cart-flight",
+    "requiresData": false
+  },
+  {
+    "id": "M93",
+    "name": "page-route-enter",
+    "selector": "main.route-enter",
+    "requiresData": false
   }
 ]

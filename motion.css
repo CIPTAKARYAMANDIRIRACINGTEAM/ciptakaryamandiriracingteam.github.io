@@ -299,3 +299,13 @@ html.motion-user-paused .ticker-group{min-width:0;width:100%;flex-wrap:wrap;gap:
 html.motion-user-paused .ticker-group[aria-hidden=true],html.motion-user-paused .ticker-toggle{display:none!important}
 
 @media(prefers-reduced-motion:no-preference){.card.motion-in.motion-filter{animation:m-product-reveal 450ms both,m-filter 240ms both}.fx-host.motion-offscreen::before,.fx-host.motion-offscreen::after{animation-play-state:paused!important}}
+
+/* Compositor-only interactive motion; decorative elements never intercept taps. */
+.cart-flight{position:fixed;z-index:60;pointer-events:none;left:0;top:0;display:grid;place-items:center;width:34px;height:34px;border:1px solid #00c8f4;border-radius:50%;background:#142b35;color:white;font-weight:900;transform:translate(var(--from-x),var(--from-y))}
+@media(prefers-reduced-motion:no-preference){
+@keyframes m-cart-flight{0%{transform:translate(var(--from-x),var(--from-y)) scale(1);opacity:1}70%{opacity:.9}100%{transform:translate(var(--to-x),var(--to-y)) scale(.35);opacity:0}}
+.cart-flight{animation:m-cart-flight .55s cubic-bezier(.2,.7,.25,1) both}
+@keyframes m-page-route-enter{from{opacity:.9;translate:0 4px}to{opacity:1;translate:0 0}}
+main.route-enter{animation:m-page-route-enter .3s ease-out both}
+.hero-art .fx-layer{translate:var(--parallax-x,0px) var(--parallax-y,0px);transition:translate .16s ease-out}
+}

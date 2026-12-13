@@ -16,3 +16,6 @@ Gallery supports approved local photos and videos, multi-image lightbox, calenda
 
 ### 3.0.2 — mobile screenshot repair
 Header is a single row at mobile widths, original logo artwork centered inside crop, header controls compact and labelled, floating back-to-top hidden at the top. Regression explicitly checks header dimensions, alignment, logo artwork coverage and mobile control size at 320–900 px.
+
+### Quality extension
+93 registered animation definitions including cart-flight and route entry. Pointer parallax is optional. Quality artifacts include per-selector reachability (not proof of every effect), accessibility findings, screenshots and local timing. Public smoke verifies CKMRT and GHS41 HTTP availability when Pages deploys; no messages sent.
