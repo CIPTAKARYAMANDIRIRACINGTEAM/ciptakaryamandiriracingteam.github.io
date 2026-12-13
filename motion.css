@@ -309,3 +309,8 @@ html.motion-user-paused .ticker-group[aria-hidden=true],html.motion-user-paused 
 main.route-enter{animation:m-page-route-enter .3s ease-out both}
 .hero-art .fx-layer{translate:var(--parallax-x,0px) var(--parallax-y,0px);transition:translate .16s ease-out}
 }
+
+
+/* Signature pacing, existing motion manifest retained. */
+@media(prefers-reduced-motion:no-preference){.ticker-track{animation-duration:18s}.hero-logo{animation-duration:850ms}.hero-copy h1{animation-duration:650ms}.speed-lines{animation-duration:6s}}
+@media(max-width:600px) and (prefers-reduced-motion:no-preference){.ticker-track{animation-duration:14s}}

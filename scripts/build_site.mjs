@@ -1,7 +1,7 @@
 import fs from "node:fs";
 import path from "node:path";
 const build=function build(products,team){
-const site="https://ciptakaryamandiriracingteam.github.io",ghs="https://ghs41.github.io/",wa="https://wa.me/6281374347075",ig="https://www.instagram.com/ckmrtofficial/",fb="https://www.facebook.com/ckmrtofficial/",v="3.2.0",out={};
+const site="https://ciptakaryamandiriracingteam.github.io",ghs="https://ghs41.github.io/",wa="https://wa.me/6281374347075",ig="https://www.instagram.com/ckmrtofficial/",fb="https://www.facebook.com/ckmrtofficial/",v="3.3.0",out={};
 const e=s=>String(s??"").replaceAll("&","&amp;").replaceAll("<","&lt;").replaceAll(">","&gt;").replaceAll('"',"&quot;").replaceAll("'","&#39;");
 const safe=s=>typeof s==="string"&&(/^\/(?!\/)[a-zA-Z0-9_./%#-]+$/.test(s)||s.startsWith("https://"))?e(s):"#";
 const a=(url,label,cl="button")=>`<a class="${cl}" href="${safe(url)}">${e(label)}</a>`;
@@ -44,6 +44,29 @@ page("404.html","Halaman tidak ditemukan","Kembali ke beranda CKMRT.",intro("404
 out["data/catalog.js"]="/* Generated from data/products.json. Do not edit. */\nconst products="+JSON.stringify(products)+";\n";
 out["sitemap.xml"]='<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'+Object.keys(out).filter(k=>k.endsWith(".html")&&!/^(404|New product|productDetail)/.test(k)).map(k=>"<url><loc>"+site+"/"+(k==="index.html"?"":k)+"</loc></url>").join("")+"</urlset>\n";
 for(const [file,markup] of Object.entries({"index.html":"<section class=\"wrap section live-news\" data-racing-feed=\"home\"><p class=\"eyebrow\">MOTORSPORT / NEWSWIRE</p><div class=\"sectionhead\"><h2>Berita balap motor</h2><a class=\"textlink\" href=\"/news.html\">Semua berita ↗</a></div><p data-race-status role=\"status\">Memuat berita dari media...</p><div class=\"race-feed-grid\" data-race-grid></div><p data-race-empty hidden>Belum ada berita yang cocok.</p><p class=\"small\"><a href=\"https://news.google.com/search?q=balap%20motor&amp;hl=id&amp;gl=ID&amp;ceid=ID%3Aid\">Cari berita balap di Google News ↗</a></p></section>","news.html":"<section class=\"wrap section live-news\" data-racing-feed=\"archive\"><p class=\"eyebrow\">MOTORSPORT / NEWSWIRE</p><div class=\"sectionhead\"><h2>Berita balap motor</h2></div><p data-race-status role=\"status\">Memuat berita dari media...</p><div class=\"race-feed-controls\"><input type=\"search\" data-race-query aria-label=\"Cari berita balap\" placeholder=\"Cari judul atau media\"><select data-race-category aria-label=\"Kategori balap\"><option value=\"\">Semua balap</option><option>Drag Bike</option><option>Road Race</option><option>MotoGP</option><option>WorldSBK</option><option>Asia Road Racing</option><option>Motocross</option><option>Enduro &amp; Rally</option><option>Balap lainnya</option></select></div><div class=\"race-feed-grid\" data-race-grid></div><p data-race-empty hidden>Belum ada berita yang cocok.</p><button class=\"button outline\" type=\"button\" data-race-more hidden>Muat lebih banyak</button><p class=\"small\"><a href=\"https://news.google.com/search?q=balap%20motor&amp;hl=id&amp;gl=ID&amp;ceid=ID%3Aid\">Cari berita balap di Google News ↗</a></p></section>"})){out[file]=out[file].replace("connect-src 'self'","connect-src 'self' https://raw.githubusercontent.com");const marker=file==="index.html"?"</main>":"<section class=\"wrap section\" ><div class=\"news-controls\"";out[file]=out[file].replace(marker,markup+marker);}
+const signature=(html,file)=>{
+ if(file==="index.html"){
+ html=html.replace('<div class="hero-kicker"><i></i> CKMRT / INDONESIA</div>','<div class="hero-kicker"><i></i> CIPTA KARYA MANDIRI RACING TEAM</div>')
+ .replace('<h1>LOCAL PRIDE.<br><span class="hero-accent">GLOBAL RIDE.</span><em>BUILT TO RACE. DRIVEN BY PERFORMANCE.</em></h1>','<h1><span class="hero-line">LOCAL PRIDE.</span><span class="hero-accent">GLOBAL RIDE.</span><em>BUILT TO RACE. DRIVEN BY PERFORMANCE.</em></h1>')
+ .replace('Cipta Karya Mandiri Racing Team. Dari bengkel ke sirkuit — semangat balap dan pengembangan aftermarket lokal.','Tim balap Indonesia. Dari paddock ke sirkuit, dari semangat kompetisi ke pengembangan produk performance.')
+ .replace('JELAJAHI CKMRT <span','JELAJAHI RACING DIVISION <span')
+ .replace('IDENTITAS CKMRT<b>RACING DIVISION / INDONESIA</b>','CKMRT<b>RACING DIVISION / INDONESIA</b>')
+ .replace('<h2>Dari bengkel ke sirkuit.</h2>','<h2>Lebih dari sekadar balap.</h2><p class="section-deck">Jelajahi tim, kompetisi, media dan bengkel pendukung kami.</p>')
+ .replace('<h2>Produk CKMRT.</h2>','<h2>Performance series.</h2>')
+ .replace('<h2>Berita terbaru.</h2>','<h2>Kabar resmi CKMRT.</h2>')
+ .replace('<h2>Berita balap motor</h2>','<h2>Racing news.</h2>')
+ .replace('<p class="eyebrow">MOTORSPORT / NEWSWIRE</p>','<p class="eyebrow">02 / MOTORSPORT NEWSWIRE</p>');
+ const start=html.indexOf('<section class="wrap section live-news"'),end=html.indexOf("</section>",start)+10,insert=html.indexOf('<section class="wrap section" ><div class="sectionhead"><div><p class="eyebrow">02 / PERFORMANCE');
+ if(start<0||end<10||insert<0||insert>start)throw Error("home section layout missing");
+ const feed=html.slice(start,end);html=html.slice(0,start)+html.slice(end);html=html.slice(0,insert)+feed+html.slice(insert);
+ html=html.replace('02 / PERFORMANCE','03 / PERFORMANCE').replace('03 / MEDIA','04 / TEAM JOURNAL');
+ }else{
+ html=html.replace('TEAM<br><em>UPDATES.</em>','RACING<br><em>NEWS.</em>').replace('Berita tim, produk dan aktivitas resmi.','Berita balap motor nasional dan internasional, serta pengumuman resmi CKMRT.')
+ .replace('<section class="wrap section" ><div class="news-controls"','<section class="wrap section" ><p class="eyebrow">CKMRT / TEAM JOURNAL</p><h2>Kabar resmi tim.</h2><div class="news-controls"');
+ }
+ return html;
+};
+for(const file of ["index.html","news.html"])out[file]=signature(out[file],file);
 return out;
 };
 const root=path.resolve(import.meta.dirname,"..");
