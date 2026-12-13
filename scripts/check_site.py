@@ -34,7 +34,7 @@ for path, page in pages.items():
     assert 'name="viewport"' in content and '<html lang="id">' in content
     assert page.headings == 1, path
     assert "/assets/ckmrt-logo.jpg" in content, path
-    assert "20261213.4" in content, path
+    assert "20261213.6" in content, path
     for link in page.links:
         u = urlsplit(link)
         if u.scheme or u.netloc:
@@ -61,8 +61,8 @@ assert len(shop.adds) == 4
 assert products == json.loads((root / "data/products.json").read_text())
 motion = json.loads((root / "data/motion.json").read_text())
 css = (root / "motion.css").read_text()
-assert len(motion) == len({m["id"] for m in motion}) == 60
-assert all("@keyframes m-" + m["name"] in css and m["selector"] in css for m in motion)
+assert len(motion) == len({m["id"] for m in motion}) == 62
+assert all(("@keyframes m-" + m["name"] in css or "@keyframes " + m["name"] in css) and m["selector"] in css for m in motion)
 assert "prefers-reduced-motion:reduce" in css
 for p in products:
     assert (root / "performance" / (p["id"] + ".html")).is_file()

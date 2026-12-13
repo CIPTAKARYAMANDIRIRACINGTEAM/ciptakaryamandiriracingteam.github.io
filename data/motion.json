@@ -134,7 +134,7 @@
   {
     "id": "M23",
     "name": "link-arrow",
-    "selector": ".tile-arrow",
+    "selector": ".race-tile:hover .tile-arrow",
     "requiresData": false
   },
   {
@@ -357,6 +357,18 @@
     "id": "M60",
     "name": "footer",
     "selector": ".foot.motion-in",
+    "requiresData": false
+  },
+  {
+    "id": "M61",
+    "name": "telemetry-bar",
+    "selector": ".race-telemetry i",
+    "requiresData": false
+  },
+  {
+    "id": "M62",
+    "name": "hero-sweep",
+    "selector": ".hero-sweep",
     "requiresData": false
   }
 ]

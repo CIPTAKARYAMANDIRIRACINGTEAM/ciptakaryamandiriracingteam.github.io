@@ -20,7 +20,7 @@ def server():
 
 def run(base, browser):
     errors = []
-    for width in (320, 390, 768, 1440):
+    for width in (320, 360, 390, 768, 900, 1024, 1440):
         ctx = browser.new_context(viewport={"width": width, "height": 900})
         page = ctx.new_page()
         page.on("pageerror", lambda err: errors.append(str(err)))
@@ -34,6 +34,7 @@ def run(base, browser):
             if width <= 900:
                 page.locator("[data-menu]").click()
                 expect(page.locator("#site-nav")).to_be_visible()
+                assert page.evaluate("document.documentElement.scrollWidth <= innerWidth + 1"), (width, path, "open menu")
                 page.keyboard.press("Escape")
                 expect(page.locator("#site-nav")).to_be_hidden()
             assert not page.locator('img[src*="wawang"],img[src*="banner"],video,img[src*="/img/produk/"]').count()
@@ -66,6 +67,13 @@ def run(base, browser):
     page.locator("[data-open-cart]").click()
     expect(page.locator("#quick-cart")).to_be_visible()
     expect(page.locator("[data-quick-items]")).to_contain_text("POWER X")
+    quick_qty = page.get_by_role("spinbutton", name="Jumlah cepat POWER X")
+    quick_qty.fill("2")
+    quick_qty.press("Tab")
+    expect(page.locator("[data-quick-total]")).to_contain_text("Rp1.500.000")
+    quick_qty.fill("1")
+    quick_qty.press("Tab")
+    expect(page.locator("[data-quick-total]")).to_contain_text("Rp750.000")
     page.locator("[data-close-cart]").click()
     expect(page.locator("#quick-cart")).to_be_hidden()
     expect(page.locator("[data-total]")).to_contain_text("Rp750.000")
@@ -100,6 +108,11 @@ def run(base, browser):
     page.reload()
     expect(page.locator("[data-cart-count]")).to_have_text("(2)")
     expect(page.get_by_role("spinbutton")).to_have_count(1)
+    page.goto(base + "/performance/power-x.html")
+    page.locator("[data-detail-add]").click()
+    expect(page.locator("[data-detail-feedback]")).to_contain_text("ditambahkan")
+    page.goto(base + "/product.html")
+    expect(page.get_by_role("spinbutton", name="Jumlah POWER X")).to_have_value("1")
     page.goto(base + "/contact.html")
     page.locator("#nama").fill("QA")
     page.locator("#pesan").fill("Tes kontak")
@@ -111,6 +124,14 @@ def run(base, browser):
     expect(page.locator("#lightbox")).to_be_visible()
     page.keyboard.press("Escape")
     expect(page.locator("#lightbox")).to_be_hidden()
+    page.goto(base + "/")
+    expect(page.locator(".speed-lines")).to_have_css("animation-iteration-count", "infinite")
+    page.locator(".motion-control").click()
+    expect(page.locator(".speed-lines")).to_have_css("animation-name", "none")
+    page.reload()
+    expect(page.locator(".motion-control")).to_have_attribute("aria-pressed", "true")
+    page.locator(".motion-control").click()
+    expect(page.locator(".motion-control")).to_have_attribute("aria-pressed", "false")
     ctx.close()
     ctx = browser.new_context(reduced_motion="reduce")
     page = ctx.new_page()
@@ -132,4 +153,4 @@ with server() as base, sync_playwright() as pw:
         run(base, browser)
     finally:
         browser.close()
-print("PASS: browser navigation, four viewport widths, assets, cart, search, quantity, persistence, validation, intercepted WhatsApp and no-JS fallback")
+print("PASS: browser navigation, seven viewport widths, assets, cart, search, quantity, persistence, validation, intercepted WhatsApp and no-JS fallback")

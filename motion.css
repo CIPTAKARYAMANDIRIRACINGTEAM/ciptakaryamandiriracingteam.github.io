@@ -21,13 +21,13 @@
 .hero-copy{animation:m-hero-copy 600ms both}
 /* M07 speed-lines */
 @keyframes m-speed-lines{from{transform:translateX(-16%)}to{transform:translateX(16%)}}
-.speed-lines{animation:m-speed-lines 5s linear 2 alternate both}
+.speed-lines{animation:m-speed-lines 7s linear infinite alternate}
 /* M08 orbit */
 @keyframes m-orbit{from{rotate:-15deg}to{rotate:15deg}}
-.track-orbit{animation:m-orbit 9s ease-in-out 2 alternate both}
+.track-orbit{animation:m-orbit 14s ease-in-out infinite alternate}
 /* M09 grid-drift */
 @keyframes m-grid-drift{from{background-position:0 0}to{background-position:32px 32px}}
-.circuit-grid{animation:m-grid-drift 8s linear 2 both}
+.circuit-grid{animation:m-grid-drift 12s linear infinite}
 /* M10 hero-title */
 @keyframes m-hero-title{from{opacity:.2;translate:-14px 0}to{opacity:1;translate:0 0}}
 .hero-copy h1{animation:m-hero-title 750ms both}
@@ -69,7 +69,7 @@ nav a[aria-current]:after{animation:m-nav-active 400ms both}
 .button:focus-visible{animation:m-button-focus 180ms both}
 /* M23 link-arrow */
 @keyframes m-link-arrow{from{translate:0 0}to{translate:3px -3px}}
-.tile-arrow{animation:m-link-arrow 350ms 2 alternate}
+.race-tile:hover .tile-arrow{animation:m-link-arrow 350ms 2 alternate}
 /* M24 top-hover */
 @keyframes m-top-hover{from{translate:0 0}to{translate:0 -4px}}
 .back-top:hover{animation:m-top-hover 220ms both}
@@ -187,4 +187,4 @@ a[href^='https://wa.me']:hover{animation:m-whatsapp 300ms both}
 @media(prefers-reduced-motion:no-preference){
 @keyframes telemetry-bar{0%,100%{scale:1 .25}50%{scale:1 .95}}
 @keyframes hero-sweep{from{translate:-100% 0}to{translate:100% 0}}
-.race-telemetry i{animation:telemetry-bar 1.3s ease-in-out 8 alternate}.race-telemetry i:nth-child(2n){animation-delay:180ms}.race-telemetry i:nth-child(3n){animation-delay:420ms}.race-telemetry i:nth-child(5n){animation-delay:600ms}.hero-sweep{animation:hero-sweep 2.5s ease-in-out 2 both}}
+.race-telemetry i{animation:telemetry-bar 1.7s ease-in-out infinite alternate}.race-telemetry i:nth-child(2n){animation-delay:180ms}.race-telemetry i:nth-child(3n){animation-delay:420ms}.race-telemetry i:nth-child(5n){animation-delay:600ms}.hero-sweep{animation:hero-sweep 6s ease-in-out infinite}}
