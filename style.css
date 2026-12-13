@@ -63,3 +63,6 @@ footer{background:#08090c;border-top:1px solid #33414e}.foot .brand-crop{margin-
 @media(max-width:850px){.hero-grid{grid-template-columns:1fr;min-height:0;gap:0}.hero-copy{padding:3rem 0 1.5rem}.hero-copy h1{font-size:clamp(3.1rem,12vw,5.8rem)}.hero-art{min-height:0;aspect-ratio:1.5;margin-bottom:2rem}.logo-stage{inset:8% 0}.hero-logo{width:170%}.nav{min-height:0}.brand-crop{width:124px;height:56px}.brand-crop img{width:225px}.ticker{background:linear-gradient(110deg,#b80e28,#161e2b 65%)}}
 @media(max-width:400px){.brand-crop{width:112px;height:50px}.brand-crop img{width:203px}.hero-copy h1{font-size:clamp(2.8rem,12vw,3.8rem)}.art-caption{font-size:.52rem}.art-caption b{font-size:.52rem}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}.button:hover,.card:hover{transform:none}}
+
+/* Center original wide logo within its cropped frame, without changing its proportions. */
+.brand-crop img,.hero-logo{position:absolute;top:50%;left:50%;translate:-50% -50%}.logo-stage{display:block}.hero-logo{margin:0}.brand-crop img{margin:0}
