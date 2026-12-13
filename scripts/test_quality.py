@@ -25,7 +25,7 @@ with server() as base, sync_playwright() as pw:
     for name in ("chromium", "firefox", "webkit"):
         browser = getattr(pw, name).launch()
         try:
-            for width in (390, 1440):
+            for width in (320, 390, 412, 1440):
                 ctx = browser.new_context(viewport={"width": width, "height": 900}, reduced_motion="reduce")
                 page = ctx.new_page()
                 errors = []
@@ -36,7 +36,8 @@ with server() as base, sync_playwright() as pw:
                     assert page.evaluate("document.documentElement.scrollWidth <= innerWidth+1"), (name, width, url)
                     expect(page.locator("h1")).to_be_visible()
                     expect(page.locator(".workshop-nav")).to_have_attribute("href", "https://ghs41.github.io/")
-                    if width == 390:
+                    if width <= 900:
+                        assert page.locator("header").bounding_box()["height"] <= 82, (name,width,url)
                         page.locator("[data-menu]").click()
                         expect(page.locator("#site-nav")).to_be_visible()
                         page.keyboard.press("Escape")

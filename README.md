@@ -13,3 +13,6 @@ Run node scripts/build_site.mjs --check, python scripts/check_site.py, node --ch
 
 ### 3.0.1
 Gallery supports approved local photos and videos, multi-image lightbox, calendar countdown and result filtering by season/class. Synthetic fixtures exercise these code paths without publishing fake racing data. Clear cart requires confirmation; test checks cross-tab synchronization.
+
+### 3.0.2 — mobile screenshot repair
+Header is a single row at mobile widths, original logo artwork centered inside crop, header controls compact and labelled, floating back-to-top hidden at the top. Regression explicitly checks header dimensions, alignment, logo artwork coverage and mobile control size at 320–900 px.

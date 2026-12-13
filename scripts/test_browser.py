@@ -20,7 +20,7 @@ def server():
 
 def run(base, browser):
     errors = []
-    for width in (320, 360, 390, 768, 900, 1024, 1440):
+    for width in (320, 360, 390, 412, 768, 900, 1024, 1440):
         ctx = browser.new_context(viewport={"width": width, "height": 900})
         page = ctx.new_page()
         page.on("pageerror", lambda err: errors.append(str(err)))
@@ -32,6 +32,22 @@ def run(base, browser):
             assert page.evaluate("document.documentElement.scrollWidth <= innerWidth + 1"), (width, path)
             assert page.get_by_text("GHS41", exact=True).count() >= 1, path
             expect(page.locator("nav .workshop-nav")).to_have_attribute("href", "https://ghs41.github.io/")
+            if width <= 900:
+                page.locator("header").evaluate("(el) => el.getBoundingClientRect()")
+                boxes = page.evaluate("""() => {
+                    const box = s => {const r=document.querySelector(s).getBoundingClientRect();return {x:r.x,y:r.y,w:r.width,h:r.height,right:r.right,bottom:r.bottom}};
+                    return {header:box('header'),logo:box('header .brand-crop'),image:box('header .brand-crop img'),menu:box('[data-menu]'),cart:box('[data-header-cart]'),motion:box('.motion-control')};
+                }""")
+                assert boxes["header"]["h"] <= 82, (width, path, boxes)
+                for control in ("menu","cart","motion"):
+                    assert boxes[control]["w"] >= 43 and boxes[control]["h"] >= 43, (width,path,control,boxes)
+                    assert boxes[control]["right"] <= width+1, (width,path,control,boxes)
+                    assert abs(boxes[control]["y"]+boxes[control]["h"]/2 - boxes["logo"]["y"]-boxes["logo"]["h"]/2) <= 4, (width,path,control,boxes)
+                # Verify the actual logo artwork (not just img element) is within crop.
+                logo, img = boxes["logo"], boxes["image"]
+                assert abs((img["x"]+img["w"]/2)-(logo["x"]+logo["w"]/2)) <= 2, (width,path,boxes)
+                assert abs((img["y"]+img["h"]/2)-(logo["y"]+logo["h"]/2)) <= 2, (width,path,boxes)
+                assert img["w"]*.54 <= logo["w"]+1 and img["h"]*.45 <= logo["h"]+1, (width,path,boxes)
             if width <= 900:
                 page.locator("[data-menu]").click()
                 expect(page.locator("#site-nav")).to_be_visible()
@@ -228,4 +244,4 @@ with server() as base, sync_playwright() as pw:
         run(base, browser)
     finally:
         browser.close()
-print("PASS: browser navigation, seven viewport widths, assets, cart, search, quantity, persistence, validation, intercepted WhatsApp and no-JS fallback")
+print("PASS: browser navigation, eight viewport widths, assets, cart, search, quantity, persistence, validation, intercepted WhatsApp and no-JS fallback")
