@@ -1,7 +1,7 @@
 import fs from "node:fs";
 import path from "node:path";
 const build=function build(products,team){
-const site="https://ciptakaryamandiriracingteam.github.io",ghs="https://ghs41.github.io/",wa="https://wa.me/6281374347075",ig="https://www.instagram.com/ckmrtofficial/",fb="https://www.facebook.com/ckmrtofficial/",v="3.3.0",out={};
+const site="https://ciptakaryamandiriracingteam.github.io",ghs="https://ghs41.github.io/",wa="https://wa.me/6281374347075",ig="https://www.instagram.com/ckmrtofficial/",fb="https://www.facebook.com/ckmrtofficial/",v="3.4.0",out={};
 const e=s=>String(s??"").replaceAll("&","&amp;").replaceAll("<","&lt;").replaceAll(">","&gt;").replaceAll('"',"&quot;").replaceAll("'","&#39;");
 const safe=s=>typeof s==="string"&&(/^\/(?!\/)[a-zA-Z0-9_./%#-]+$/.test(s)||s.startsWith("https://"))?e(s):"#";
 const a=(url,label,cl="button")=>`<a class="${cl}" href="${safe(url)}">${e(label)}</a>`;
@@ -67,6 +67,25 @@ const signature=(html,file)=>{
  return html;
 };
 for(const file of ["index.html","news.html"])out[file]=signature(out[file],file);
+const compact=(html,file)=>{
+ if(file==="index.html"){
+ const start=html.indexOf('<section class="wrap section live-news"'),end=html.indexOf("</section>",start)+10;
+ const product=html.indexOf('<section class="wrap section" ><div class="sectionhead"><div><p class="eyebrow">03 / PERFORMANCE'),productEnd=html.indexOf("</section>",product)+10;
+ if(start<0||product<end||productEnd<product)throw Error("Unexpected home structure");
+ const feed=html.slice(start,end).replace("02 / MOTORSPORT NEWSWIRE","03 / MEDIA").replace("Racing news.","Berita balap").replace('data-racing-feed="home"','data-racing-feed="home" id="racing-feed"').replace('<p class="small"><a href="https://news.google.com/search?q=balap%20motor&amp;hl=id&amp;gl=ID&amp;ceid=ID%3Aid">Cari berita balap di Google News ↗</a></p>','<a class="button outline home-news-all" href="/news.html">Lihat semua berita balap ↗</a>');
+ const products=html.slice(product,productEnd).replace('class="wrap section"','class="wrap section home-performance"').replace("03 / PERFORMANCE","02 / PERFORMANCE").replace("Performance series.","Produk CKMRT").replaceAll('<p>Konfirmasi kecocokan motor, stok dan harga akhir.</p>','');
+ html=html.slice(0,start)+products+html.slice(end,product)+feed+html.slice(productEnd);
+ html=html.replace('Tim balap Indonesia. Dari paddock ke sirkuit, dari semangat kompetisi ke pengembangan produk performance.','Tim balap dan pengembang produk performance Indonesia. Didukung GHS41.')
+ .replace('<h2>Lebih dari sekadar balap.</h2><p class="section-deck">Jelajahi tim, kompetisi, media dan bengkel pendukung kami.</p>','<h2>Jelajahi CKMRT</h2>')
+ .replace('<p class="eyebrow">04 / TEAM JOURNAL</p>','<p class="eyebrow">04 / TEAM JOURNAL</p>')
+ .replace('<h2>Kabar resmi CKMRT.</h2>','<h2>Kabar resmi tim</h2>')
+ .replace('<div class="news-preview-grid">','<div class="news-preview-grid home-journal">');
+ }else if(file==="news.html"){
+ html=html.replace('data-racing-feed="archive"','data-racing-feed="archive" id="racing-feed"').replace('<h2>Berita balap motor</h2>','<h2>Berita terbaru</h2>');
+ }
+ return html;
+};
+for(const file of ["index.html","news.html"])out[file]=compact(out[file],file);
 return out;
 };
 const root=path.resolve(import.meta.dirname,"..");

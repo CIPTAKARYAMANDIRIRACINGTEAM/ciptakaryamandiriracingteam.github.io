@@ -25,7 +25,11 @@ with server() as base,sync_playwright() as pw:
   expect(page.locator(".race-feed-card")).to_have_count(18)
   expect(page.locator(".race-feed-card a").first).to_have_attribute("rel","noopener noreferrer")
   page.goto(base+"/")
-  expect(page.locator(".race-feed-card")).to_have_count(6)
+  expect(page.locator(".race-feed-card")).to_have_count(3)
+  if width<=600:
+   assert page.locator(".home-performance .card").first.bounding_box()["width"] >= width-34
+   assert page.locator(".home-performance .card").first.bounding_box()["height"] < 220
+   assert page.locator("[data-racing-feed=home]").bounding_box()["height"] < 750
   assert not errors,errors
   ctx.close()
  ctx=browser.new_context()

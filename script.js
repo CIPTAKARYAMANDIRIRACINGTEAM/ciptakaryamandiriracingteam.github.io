@@ -160,7 +160,7 @@ if(art&&matchMedia("(pointer:fine)").matches){let pending=false,x=0,y=0;const re
 /* Racing news: prefer valid local snapshot, then refresh from public raw feed. */
 (()=>{const root=document.querySelector("[data-racing-feed]");if(!root)return;
 const by=s=>root.querySelector(s),grid=by("[data-race-grid]"),status=by("[data-race-status]"),q=by("[data-race-query]"),cat=by("[data-race-category]"),more=by("[data-race-more]");
-const home=root.dataset.racingFeed==="home";let items=[],limit=home?6:18,stamp=0,loaded=false;
+const home=root.dataset.racingFeed==="home";let items=[],limit=home?3:18,stamp=0,loaded=false;
 const categories=new Set(["Drag Bike","Road Race","MotoGP","WorldSBK","Asia Road Racing","Motocross","Enduro & Rally","Balap lainnya"]);
 const valid=a=>{try{return a&&typeof a.title==="string"&&a.title.trim()&&typeof a.source==="string"&&categories.has(a.category)&&new URL(a.url).protocol==="https:"&&Number.isFinite(Date.parse(a.date))}catch{return false}};
 const fmt=s=>s&&Number.isFinite(Date.parse(s))?new Intl.DateTimeFormat("id-ID",{dateStyle:"medium",timeStyle:"short",timeZone:"Asia/Jakarta"}).format(new Date(s)):"";
