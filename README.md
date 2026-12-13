@@ -22,3 +22,6 @@ Open http://localhost:8000, verify mobile/desktop layout, product filtering, car
 
 ## Regression suite
 Run `python -m pip install playwright`, `python -m playwright install chromium`, and `python scripts/test_browser.py`. The browser suite intercepts WhatsApp navigation; no real messages are sent. Automated tests are not a substitute for checking the actual contact number and final deployment.
+
+## Brand identity
+The original CKMRT logo was restored unchanged from historical commit 3522c3a (original img/banner/IMG_0230.JPEG.jpg) to assets/ckmrt-logo.jpg. The website theme uses red, cyan, silver and black. Motion is progressively enhanced and respects reduced-motion preferences. No retired workshop media have been restored.

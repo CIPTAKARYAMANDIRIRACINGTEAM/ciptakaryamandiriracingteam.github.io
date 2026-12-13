@@ -68,3 +68,12 @@ const contact=document.querySelector("[data-contact]");
 if(contact){contact.hidden=false;prepareForm(contact);contact.addEventListener("submit",event=>{if(!validText(contact)||!contact.reportValidity())return;const d=new FormData(contact);const message=["Halo CKMRT,","Nama: "+dataText(d,"nama"),"Keperluan: "+dataText(d,"topik"),"Pesan: "+dataText(d,"pesan")].join("\n");window.location.assign(wa+"?text="+encodeURIComponent(message));});}
 window.addEventListener("storage",event=>{if(event.key!==key&&event.key!==null)return;try{cart=sanitize(JSON.parse(event.newValue||"{}"));}catch{cart={};}render();});
 render();
+
+/* Progressive motion: content stays visible if JavaScript or observers are unavailable. */
+const motion=window.matchMedia("(prefers-reduced-motion: reduce)");
+if("IntersectionObserver" in window&&!motion.matches){
+ const observer=new IntersectionObserver(entries=>{for(const entry of entries){if(entry.isIntersecting){entry.target.classList.add("motion-in");observer.unobserve(entry.target);}}},{threshold:.12});
+ document.querySelectorAll(".sectionhead,.card,.support-inner,.split>.panel,.split>div:first-child").forEach(el=>observer.observe(el));
+}
+const progress=document.querySelector(".scroll-progress");
+if(progress){let pending=false;const update=()=>{const root=document.documentElement;const max=root.scrollHeight-innerHeight;const value=max>0?Math.max(0,Math.min(1,scrollY/max)):0;progress.style.transform="scaleX("+value+")";pending=false;};const queue=()=>{if(!pending){pending=true;requestAnimationFrame(update);}};addEventListener("scroll",queue,{passive:true});addEventListener("resize",queue,{passive:true});update();}

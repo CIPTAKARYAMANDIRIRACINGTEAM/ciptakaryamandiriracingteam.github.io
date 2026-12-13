@@ -28,6 +28,7 @@ def run(base, browser):
             response = page.goto(base + path)
             assert response.status == 200, path
             expect(page.locator("h1")).to_have_count(1)
+            expect(page.locator("header img[src='/assets/ckmrt-logo.jpg']")).to_have_count(1)
             assert page.evaluate("document.documentElement.scrollWidth <= innerWidth + 1"), (width, path)
             assert page.get_by_text("GHS41", exact=True).count() >= 1, path
             assert not page.locator('img[src*="wawang"],img[src*="banner"],video').count()
@@ -90,6 +91,12 @@ def run(base, browser):
     page.locator("[data-contact] button").click()
     page.wait_for_url("https://wa.me/**")
     assert "Tes kontak" in parse_qs(urlparse(requests[-1]).query)["text"][0]
+    ctx.close()
+    ctx = browser.new_context(reduced_motion="reduce")
+    page = ctx.new_page()
+    page.goto(base + "/")
+    expect(page.locator(".hero-logo")).to_be_visible()
+    assert page.locator(".hero-logo").evaluate("(el) => getComputedStyle(el).animationName") == "none"
     ctx.close()
     ctx = browser.new_context(java_script_enabled=False)
     page = ctx.new_page()

@@ -32,6 +32,8 @@ for path, page in pages.items():
     assert "bmc" not in content and "rahmatech" not in content
     assert 'name="viewport"' in content and '<html lang="id">' in content
     assert page.headings == 1, path
+    assert "/assets/ckmrt-logo.jpg" in content, path
+    assert "20261213.3" in content, path
     for link in page.links:
         u = urlsplit(link)
         if u.scheme or u.netloc:
@@ -47,6 +49,8 @@ for path, page in pages.items():
 assert {p.resolve() for p in (root / "img").rglob("*") if p.is_file()} == refs, "unused historical media"
 assert len(refs) == 20
 assert not (root / "relasi.css").exists()
+assert (root / "assets" / "ckmrt-logo.jpg").is_file()
+assert "#b7ff38" not in (root / "style.css").read_text(encoding="utf-8").lower()
 script = (root / "script.js").read_text(encoding="utf-8")
 products = json.loads(re.search(r"const products=(\[.*?\]);", script).group(1))
 shop = pages[root / "product.html"]
