@@ -238,10 +238,11 @@ def run(base, browser):
     ctx.close()
     assert not errors, errors
 
-with server() as base, sync_playwright() as pw:
-    browser = pw.chromium.launch()
-    try:
-        run(base, browser)
-    finally:
-        browser.close()
-print("PASS: browser navigation, eight viewport widths, assets, cart, search, quantity, persistence, validation, intercepted WhatsApp and no-JS fallback")
+if __name__ == '__main__':
+    with server() as base, sync_playwright() as pw:
+        browser = pw.chromium.launch()
+        try:
+            run(base, browser)
+        finally:
+            browser.close()
+    print("PASS: browser navigation, eight viewport widths, assets, cart, search, quantity, persistence, validation, intercepted WhatsApp and no-JS fallback")
