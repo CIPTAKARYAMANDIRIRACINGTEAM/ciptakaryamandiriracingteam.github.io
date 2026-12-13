@@ -183,3 +183,8 @@ a[href^='https://wa.me']:hover{animation:m-whatsapp 300ms both}
 .foot.motion-in{animation:m-footer 450ms both}
 }
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+
+@media(prefers-reduced-motion:no-preference){
+@keyframes telemetry-bar{0%,100%{scale:1 .25}50%{scale:1 .95}}
+@keyframes hero-sweep{from{translate:-100% 0}to{translate:100% 0}}
+.race-telemetry i{animation:telemetry-bar 1.3s ease-in-out 8 alternate}.race-telemetry i:nth-child(2n){animation-delay:180ms}.race-telemetry i:nth-child(3n){animation-delay:420ms}.race-telemetry i:nth-child(5n){animation-delay:600ms}.hero-sweep{animation:hero-sweep 2.5s ease-in-out 2 both}}
