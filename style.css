@@ -227,7 +227,7 @@ footer{background:#10151a}
 @media(max-width:900px){
  html{scroll-padding-top:82px}
  .header .nav{min-height:68px;grid-template-columns:minmax(0,1fr) auto auto;gap:8px;padding-block:3px}
- .header .brand-crop{width:clamp(114px,36vw,136px);height:60px}
+ .header .brand-crop{width:clamp(114px,36vw,132px);height:60px}
  .header .header-tools{grid-column:2;grid-row:1;gap:0}
  .header .nav-cta{width:44px;min-width:44px;height:44px;padding:0}
  .header .menu-toggle{grid-column:3;grid-row:1;display:inline-flex;align-items:center;justify-content:center;gap:7px;min-width:82px;width:auto;height:44px;padding:0 10px;font-size:.78rem;font-weight:750}
