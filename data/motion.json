@@ -538,5 +538,11 @@
     "name": "menu-item",
     "selector": ".menu-open a",
     "requiresData": false
+  },
+  {
+    "id": "M91",
+    "name": "racing-marquee",
+    "selector": ".ticker-track",
+    "requiresData": false
   }
 ]

@@ -61,7 +61,7 @@ assert len(shop.adds) == 4
 assert products == json.loads((root / "data/products.json").read_text())
 motion = json.loads((root / "data/motion.json").read_text())
 css = (root / "motion.css").read_text()
-assert len(motion) == len({m["id"] for m in motion}) == 90
+assert len(motion) == len({m["id"] for m in motion}) == 91
 assert all(("@keyframes m-" + m["name"] in css or "@keyframes " + m["name"] in css) and m["selector"] in css for m in motion)
 assert "prefers-reduced-motion:reduce" in css
 for p in products:

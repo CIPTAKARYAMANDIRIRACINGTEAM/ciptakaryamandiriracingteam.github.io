@@ -274,3 +274,26 @@ details[open] summary::marker{animation:m-detail-chevron 250ms both}
 }
 @media(max-width:520px){.fx-hero .fx-red,.fx-hero .fx-cyan{height:2px}.fx-radar{opacity:.1}.fx-frame{inset:5px}}
 @media(prefers-reduced-motion:reduce){.fx-layer i{animation:none!important}}
+
+/* M91 — seamless racing slogan marquee; cloned text is hidden from AT. */
+.racing-marquee{position:relative;display:flex;align-items:stretch;overflow:hidden;isolation:isolate;background:linear-gradient(105deg,#a90d28 0%,#151d28 36%,#0b141e 100%);border-top:1px solid #ff354c88;border-bottom:1px solid #00c8f466;min-height:54px}
+.ticker-viewport{min-width:0;flex:1;overflow:hidden;position:relative;display:flex;align-items:center}
+.ticker-track{display:flex;flex:none;width:max-content;align-items:center;will-change:transform}
+.ticker-group{display:flex;flex:none;min-width:100vw;justify-content:space-around;align-items:center;gap:clamp(2rem,5vw,5rem);padding:1rem clamp(1rem,3vw,3rem)}
+.racing-marquee .ticker-group span{display:inline-flex;align-items:center;flex:none;white-space:nowrap;font-weight:950;font-style:italic;font-size:clamp(.85rem,1.4vw,1.12rem);letter-spacing:.15em;color:#f2f5f8}
+.racing-marquee .ticker-group span:before{content:"◆";color:#00c8f4;margin-right:clamp(.8rem,2vw,1.8rem);font-size:.8em}
+.racing-marquee .ticker-group span:nth-child(2n):before{color:#ff5368}
+.ticker-toggle{flex:none;width:46px;min-height:44px;display:grid;place-items:center;background:#0e151d;color:white;border:0;border-left:1px solid #536574;cursor:pointer}
+.racing-marquee .ticker-toggle span:before{content:none}
+.racing-marquee .ticker-toggle span{font-size:1rem;font-style:normal;letter-spacing:0}
+.ticker-toggle:focus-visible{outline-offset:-4px}
+@media(prefers-reduced-motion:no-preference){
+@keyframes m-racing-marquee{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+.ticker-track{animation:m-racing-marquee 22s linear infinite}
+.racing-marquee.ticker-paused .ticker-track,.racing-marquee.ticker-offscreen .ticker-track,html.motion-paused .ticker-track{animation-play-state:paused!important}
+}
+@media(max-width:600px){.ticker-track{animation-duration:15s}.ticker-group{gap:2rem;padding: .8rem 1rem}.racing-marquee{min-height:48px}}
+@media(prefers-reduced-motion:reduce){.ticker-track{width:100%;will-change:auto;animation:none!important}.ticker-group{min-width:0;width:100%;flex-wrap:wrap;gap:.6rem 1.2rem;justify-content:center}.ticker-group[aria-hidden=true],.ticker-toggle{display:none!important}}
+html.motion-user-paused .ticker-track{width:100%;will-change:auto}
+html.motion-user-paused .ticker-group{min-width:0;width:100%;flex-wrap:wrap;gap:.6rem 1.2rem;justify-content:center}
+html.motion-user-paused .ticker-group[aria-hidden=true],html.motion-user-paused .ticker-toggle{display:none!important}
