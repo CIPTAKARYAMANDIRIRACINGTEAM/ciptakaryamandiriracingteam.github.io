@@ -25,3 +25,5 @@ jobs:
       - run: python -m pip install playwright==1.52.0
       - run: python -m playwright install --with-deps chromium
       - run: python scripts/test_browser.py
+      - run: python scripts/test_racing_news.py
+      - run: python scripts/test_news_browser.py

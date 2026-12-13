@@ -1,69 +1,96 @@
-"""Refresh motorsport headlines from GDELT API and Indonesian RSS."""
-import json,re,urllib.request,urllib.parse,xml.etree.ElementTree as ET
+"""Public motorsport headline aggregation. Never republish article bodies."""
+import json,re,time,urllib.request,urllib.parse,urllib.error,xml.etree.ElementTree as ET
 from email.utils import parsedate_to_datetime
 from datetime import datetime,timezone,timedelta
 from pathlib import Path
 from concurrent.futures import ThreadPoolExecutor
 DEST=Path(__file__).resolve().parents[1]/"data/racing-news.json"
 QUERIES={
- "Drag Bike":'"drag bike" OR "balap drag motor"',
- "Road Race":'"road race motor" OR "balap road race" OR oneprix OR motoprix',
- "MotoGP":'MotoGP OR Moto2 OR Moto3',
- "WorldSBK":'WorldSBK OR "World Superbike"',
- "Asia Road Racing":'"Asia Road Racing Championship" OR "ARRC balap"',
- "Motocross":'motocross OR MXGP OR supercross',
- "Enduro & Rally":'"balap enduro" OR "motorcycle rally" OR "Dakar motorcycle"',
- "Balap lainnya":'"balap motor" OR "motorcycle racing" OR "balap bebek"'}
+ "Drag Bike":'("drag bike" OR "balap drag motor" OR "drag race motor")',
+ "Road Race":'("road race" OR oneprix OR motoprix) (motor OR balap)',
+ "MotoGP":'(MotoGP OR Moto2 OR Moto3)',
+ "WorldSBK":'(WorldSBK OR "World Superbike")',
+ "Asia Road Racing":'("Asia Road Racing Championship" OR "ARRC balap")',
+ "Motocross":'(motocross OR MXGP OR supercross OR grasstrack)',
+ "Enduro & Rally":'("balap enduro" OR "motorcycle rally" OR "Dakar motorcycle")',
+ "Balap lainnya":'("balap motor" OR "motorcycle racing" OR "balap bebek")'}
+PATTERNS=[
+ ("Drag Bike",r"\bdrag\s*(?:bike|motor|race motor|balap)\b|\bbalap drag\b"),
+ ("Asia Road Racing",r"\barrc\b|asia road racing|asia production 250|asian super(?:bike|sport)"),
+ ("Motocross",r"\b(?:motocross|mxgp|supercross|grasstrack|grass track)\b"),
+ ("Enduro & Rally",r"\benduro\b|(?:dakar|rally|reli).{0,30}(?:motor|motorcycle)|(?:motor|motorcycle).{0,30}(?:dakar|rally|reli)"),
+ ("MotoGP",r"\bmoto\s*(?:gp|2|3|e)\b"),
+ ("WorldSBK",r"\b(?:worldsbk|wsbk|world superbike|world supersport)\b"),
+ ("Road Race",r"\b(?:road\s*race|oneprix|motoprix|underbone|honda cup race)\b"),
+ ("Balap lainnya",r"\bbalap motor\b|\bmotorcycle racing\b|\bbalap bebek\b|\bkejuaraan balap\b|\bkejur(?:nas|prov).{0,35}balap\b|\b(?:sirkuit|circuit).{0,25}(?:balap|race)\b")]
+def classify(title):
+ t=title.casefold()
+ if re.search(r"\b(?:promo|diskon|harga|dijual|kredit|cicilan|test ride|spesifikasi|peluncuran|reuni bikers)\b",t) and not re.search(r"\b(?:juara|hasil|kejuaraan|jadwal|pembalap|kualifikasi|podium|seri balap)\b",t): return None
+ for cat,pattern in PATTERNS:
+  if re.search(pattern,t): return cat
+ return None
 def get(url):
- req=urllib.request.Request(url,headers={"User-Agent":"CKMRT Racing News/1.0"})
- with urllib.request.urlopen(req,timeout=20) as r: return r.read(2000000)
+ req=urllib.request.Request(url,headers={"User-Agent":"CKMRT Racing News/3.2","Accept":"application/json, application/rss+xml, */*"})
+ for attempt in range(2):
+  try:
+   with urllib.request.urlopen(req,timeout=15) as r: return r.read(2000000)
+  except (urllib.error.URLError,TimeoutError) as e:
+   if isinstance(e,urllib.error.HTTPError) and e.code not in (429,500,502,503,504): raise
+   if attempt: raise
+   time.sleep(3)
 def valid(s):
- u=urllib.parse.urlsplit(s);return u.scheme=="https" and bool(u.hostname)
+ try:
+  u=urllib.parse.urlsplit(s);return u.scheme=="https" and bool(u.hostname) and not u.username and not u.password
+ except (ValueError,TypeError): return False
 def rss(cat,q):
  url="https://news.google.com/rss/search?"+urllib.parse.urlencode({"q":q+" when:14d","hl":"id","gl":"ID","ceid":"ID:id"})
  rows=[]
  for x in ET.fromstring(get(url)).findall("./channel/item"):
-  title=x.findtext("title","").strip(); link=x.findtext("link","").strip(); source=x.findtext("source","").strip()
+  title=x.findtext("title","").strip();link=x.findtext("link","").strip();source=x.findtext("source","").strip()
   try: date=parsedate_to_datetime(x.findtext("pubDate","")).astimezone(timezone.utc).isoformat()
-  except (ValueError,TypeError): continue
+  except (ValueError,TypeError,OverflowError): continue
   if source and title.endswith(" - "+source): title=title[:-len(source)-3]
-  if title and source and valid(link): rows.append(dict(title=title[:350],url=link,source=source[:120],category=cat,date=date,date_kind="published"))
- return rows[:30]
+  category=classify(title)
+  if category and title and source and valid(link): rows.append(dict(title=title[:350],url=link,source=source[:120],category=category,date=date,date_kind="published"))
+ return rows[:60]
 def api():
- url="https://api.gdeltproject.org/api/v2/doc/doc?"+urllib.parse.urlencode({"query":'("motorcycle racing" OR MotoGP OR "drag bike" OR WorldSBK OR "balap motor" OR motocross)',"mode":"artlist","format":"json","maxrecords":100,"timespan":"7d","sort":"datedesc"})
+ url="https://api.gdeltproject.org/api/v2/doc/doc?"+urllib.parse.urlencode({"query":'("motorcycle racing" OR "MotoGP" OR "drag bike" OR "WorldSBK" OR "motocross")',"mode":"artlist","format":"json","maxrecords":"100","timespan":"1week","sort":"datedesc"})
  rows=[]
  for x in json.loads(get(url)).get("articles",[]):
-  title=str(x.get("title","")).strip(); link=str(x.get("url","")); source=str(x.get("domain","")); lower=title.lower()
-  if not title or not source or not valid(link): continue
-  if re.search(r"motogp|moto2|moto3",lower): cat="MotoGP"
-  elif re.search(r"drag bike|drag motor|balap drag",lower): cat="Drag Bike"
-  elif re.search(r"worldsbk|world superbike",lower): cat="WorldSBK"
-  elif re.search(r"motocross|mxgp|supercross",lower): cat="Motocross"
-  elif re.search(r"road race|motoprix|oneprix",lower): cat="Road Race"
-  elif re.search(r"motorcycle racing|balap motor",lower): cat="Balap lainnya"
-  else: continue
+  title=str(x.get("title","")).strip();link=str(x.get("url",""));source=str(x.get("domain",""));cat=classify(title)
+  if not cat or not source or not valid(link): continue
   try: date=datetime.strptime(x["seendate"],"%Y%m%dT%H%M%SZ").replace(tzinfo=timezone.utc).isoformat()
   except (ValueError,KeyError): continue
   rows.append(dict(title=title[:350],url=link,source=source[:120],category=cat,date=date,date_kind="indexed"))
  return rows
+def merge(rows,now=None):
+ now=now or datetime.now(timezone.utc);cutoff=now-timedelta(days=21);latest=now+timedelta(minutes=10)
+ good=[]
+ for row in rows:
+  try:
+   cat=classify(row["title"]);d=datetime.fromisoformat(row["date"]).astimezone(timezone.utc)
+   if not cat or not cutoff<=d<=latest or not valid(row["url"]) or not row["source"]:continue
+   good.append(dict(row,category=cat,date=d.isoformat()))
+  except (KeyError,TypeError,ValueError,AttributeError):continue
+ out=[];titles=set();urls=set();counts={}
+ for a in sorted(good,key=lambda x:(x["date_kind"]=="published",x["date"]),reverse=True):
+  key=re.sub(r"[^\w]+","",a["title"].casefold())
+  if key in titles or a["url"] in urls or counts.get(a["category"],0)>=45:continue
+  titles.add(key);urls.add(a["url"]);counts[a["category"]]=counts.get(a["category"],0)+1;out.append(a)
+ return sorted(out,key=lambda x:x["date"],reverse=True)
 def main():
  try: old=json.loads(DEST.read_text())
- except (OSError,ValueError): old={"items":[]}
- fresh=[]; errors=[]
+ except (OSError,ValueError):old={"items":[]}
+ fresh=[];errors=[]
  with ThreadPoolExecutor(max_workers=4) as pool:
-  tasks={pool.submit(rss,c,q):c for c,q in QUERIES.items()}
-  tasks[pool.submit(api)]="GDELT"
+  tasks={pool.submit(rss,c,q):c for c,q in QUERIES.items()};tasks[pool.submit(api)]="GDELT"
   for f,c in tasks.items():
-   try: fresh.extend(f.result())
-   except Exception as e: errors.append(c);print(c,type(e).__name__)
- if not fresh: raise SystemExit("No fresh sources; previous feed preserved")
- cutoff=(datetime.now(timezone.utc)-timedelta(days=21)).isoformat()
- rows=[]; seen=set(); urls=set(); counts={}
- for a in sorted(fresh+old.get("items",[]),key=lambda x:x["date"],reverse=True):
-  key=re.sub(r"[^\w]+","",a["title"].casefold())
-  if a["date"]<cutoff or key in seen or a["url"] in urls or counts.get(a["category"],0)>=45: continue
-  seen.add(key);urls.add(a["url"]);counts[a["category"]]=counts.get(a["category"],0)+1;rows.append(a)
- if not rows: raise SystemExit("No valid recent articles")
- DEST.write_text(json.dumps({"updated_at":datetime.now(timezone.utc).isoformat(),"source_errors":errors,"items":rows},ensure_ascii=False,indent=2)+"\n")
- print("Published",len(rows),"headlines",counts)
+   try:fresh.extend(f.result())
+   except Exception as e:errors.append(c);print(c,type(e).__name__,getattr(e,"code",""))
+ if not fresh:raise SystemExit("No fresh racing headlines; previous snapshot preserved")
+ now=datetime.now(timezone.utc);rows=merge(fresh+old.get("items",[]),now)
+ if not rows:raise SystemExit("No valid recent racing headlines")
+ payload={"updated_at":now.isoformat(),"source_errors":errors,"items":rows}
+ tmp=DEST.with_suffix(".tmp");tmp.write_text(json.dumps(payload,ensure_ascii=False,indent=2)+"\n");tmp.replace(DEST)
+ print("Published",len(rows),"headlines; partial sources:",errors)
 if __name__=="__main__":main()

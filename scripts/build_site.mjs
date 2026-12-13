@@ -1,7 +1,7 @@
 import fs from "node:fs";
 import path from "node:path";
 const build=function build(products,team){
-const site="https://ciptakaryamandiriracingteam.github.io",ghs="https://ghs41.github.io/",wa="https://wa.me/6281374347075",ig="https://www.instagram.com/ckmrtofficial/",fb="https://www.facebook.com/ckmrtofficial/",v="3.0.2",out={};
+const site="https://ciptakaryamandiriracingteam.github.io",ghs="https://ghs41.github.io/",wa="https://wa.me/6281374347075",ig="https://www.instagram.com/ckmrtofficial/",fb="https://www.facebook.com/ckmrtofficial/",v="3.2.0",out={};
 const e=s=>String(s??"").replaceAll("&","&amp;").replaceAll("<","&lt;").replaceAll(">","&gt;").replaceAll('"',"&quot;").replaceAll("'","&#39;");
 const safe=s=>typeof s==="string"&&(/^\/(?!\/)[a-zA-Z0-9_./%#-]+$/.test(s)||s.startsWith("https://"))?e(s):"#";
 const a=(url,label,cl="button")=>`<a class="${cl}" href="${safe(url)}">${e(label)}</a>`;
