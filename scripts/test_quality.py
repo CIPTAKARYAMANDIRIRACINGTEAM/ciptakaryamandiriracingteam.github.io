@@ -1,0 +1,58 @@
+"""Independent browser compatibility smoke tests and screenshot evidence."""
+import json
+from pathlib import Path
+from contextlib import contextmanager
+from functools import partial
+from http.server import ThreadingHTTPServer, SimpleHTTPRequestHandler
+from threading import Thread
+from playwright.sync_api import sync_playwright, expect
+
+ROOT = Path(__file__).resolve().parents[1]
+OUT = ROOT / "qa-output"
+OUT.mkdir(exist_ok=True)
+@contextmanager
+def server():
+    http = ThreadingHTTPServer(("127.0.0.1", 0), partial(SimpleHTTPRequestHandler, directory=str(ROOT)))
+    Thread(target=http.serve_forever, daemon=True).start()
+    try:
+        yield f"http://127.0.0.1:{http.server_port}"
+    finally:
+        http.shutdown()
+        http.server_close()
+
+report = []
+with server() as base, sync_playwright() as pw:
+    for name in ("chromium", "firefox", "webkit"):
+        browser = getattr(pw, name).launch()
+        try:
+            for width in (390, 1440):
+                ctx = browser.new_context(viewport={"width": width, "height": 900}, reduced_motion="reduce")
+                page = ctx.new_page()
+                errors = []
+                page.on("pageerror", lambda err: errors.append(str(err)))
+                for label, url in (("home", "/"), ("products", "/product.html"), ("news", "/news.html"), ("partners", "/partners.html")):
+                    response = page.goto(base + url, wait_until="load")
+                    assert response.status == 200, (name, width, url)
+                    assert page.evaluate("document.documentElement.scrollWidth <= innerWidth+1"), (name, width, url)
+                    expect(page.locator("h1")).to_be_visible()
+                    expect(page.locator(".workshop-nav")).to_have_attribute("href", "https://ghs41.github.io/")
+                    if width == 390:
+                        page.locator("[data-menu]").click()
+                        expect(page.locator("#site-nav")).to_be_visible()
+                        page.keyboard.press("Escape")
+                    page.screenshot(path=str(OUT / f"{name}-{width}-{label}.png"), full_page=True, animations="disabled")
+                    timing = page.evaluate("() => {const n=performance.getEntriesByType('navigation')[0];return {domContentLoadedMs:Math.round(n.domContentLoadedEventEnd),loadMs:Math.round(n.loadEventEnd),transferBytes:performance.getEntriesByType('resource').reduce((s,r)=>s+r.transferSize,0)}}")
+                    report.append({"browser":name,"width":width,"page":label,**timing})
+                page.goto(base + "/product.html")
+                page.locator('[data-add="power-x"]').click()
+                page.locator("[data-header-cart]").click()
+                expect(page.locator("#quick-cart")).to_be_visible()
+                expect(page.locator("[data-quick-total]")).to_contain_text("Rp750.000")
+                page.keyboard.press("Escape")
+                expect(page.locator("#quick-cart")).to_be_hidden()
+                assert not errors, (name,width,errors)
+                ctx.close()
+        finally:
+            browser.close()
+(OUT / "local-navigation-timing.json").write_text(json.dumps(report, indent=2))
+print("PASS: Chromium, Firefox and WebKit smoke checks; screenshots and local navigation timings")

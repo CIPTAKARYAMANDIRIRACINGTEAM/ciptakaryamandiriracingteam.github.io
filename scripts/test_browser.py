@@ -124,6 +124,7 @@ def run(base, browser):
     message = parse_qs(urlparse(requests[-1]).query)["text"][0]
     assert "Uji & QA" in message and "POWER X x 3" in message and "Tes + encoding" in message
     page.goto(base + "/product.html")
+    page.once("dialog", lambda d: d.accept())
     page.locator("[data-clear]").click()
     expect(page.locator("[data-checkout]")).to_be_disabled()
     page.evaluate("localStorage.setItem('ckmrt-cart-v1','{\"power-x\":999,\"evil\":2,\"wire-x\":2}')")
@@ -190,6 +191,34 @@ def run(base, browser):
     page.goto(base + "/product.html")
     expect(page.locator('[href^="https://wa.me/"]').first).to_be_visible()
     assert page.locator("[data-add]:visible").count() == 0
+    ctx.close()
+    # Synthetic entries exist only inside test interception, never production.
+    ctx = browser.new_context()
+    page = ctx.new_page()
+    page.on("pageerror", lambda err: errors.append(str(err)))
+    fixture = {"riders": [{"title": "QA rider", "role": "QA"}],
+               "events": [{"title": "QA event", "date": "2099-01-01", "location": "QA"}],
+               "results": [{"title": "QA result A", "season": "2098", "class": "A"}, {"title": "QA result B", "season": "2099", "class": "B"}],
+               "media": [{"title": "QA image", "image": "/assets/ckmrt-logo.jpg"}]}
+    ctx.route("**/data/team.json", lambda route: route.fulfill(json=fixture))
+    page.goto(base + "/calendar.html")
+    expect(page.locator(".countdown")).to_be_visible()
+    page.goto(base + "/results.html")
+    page.get_by_role("combobox", name="Musim").select_option("2098")
+    expect(page.locator("[data-feed=results] article:visible")).to_have_count(1)
+    page.goto(base + "/gallery.html")
+    page.get_by_role("button", name="Perbesar QA image").click()
+    expect(page.locator("#lightbox img")).to_have_attribute("alt", "QA image")
+    page.locator("[data-next-media]").click()
+    expect(page.locator("#lightbox img")).to_have_attribute("alt", "Logo asli CKMRT")
+    page.keyboard.press("Escape")
+    expect(page.locator("#lightbox")).to_be_hidden()
+    page.goto(base + "/product.html")
+    other = ctx.new_page()
+    other.goto(base + "/news.html")
+    page.locator('[data-add="wire-x"]').click()
+    expect(other.locator("[data-cart-count]")).to_have_text("(1)")
+    other.close()
     ctx.close()
     assert not errors, errors
 

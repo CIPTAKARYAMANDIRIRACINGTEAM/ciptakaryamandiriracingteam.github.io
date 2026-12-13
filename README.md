@@ -10,3 +10,6 @@ One static template, one consolidated stylesheet, independent motion stylesheet,
 
 ## Test
 Run node scripts/build_site.mjs --check, python scripts/check_site.py, node --check script.js, and python scripts/test_browser.py with Playwright Chromium. Tests check local site, seven viewport widths and intercepted WhatsApp. Live visual acceptance, real-device performance, external links and real media remain separate gates.
+
+### 3.0.1
+Gallery supports approved local photos and videos, multi-image lightbox, calendar countdown and result filtering by season/class. Synthetic fixtures exercise these code paths without publishing fake racing data. Clear cart requires confirmation; test checks cross-tab synchronization.
