@@ -30,6 +30,7 @@ for path, page in pages.items():
     content = path.read_text(encoding="utf-8").lower()
     assert "ghs41" in content
     assert "bmc" not in content and "rahmatech" not in content
+    assert not re.search(r"\bhelm(?:et|ets)?\b|/img/produk/|harga historis|arsip katalog", content), path
     assert 'name="viewport"' in content and '<html lang="id">' in content
     assert page.headings == 1, path
     assert "/assets/ckmrt-logo.jpg" in content, path
@@ -47,7 +48,8 @@ for path, page in pages.items():
             refs.add(dest)
         checks += 1
 assert {p.resolve() for p in (root / "img").rglob("*") if p.is_file()} == refs, "unused historical media"
-assert len(refs) == 20
+assert not refs, "retired catalog assets must not be referenced"
+assert not (root / "img" / "produk").exists(), "retired product images must be removed"
 assert not (root / "relasi.css").exists()
 assert (root / "assets" / "ckmrt-logo.jpg").is_file()
 assert "#b7ff38" not in (root / "style.css").read_text(encoding="utf-8").lower()
@@ -56,4 +58,4 @@ products = json.loads(re.search(r"const products=(\[.*?\]);", script).group(1))
 shop = pages[root / "product.html"]
 assert set(shop.adds) == {p["id"] for p in products}
 assert len(shop.adds) == 4
-print(f"PASS: {len(pages)} pages, {checks} local links, 20 approved archive images, 4 catalog items, unique IDs and current partner branding")
+print(f"PASS: {len(pages)} pages, {checks} local links, no retired catalog images, 4 catalog items, unique IDs and current partner branding")

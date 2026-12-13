@@ -31,7 +31,10 @@ def run(base, browser):
             expect(page.locator("header img[src='/assets/ckmrt-logo.jpg']")).to_have_count(1)
             assert page.evaluate("document.documentElement.scrollWidth <= innerWidth + 1"), (width, path)
             assert page.get_by_text("GHS41", exact=True).count() >= 1, path
-            assert not page.locator('img[src*="wawang"],img[src*="banner"],video').count()
+            assert not page.locator('img[src*="wawang"],img[src*="banner"],video,img[src*="/img/produk/"]').count()
+            if path in ("/New%20product2.html", "/New%20product3.html", "/productDetail.html"):
+                expect(page.get_by_role("link", name="Buka katalog resmi")).to_have_attribute("href", "/product.html")
+                assert not page.locator("main a[href*=\"wa.me\"], main [data-add], main article").count()
             page.locator("img").evaluate_all("(imgs) => imgs.forEach(i => i.loading = 'eager')")
             page.wait_for_function("Array.from(document.images).every(i => i.complete && i.naturalWidth > 0)")
         ctx.close()

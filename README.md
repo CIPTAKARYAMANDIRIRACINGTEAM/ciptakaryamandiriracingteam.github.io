@@ -2,12 +2,12 @@
 
 Official racing team & aftermarket shop: https://ciptakaryamandiriracingteam.github.io/
 
-Workshop support: **GHS41**. Previous partner material is not shown in the active site. Unused legacy media and retired workshop imagery have been removed from the active branch; original versions remain in Git history. Only referenced historical catalog product images remain.
+Workshop support: **GHS41**. Previous partner material is not shown in the active site. Unused legacy media and retired workshop imagery have been removed from the active branch; original versions remain in Git history. The retired catalog and all its product images have also been removed from the active branch.
 
 ## Pages
 - Beranda, Racing Team, Shop, Kontak
 - Cart persists locally; checkout creates a WhatsApp inquiry, not an order/payment record.
-- Helmets remain in a noindex historical archive, with their original deep-link IDs.
+- Retired catalog URLs display a neutral link to the current shop; no historical products or inquiry links remain.
 - Current product cards use typographic artwork until approved product photos are provided.
 - Starting prices come from the earlier site and require reconfirmation. SMART X is by request. No fabricated specifications, stock, rider names, race results or address.
 
