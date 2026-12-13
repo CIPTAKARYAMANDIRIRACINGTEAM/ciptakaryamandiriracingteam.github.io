@@ -39,7 +39,7 @@ def run(base, browser):
                     return {header:box('header'),logo:box('header .brand-crop'),image:box('header .brand-crop img'),menu:box('[data-menu]'),cart:box('[data-header-cart]'),motion:box('.motion-control')};
                 }""")
                 assert boxes["header"]["h"] <= 82, (width, path, boxes)
-                for control in ("menu","cart","motion"):
+                for control in ("menu","cart"):
                     assert boxes[control]["w"] >= 43 and boxes[control]["h"] >= 43, (width,path,control,boxes)
                     assert boxes[control]["right"] <= width+1, (width,path,control,boxes)
                     assert abs(boxes[control]["y"]+boxes[control]["h"]/2 - boxes["logo"]["y"]-boxes["logo"]["h"]/2) <= 4, (width,path,control,boxes)
@@ -51,9 +51,17 @@ def run(base, browser):
             if width <= 900:
                 page.locator("[data-menu]").click()
                 expect(page.locator("#site-nav")).to_be_visible()
+                expect(page.locator("#site-nav .motion-control")).to_be_visible()
+                assert page.locator("header").bounding_box()["height"] <= 82
+                assert page.locator("[data-menu]").bounding_box()["width"] >= 76
                 assert page.evaluate("document.documentElement.scrollWidth <= innerWidth + 1"), (width, path, "open menu")
                 page.keyboard.press("Escape")
                 expect(page.locator("#site-nav")).to_be_hidden()
+                expect(page.locator(".motion-control")).to_be_hidden()
+                expect(page.locator("[data-menu]")).to_be_focused()
+            else:
+                expect(page.locator("#site-nav")).to_be_visible()
+                expect(page.locator(".header-tools .motion-control")).to_be_visible()
             assert not page.locator('img[src*="wawang"],img[src*="banner"],video,img[src*="/img/produk/"]').count()
             if path in ("/New%20product2.html", "/New%20product3.html", "/productDetail.html"):
                 expect(page.get_by_role("link", name="Buka katalog resmi")).to_have_attribute("href", "/product.html")

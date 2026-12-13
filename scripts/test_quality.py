@@ -46,6 +46,8 @@ with server() as base, sync_playwright() as pw:
                         assert page.locator("header").bounding_box()["height"] <= 82, (name,width,url)
                         page.locator("[data-menu]").click()
                         expect(page.locator("#site-nav")).to_be_visible()
+                        expect(page.locator("#site-nav .motion-control")).to_be_visible()
+                        assert page.locator("header").bounding_box()["height"] <= 82
                         page.keyboard.press("Escape")
                     page.screenshot(path=str(OUT / f"{name}-{width}-{label}.png"), full_page=True, animations="disabled")
                     if axe.is_file():
