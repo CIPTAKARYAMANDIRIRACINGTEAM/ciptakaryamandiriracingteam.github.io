@@ -22,7 +22,9 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
+      - run: python scripts/test_racing_news.py
       - run: python scripts/fetch_racing_news.py
+      - run: python scripts/check_racing_snapshot.py
       - name: Publish feed
         run: |
           git config user.name "ckmrt-news[bot]"

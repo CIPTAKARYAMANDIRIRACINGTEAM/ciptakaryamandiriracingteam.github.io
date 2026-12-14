@@ -255,3 +255,9 @@ footer{background:#10151a}
 .logo-stage{mix-blend-mode:normal;overflow:visible;inset:8% 6% 12%}
 .hero-logo{position:absolute;left:50%;top:50%;width:100%;height:100%;max-width:100%;object-fit:contain;translate:-50% -50%}
 @media(max-width:900px){.hero-art .logo-stage{inset:6% 4% 10%}.hero-art .hero-logo{width:100%;height:100%}}
+
+/* 3.4.3: accessible controls and transparent artwork */
+.quick-cart [aria-disabled=true]{opacity:.55;cursor:not-allowed;pointer-events:none}
+.header #site-nav a:focus-visible{outline-offset:-3px}
+.media-preview img,.lightbox img{object-fit:contain;background:transparent}
+.race-feed-card time{white-space:normal}

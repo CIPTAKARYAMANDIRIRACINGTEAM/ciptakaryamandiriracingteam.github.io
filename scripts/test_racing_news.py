@@ -15,4 +15,9 @@ class FeedTests(unittest.TestCase):
   items=merge([row,dict(row,url="https://example.com/b"),dict(row,title="Jadwal Drag Bike",url="javascript:alert(1)"),dict(row,title="Hasil Road Race",date=(now-timedelta(days=30)).isoformat()),dict(row,title="Promo Motor Listrik")],now)
   self.assertEqual(len(items),1)
   self.assertEqual(items[0]["category"],"MotoGP")
+ def test_invalid_records(self):
+  now=datetime.now(timezone.utc)
+  row=dict(title="Jadwal MotoGP",url="https://example.com/a",source="QA",date=now.isoformat(),date_kind="published")
+  bad=[None,{},dict(row,date_kind=None),dict(row,title=42),dict(row,source=" "),dict(row,date="2026-12-13T12:00:00"),dict(row,url="https://user:pass@example.com/a"),dict(row,date=(now+timedelta(days=1)).isoformat())]
+  self.assertEqual(len(merge(bad+[row],now)),1)
 if __name__=="__main__":unittest.main()

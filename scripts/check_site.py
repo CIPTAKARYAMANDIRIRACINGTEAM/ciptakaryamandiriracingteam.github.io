@@ -34,7 +34,7 @@ for path, page in pages.items():
     assert 'name="viewport"' in content and '<html lang="id">' in content
     assert page.headings == 1, path
     assert "/assets/ckmrt-logo-transparent.png" in content, path
-    assert set(re.findall(r"(?:style\.css|motion\.css|script\.js|catalog\.js)\?v=([^\"]+)", content)) == {"3.4.2"}, path
+    assert set(re.findall(r"(?:style\.css|motion\.css|script\.js|catalog\.js)\?v=([^\"]+)", content)) == {"3.4.3"}, path
     assert "https://ghs41.github.io/" in content, path
     for link in page.links:
         u = urlsplit(link)
@@ -91,3 +91,5 @@ for kind in ("riders", "events", "results", "media"):
                 asset = row[field]
                 assert isinstance(asset, str) and asset.startswith("/assets/") and ".." not in asset and (root / asset.lstrip("/")).is_file(), (kind, field, asset)
 print("PASS: race and media source schema")
+
+assert (root / "assets" / "ckmrt-logo-transparent.png").is_file()

@@ -18,7 +18,7 @@ PATTERNS=[
  ("Drag Bike",r"\bdrag\s*(?:bike|motor|race motor|balap)\b|\bbalap drag\b"),
  ("Asia Road Racing",r"\barrc\b|asia road racing|asia production 250|asian super(?:bike|sport)"),
  ("Motocross",r"\b(?:motocross|mxgp|supercross|grasstrack|grass track)\b"),
- ("Enduro & Rally",r"\benduro\b|(?:dakar|rally|reli).{0,30}(?:motor|motorcycle)|(?:motor|motorcycle).{0,30}(?:dakar|rally|reli)"),
+ ("Enduro & Rally",r"\benduro\b|\brally raid motorcycle\b|(?:dakar|rally|reli).{0,30}(?:motor|motorcycle)|(?:motor|motorcycle).{0,30}(?:dakar|rally|reli)"),
  ("MotoGP",r"\bmoto\s*(?:gp|2|3|e)\b"),
  ("WorldSBK",r"\b(?:worldsbk|wsbk|world superbike|world supersport)\b"),
  ("Road Race",r"\b(?:road\s*race|oneprix|motoprix|underbone|honda cup race)\b"),
@@ -35,15 +35,15 @@ def get(url):
   try:
    with urllib.request.urlopen(req,timeout=15) as r: return r.read(2000000)
   except (urllib.error.URLError,TimeoutError) as e:
-   if isinstance(e,urllib.error.HTTPError) and e.code not in (429,500,502,503,504): raise
+   if isinstance(e,urllib.error.HTTPError) and e.code not in (500,502,503,504): raise
    if attempt: raise
    time.sleep(3)
 def valid(s):
  try:
   u=urllib.parse.urlsplit(s);return u.scheme=="https" and bool(u.hostname) and not u.username and not u.password
  except (ValueError,TypeError): return False
-def rss(cat,q):
- url="https://news.google.com/rss/search?"+urllib.parse.urlencode({"q":q+" when:14d","hl":"id","gl":"ID","ceid":"ID:id"})
+def rss(cat,q,edition="id"):
+ url="https://news.google.com/rss/search?"+urllib.parse.urlencode({"q":q+" when:14d","hl":"id" if edition=="id" else "en-US","gl":"ID" if edition=="id" else "US","ceid":"ID:id" if edition=="id" else "US:en"})
  rows=[]
  for x in ET.fromstring(get(url)).findall("./channel/item"):
   title=x.findtext("title","").strip();link=x.findtext("link","").strip();source=x.findtext("source","").strip()
@@ -68,8 +68,11 @@ def merge(rows,now=None):
  good=[]
  for row in rows:
   try:
-   cat=classify(row["title"]);d=datetime.fromisoformat(row["date"]).astimezone(timezone.utc)
-   if not cat or not cutoff<=d<=latest or not valid(row["url"]) or not row["source"]:continue
+   if not isinstance(row,dict) or not isinstance(row.get("title"),str) or not isinstance(row.get("source"),str) or row.get("date_kind") not in ("published","indexed"):continue
+   cat=classify(row["title"]);d=datetime.fromisoformat(row["date"])
+   if d.tzinfo is None:continue
+   d=d.astimezone(timezone.utc)
+   if not cat or not cutoff<=d<=latest or not valid(row["url"]) or not row["source"].strip():continue
    good.append(dict(row,category=cat,date=d.isoformat()))
   except (KeyError,TypeError,ValueError,AttributeError):continue
  out=[];titles=set();urls=set();counts={}
@@ -81,16 +84,34 @@ def merge(rows,now=None):
 def main():
  try: old=json.loads(DEST.read_text())
  except (OSError,ValueError):old={"items":[]}
- fresh=[];errors=[]
+ fresh=[];errors=[];now=datetime.now(timezone.utc)
+ if not isinstance(old,dict):old={"items":[]}
+ provider=old.get("provider_status",{});provider=provider if isinstance(provider,dict) else {}
+ try: retry_after=datetime.fromisoformat(provider.get("gdelt_retry_after",""))
+ except (ValueError,TypeError):retry_after=now
+ if retry_after.tzinfo is None:retry_after=now
+ international={"MotoGP":'"MotoGP" OR "Moto2" OR "Moto3"',"WorldSBK":'"WorldSBK" OR "World Superbike"',"Enduro & Rally":'"enduro racing" OR "motorcycle rally" OR "Dakar motorcycle"',"Asia Road Racing":'"Asia Road Racing Championship"',"Motocross":'"MXGP" OR "supercross"',"Drag Bike":'"motorcycle drag racing" OR "drag bike"'}
  with ThreadPoolExecutor(max_workers=4) as pool:
-  tasks={pool.submit(rss,c,q):c for c,q in QUERIES.items()};tasks[pool.submit(api)]="GDELT"
+  tasks={pool.submit(rss,c,q):c for c,q in QUERIES.items()}
+  for c,q in international.items():tasks[pool.submit(rss,c,q,"en")]=c+" (global)"
+  if now>=retry_after:tasks[pool.submit(api)]="GDELT"
+  else:errors.append("GDELT (cooldown)")
   for f,c in tasks.items():
-   try:fresh.extend(f.result())
-   except Exception as e:errors.append(c);print(c,type(e).__name__,getattr(e,"code",""))
+   try:
+    fresh.extend(f.result())
+    if c=="GDELT":provider.pop("gdelt_retry_after",None)
+   except Exception as e:
+    errors.append(c);print(c,type(e).__name__,getattr(e,"code",""))
+    if c=="GDELT" and getattr(e,"code",None)==429:
+     # Respect the provider limit; no proxy or bypass.
+     delay=7200
+     try:delay=max(delay,int(e.headers.get("Retry-After","0")))
+     except (TypeError,ValueError,AttributeError):pass
+     provider["gdelt_retry_after"]=(now+timedelta(seconds=min(delay,86400))).isoformat()
  if not fresh:raise SystemExit("No fresh racing headlines; previous snapshot preserved")
- now=datetime.now(timezone.utc);rows=merge(fresh+old.get("items",[]),now)
+ now=datetime.now(timezone.utc);rows=merge(fresh+(old.get("items",[]) if isinstance(old.get("items"),list) else []),now)
  if not rows:raise SystemExit("No valid recent racing headlines")
- payload={"updated_at":now.isoformat(),"source_errors":errors,"items":rows}
+ payload={"updated_at":now.isoformat(),"source_errors":errors,"provider_status":provider,"items":rows}
  tmp=DEST.with_suffix(".tmp");tmp.write_text(json.dumps(payload,ensure_ascii=False,indent=2)+"\n");tmp.replace(DEST)
  print("Published",len(rows),"headlines; partial sources:",errors)
 if __name__=="__main__":main()

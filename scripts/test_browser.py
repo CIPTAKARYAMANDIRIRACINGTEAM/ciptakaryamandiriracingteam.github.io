@@ -235,6 +235,7 @@ def run(base, browser):
     expect(page.locator("#lightbox img")).to_have_attribute("alt", "QA image")
     page.locator("[data-next-media]").click()
     expect(page.locator("#lightbox img")).to_have_attribute("alt", "Logo asli CKMRT")
+    expect(page.locator("#lightbox img")).to_have_attribute("src", "/assets/ckmrt-logo-transparent.png")
     page.keyboard.press("Escape")
     expect(page.locator("#lightbox")).to_be_hidden()
     page.goto(base + "/product.html")

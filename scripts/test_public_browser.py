@@ -12,6 +12,12 @@ with sync_playwright() as pw:
    response=page.goto(BASE+path,wait_until="domcontentloaded",timeout=30000)
    assert response.status==200
    expect(page.locator("h1")).to_be_visible()
+   expect(page.locator("header img")).to_have_attribute("src","/assets/ckmrt-logo-transparent.png")
+   if w<=900:
+    page.locator("[data-menu]").click()
+    expect(page.locator("#site-nav")).to_be_visible()
+    page.keyboard.press("Escape")
+    expect(page.locator("#site-nav")).to_be_hidden()
    if name in ("home","news"):expect(page.locator(".race-feed-card").first).to_be_visible(timeout=20000)
    assert page.evaluate("document.documentElement.scrollWidth <= innerWidth+1"),(w,path)
    assert not errors,errors

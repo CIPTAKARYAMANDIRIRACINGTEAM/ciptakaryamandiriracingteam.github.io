@@ -26,4 +26,5 @@ jobs:
       - run: python -m playwright install --with-deps chromium
       - run: python scripts/test_browser.py
       - run: python scripts/test_racing_news.py
+      - run: python scripts/check_racing_snapshot.py
       - run: python scripts/test_news_browser.py

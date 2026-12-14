@@ -26,7 +26,7 @@ for attempt in range(7):
  results=snapshot()
  if good(results):break
  if attempt<6:time.sleep(12)
-for asset in ("style.css","motion.css","script.js"):
+for asset in ("style.css","motion.css","script.js","assets/ckmrt-logo-transparent.png"):
  try:
   status,raw=fetch(BASE+"/"+asset+"?v="+VERSION)
   results[asset]={"status":status,"matches_repository":hashlib.sha256(raw).digest()==hashlib.sha256((ROOT/asset).read_bytes()).digest()}
@@ -41,6 +41,6 @@ except Exception as e:results["ghs41"]={"error":str(e)}
 (OUT/"public-url-check.json").write_text(json.dumps(results,indent=2))
 print(json.dumps(results,indent=2))
 assert good({k:v for k,v in results.items() if k.startswith("/")}),"Public release differs from repository"
-assert all(results[a].get("matches_repository") for a in ("style.css","motion.css","script.js")),"Public assets differ"
+assert all(results[a].get("matches_repository") for a in ("style.css","motion.css","script.js","assets/ckmrt-logo-transparent.png")),"Public assets differ"
 assert results["feed"].get("count",0)>0,"Public news is empty"
 assert results["ghs41"].get("status")==200,"GHS41 unavailable"
