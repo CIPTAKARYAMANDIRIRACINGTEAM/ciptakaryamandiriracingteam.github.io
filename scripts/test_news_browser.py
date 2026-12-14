@@ -3,7 +3,7 @@ from test_browser import server
 from playwright.sync_api import sync_playwright,expect
 from datetime import datetime,timezone
 now=datetime.now(timezone.utc).isoformat()
-fixture={"updated_at":now,"items":[{"title":f"Jadwal {'Drag Bike' if i%2==0 else 'MotoGP'} {i}","url":f"https://example.com/{i}","source":"QA Media","category":"Drag Bike" if i%2==0 else "MotoGP","date":now,"date_kind":"published"} for i in range(42)]+[{"title":"Unsafe","url":"javascript:alert(1)","source":"QA","category":"MotoGP","date":now}]}
+fixture={"updated_at":now,"items":[{"title":f"Jadwal {'Drag Bike' if i%2==0 else 'MotoGP'} {i}","url":f"https://example.com/{i}","source":"QA Media","category":"Drag Bike" if i%2==0 else "MotoGP","date":now,"date_kind":"published"} for i in range(42)]+[{"title":"Unsafe","url":"javascript:alert(1)","source":"QA","category":"MotoGP","date":now,"date_kind":"published"},{"title":"Bad kind","url":"https://example.com/bad-kind","source":"QA","category":"MotoGP","date":now,"date_kind":"unknown"}]}
 with server() as base,sync_playwright() as pw:
  browser=pw.chromium.launch()
  for width in (320,390,768,1440):

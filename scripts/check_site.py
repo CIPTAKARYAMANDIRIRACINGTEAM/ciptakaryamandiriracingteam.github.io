@@ -34,7 +34,8 @@ for path, page in pages.items():
     assert 'name="viewport"' in content and '<html lang="id">' in content
     assert page.headings == 1, path
     assert "/assets/ckmrt-logo-transparent.png" in content, path
-    assert set(re.findall(r"(?:style\.css|motion\.css|script\.js|catalog\.js)\?v=([^\"]+)", content)) == {"3.4.3"}, path
+    assert 'rel="icon" type="image/png" href="/assets/ckmrt-logo-transparent.png"' in content, path
+    assert set(re.findall(r"(?:style\.css|motion\.css|script\.js|catalog\.js)\?v=([^\"]+)", content)) == {"3.4.4"}, path
     assert "https://ghs41.github.io/" in content, path
     for link in page.links:
         u = urlsplit(link)

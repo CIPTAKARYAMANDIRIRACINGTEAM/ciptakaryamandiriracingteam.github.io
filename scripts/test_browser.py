@@ -80,6 +80,7 @@ def run(base, browser):
     page.goto(base + "/news.html")
     page.locator("[data-header-cart]").click()
     expect(page.locator("#quick-cart")).to_be_visible()
+    expect(page.locator("[data-go-order]")).to_have_attribute("aria-disabled","true")
     page.locator("[data-close-cart]").click()
     expect(page.locator("[data-news-card]:visible")).to_have_count(3)
     page.locator("#news-category").select_option("Workshop")
@@ -113,6 +114,7 @@ def run(base, browser):
     page.locator("[data-open-cart]").click()
     expect(page.locator("#quick-cart")).to_be_visible()
     expect(page.locator("[data-quick-items]")).to_contain_text("POWER X")
+    expect(page.locator("[data-go-order]")).to_have_attribute("aria-disabled","false")
     quick_qty = page.get_by_role("spinbutton", name="Jumlah cepat POWER X")
     quick_qty.fill("2")
     quick_qty.press("Tab")
@@ -215,6 +217,16 @@ def run(base, browser):
     page.goto(base + "/product.html")
     expect(page.locator('[href^="https://wa.me/"]').first).to_be_visible()
     assert page.locator("[data-add]:visible").count() == 0
+    page.goto(base + "/gallery.html")
+    expect(page.locator("[data-lightbox]")).to_be_visible()
+    expect(page.locator("[data-lightbox]")).to_have_attribute("href","/assets/ckmrt-logo-transparent.png")
+    ctx.close()
+    # Missing or malformed racing data must preserve the honest empty state.
+    ctx = browser.new_context()
+    ctx.route("**/data/team.json", lambda route: route.fulfill(json={}))
+    page = ctx.new_page()
+    page.goto(base + "/calendar.html")
+    expect(page.locator("[data-feed=events] [role=status]")).to_contain_text("Data terkini tidak dapat dimuat")
     ctx.close()
     # Synthetic entries exist only inside test interception, never production.
     ctx = browser.new_context()

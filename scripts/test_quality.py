@@ -71,4 +71,10 @@ with server() as base, sync_playwright() as pw:
 (OUT / "local-navigation-timing.json").write_text(json.dumps(report, indent=2))
 (OUT / "motion-selector-coverage.json").write_text(json.dumps(motion_coverage, indent=2))
 (OUT / "accessibility-findings.json").write_text(json.dumps(accessibility, indent=2))
+summary={}
+for row in accessibility:
+    for finding in row["violations"]:
+        k=finding["id"]
+        summary[k]=summary.get(k,0)+len(finding["nodes"])
+print("Accessibility finding node counts (review separately):",json.dumps(summary,sort_keys=True))
 print("PASS: Chromium, Firefox and WebKit smoke checks; screenshots and local navigation timings")

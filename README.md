@@ -1,4 +1,4 @@
-# CKMRT 3.4.3 — Racing & Performance
+# CKMRT 3.4.4 — Racing & Performance
 
 Official team site. GHS41 direct: https://ghs41.github.io/. No legacy workshop media or retired catalog. Original logo preserved.
 
@@ -22,3 +22,6 @@ Header is a single row at mobile widths, original logo artwork centered inside c
 
 ### 3.4.3 — reliability
 Transparent logo in gallery lightbox, keyboard menu dismissal, disabled empty-cart continuation, validated and deduplicated public feed, category deep links, partial-source status, GDELT rate-limit cooldown, international RSS coverage, snapshot checks, and deployed PNG integrity verification. Race data and product photographs remain supplied by the team; API quota and external service uptime remain external dependencies.
+
+### 3.4.4 — remaining edge cases
+Transparent favicon; gallery link works without JS and native dialog; malformed or stalled team data retains the empty state and shows a status; feed date provenance validation and keyboard focus restoration; targeted empty-cart/no-JS/schema regression checks; accessibility findings summarized in CI logs.
