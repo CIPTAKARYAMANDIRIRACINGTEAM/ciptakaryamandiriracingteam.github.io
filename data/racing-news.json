@@ -1,18 +1,82 @@
 {
-  "updated_at": "2026-12-16T17:40:13.014380+00:00",
+  "updated_at": "2026-12-16T23:36:35.341096+00:00",
   "source_errors": [
     "GDELT"
   ],
   "provider_status": {
-    "gdelt_retry_after": "2026-12-16T19:39:59.158504+00:00"
+    "gdelt_retry_after": "2026-12-17T01:36:22.557647+00:00"
   },
   "items": [
+    {
+      "title": "Honda HRC confirms 250SX East / West 2027 AMA Supercross Lineup",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOenpWZnl1bkNoWWM0X2s3U3kwTmFLemlUYkt1emFLSTIxSGcxR0RacVNvU3NWTVVyeDlYc1RVTjB0Ukx2TkRrRmlsVDgtbldxQ0FIZVdmRGRvakNYYU1OWXkwM1ZsZ2Fnby11Wk5BQW9jMG5rQk5fSUt6VDdJMkhkTVF3?oc=5",
+      "source": "MX1Onboard.com",
+      "category": "Motocross",
+      "date": "2026-12-16T22:51:18+00:00",
+      "date_kind": "published"
+    },
+    {
+      "title": "Max Sanford to sit out 2027 Supercross season",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPelZvb29HV2NuTWY4a1NCWEV4ejNhS0ZfdkV2RnJoUk9oM2xON3I4Q2dYRU9oXzRMR3l3Zkp2QzQ0dnl6V0F6cWFLXzdHZmVKY193Z3JUWEhDYmRDSDNxaEI2VjRBTm9KN2trY0N3X1FsdW5fYmxUSXFMZEtqV2l5ZDJB?oc=5",
+      "source": "MX Vice",
+      "category": "Motocross",
+      "date": "2026-12-16T20:20:46+00:00",
+      "date_kind": "published"
+    },
+    {
+      "title": "AMA Supercross Championship Pittsburgh tickets on sale at Acrisure Stadium",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNeFVGUHlZZVh3UGNIelVXVzQ4YW03VlpvZUlvUllSaS1mYTIwSEt0UE9tUlJuWkt4WUlRTHRnd1NVZm5SOTlSLTRHTGtfVTBUSGVKY3FBdTdXcjE5Q0R3a3FJZG56SDFGMWJpcEpQQUF0eWwzc3AtWmtieGRTRGdnT1Zpd0FZN1dxNU5VVl84R3cwbW5acEp4dE9jekFGYy12anJ4OW9tYnlDWWxWbzdj?oc=5",
+      "source": "TicketNews",
+      "category": "Motocross",
+      "date": "2026-12-16T19:42:59+00:00",
+      "date_kind": "published"
+    },
+    {
+      "title": "MotoGP Ungkap Obrolan Pembalap di Cooldown Room 2026",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9tZ2pRRGpweFJyS2FUZHNNellMZmxhcmpMajdHYWt6WGtUeXRnUnFRYlFFMEE3YWQ0UWxIQXBCd0JXN2JseXdNRjNIRjJpZnZ6QXFF?oc=5",
+      "source": "شبكة تواصل الإخبارية",
+      "category": "MotoGP",
+      "date": "2026-12-16T18:40:47+00:00",
+      "date_kind": "published"
+    },
+    {
+      "title": "Menyesal Pensiun pada Akhir MotoGP 2026, Marc Marquez: Saya Tidak Bisa Memilih - GenPI.co",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxORVhpS1JhYmxqZkpzdWJJci1weVFxb3JtY2I2N3ZQS3NtVnRhUWNaTnI3ckgwZ2lERDJTRHEyWV9QbE51cW1qZWVpSGVNLVFiMk4xdURTLTVmejRxYzJlb2hDSE9LYVQzQVRHMldNTVNaaXdoeGw4ajM5d3lNYWxRRk9DNnpwR1BsLWV3WUtCTTNEZ3lZMGVScU82YzB5Q3RyaGFocjUwTFJQVVlyV2NB0gG0AUFVX3lxTFAzUllDcTVyTGZTZGo3YWgxZ3FIVnRlazFkQ3BaS2NacHluSzIwcE9aZEhOT0staVgwVWhlQTFpdmRESGMxR2JZblhvNzlLNzd4OUtZTHBRVmIzTFZxWUdmeFMxc0pYaklPeHpuLTE3Nkc1Z0hjbHJjcmpVZS0tRHpVWVpXWEg5NjFyZ1N2SXlyd1Y1UU90SlN6R0NQa2hCZ2E3MjFOUzYyVm9MSll1NUNiLS1yag?oc=5",
+      "source": "GenPI.co",
+      "category": "MotoGP",
+      "date": "2026-12-16T18:00:00+00:00",
+      "date_kind": "published"
+    },
     {
       "title": "Agenda Balap: Grand Final Lampung Drag Bike Championship 19-20 Desember 2026 di Pringsewu",
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQWC05MG1SY2hjaUJZLTNCcGxqcXBDNzQ0NThzQmhyR0xrVWhoTzBJWXFJeXhyckotSDZPLVJPcUFJY3E4ZFgycTBIVXBfeUl2dkVveGZHSG53ZXA4VGdDdnpObWZLYThqTzh0NmFUWUhfUTRHaERWcVdYVUV1SVhKNzdqQjhaUU1qMTJKQlJLSVpsLVV4OWx4U3dLVmZmS19MQzZEdVo4eVowaDRLLXBadm9n?oc=5",
       "source": "BalapMotor.Net",
       "category": "Drag Bike",
       "date": "2026-12-16T17:03:40+00:00",
+      "date_kind": "published"
+    },
+    {
+      "title": "PRE-SALE TICKETS FOR 2027 MXGP OF ARGENTINA ARE NOW AVAILABLE",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOTWMwQTVMYWY4Ym1NYmlGcXNYcjF3UVotQk4td0xTem5QSEh3N1M1UnQ1WmRCZWJfSDZtd3hRNTh3TjkxdkpiYmlOcXBFQzkwd2cwa2JtZ0lORWF0SkRwekd2V2R4M2dEYjdPdW5rVWZycFFkVkN0QkZEYnJ3Zzg3MEFUb18wbkE?oc=5",
+      "source": "Home | MXGP",
+      "category": "Motocross",
+      "date": "2026-12-16T16:53:37+00:00",
+      "date_kind": "published"
+    },
+    {
+      "title": "Kevin Harvick reveals his admiration for MotoGP after Marc Marquez’s record-breaking 2026",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxONXdpQk11NUphMGpicUhJMTVqUERRUnVEZ3hUaWp5R3FxdEl5TWd0Yk9DVlFKRmtoWlpJUFJrTk1PMUVIR0RTVDcwcHlJdUlxb0FwMkw2YTdRYXhEWGFRMUZRM3A5QzJBYnZOY1RtTWRMWjFGSXdYTlg0T3hldkJCZmY5dHNsQ1VvVWZTSGVNYVM?oc=5",
+      "source": "Yahoo",
+      "category": "MotoGP",
+      "date": "2026-12-16T15:30:00+00:00",
+      "date_kind": "published"
+    },
+    {
+      "title": "Earthquake in Japan causes chaos for Honda's supercross team - no spare parts for Jett Lawrence?",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxON2UwU2loNUhlQU8wV0VjVklVY2x3Wjg1eVFrOTVXLXJ5eEVRSUV5SERmb2tCand3Z2VDbmxLNnBXUlIyU2NiUWp6N3lwWVo3NTZWcW1MaGs2WHlYOHFGTE9FZWhaRW1MUHNFaGJEMVJwZ2tDU0hoelhTaUw0WUVFYmpDa1dGVUJWR1lGOThlUGRuYXRHOTBpVjVHTVVveGNyN2pHSU1iU2NwZE1VUDRMV3NubERVN0t2LWZSeXJBRERYY01ienhDQWVsanFSQQ?oc=5",
+      "source": "Corsedimoto",
+      "category": "Motocross",
+      "date": "2026-12-16T15:30:00+00:00",
       "date_kind": "published"
     },
     {
@@ -24,11 +88,19 @@
       "date_kind": "published"
     },
     {
+      "title": "MotoGP 2027: Honda RC214V Nyolong Start di Sepang, 2 Hari di Tangan Aleix Espargaro",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQNU5YTmFPem9kY1d3ZUEzc2paUks4S1FKUDk3amxWem5MdGtQME9kbFVjejhKSVBmb0w0R3lub2V1NVh2NUI3dlhWSGJ1RGtvVDNUdENhU3l0Qi05LW9qeTVsbVp4eUw5eC16MENWeHU3d0JEdjAzNXgxMjc3ZlpEdUMxMmNJbnJYaUVQWlFlN292QzhDZjhERzA2VENvTU8wVHZHT2U1ZWdfd0Z2VGttbW1TZVZTLTNfWmdlbXlzdUlqQ1FCWVE?oc=5",
+      "source": "Mobilinanews",
+      "category": "MotoGP",
+      "date": "2026-12-16T14:47:00+00:00",
+      "date_kind": "published"
+    },
+    {
       "title": "Disporapar Kendal Adakan Event Grasstrack & Motorcross Bupati Kendal Cup Championship 2026",
       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQY0c4aUZQMkxrNDZYYk1GZTNhN2d0VXlxSTdheHEzbF8tN29nbS1IWkp0Q3hIY2FpZndzTnFSZ1otY0xWUkhiUzZsVHhBMUluVllTcUpqRW1pNFBJbmt3aHR4eWxla29NR1lNQi1ZRW5MMW9BZmN6X0dQVy00YzFLQ00zamh4Z1hMeUduRUFucmlRRzh1Y29FSlU5Vm1DbE9xNFhSUkNud3E4Si1jTEx3bTY0S0JpV1lBVm5JeVBLZw?oc=5",
       "source": "Kicaunews",
       "category": "Motocross",
-      "date": "2026-12-16T14:44:57+00:00",
+      "date": "2026-12-16T14:45:36+00:00",
       "date_kind": "published"
     },
     {
@@ -40,19 +112,19 @@
       "date_kind": "published"
     },
     {
+      "title": "Jorge Martin Anggap Regulasi MotoGP 850cc sebagai \"Kemunduran\"",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPWnNwZVJUZFY2QVAxN3VJX1JtU1lpOEt4UHQ4aUx6XzRlME9xeFJzS092QXdVWFB5SmJPa1dJTGx1VWFqY05QNjY0Z2dFanZRLTFuSTM4NVc0ejdyNm1UM2lhUzZoMXNWYUZmTVVMZzc5b2F3Y19YcFJGeTJKZnlveEtwOXJ0MjJIN1JocXQ5S0kzX195d2tBbGU3QVJzcFcwV1lWN21PQzFnVGxBUzFtNA?oc=5",
+      "source": "Crash.net",
+      "category": "MotoGP",
+      "date": "2026-12-16T14:18:00+00:00",
+      "date_kind": "published"
+    },
+    {
       "title": "What Guenther Steiner learned from his first season as a MotoGP team boss",
       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPaHRWckVPRVR3aVk4c0NPVXQweEFmQ0h3Z2lkX1VpZ3BCcjhhaHRiRGVteVZvRUdSZFZiSGlsQWQ0b3Q0NTl0aW1zLTZPLXlLczFGV1c0WFVpb2ZXNHViRktBclhIT196T05YQ081MVlSY2MyLWhBa2hzdElVZWhaODFqZjhCbHNNcnhVZm9QX3pFSldOVU5xQXZ1ZzZHblc0V25mUW1zcnVUVndjMjI4VlF1SG52cHFodTRWSg?oc=5",
       "source": "Motorsport.com",
       "category": "MotoGP",
       "date": "2026-12-16T14:00:04+00:00",
-      "date_kind": "published"
-    },
-    {
-      "title": "Aturan MotoGP 850cc disebut-sebut sebagai “langkah mundur sedikit”",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPWnNwZVJUZFY2QVAxN3VJX1JtU1lpOEt4UHQ4aUx6XzRlME9xeFJzS092QXdVWFB5SmJPa1dJTGx1VWFqY05QNjY0Z2dFanZRLTFuSTM4NVc0ejdyNm1UM2lhUzZoMXNWYUZmTVVMZzc5b2F3Y19YcFJGeTJKZnlveEtwOXJ0MjJIN1JocXQ5S0kzX195d2tBbGU3QVJzcFcwV1lWN21PQzFnVGxBUzFtNA?oc=5",
-      "source": "Crash.net",
-      "category": "MotoGP",
-      "date": "2026-12-16T14:00:00+00:00",
       "date_kind": "published"
     },
     {
@@ -64,19 +136,27 @@
       "date_kind": "published"
     },
     {
+      "title": "MotoGP Aerodynamics and Overtaking: Slipstream vs Dirty Air",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQUE5qT2hETHZmLUpmS2pSVVZtT2tOclpfLU8tdzI1TXdMa2FkbjVOMVRmeTdaTWJndVlnSm5Qc1ZldlN3UHFFenZUbmV4WEt6bk0yeXpPY1JDb05Nd0Rpd2JQUnpycXRNR1QzRFJDWW1lcW9BWlFmbldad01zdlBoMFltVnZNUTBGRWdLaHhmcTh0ZlVobVlWZ1RhTTZhVWlTc0RhalhRZTBBUl9q?oc=5",
+      "source": "www.motogp.com",
+      "category": "MotoGP",
+      "date": "2026-12-16T13:59:34+00:00",
+      "date_kind": "published"
+    },
+    {
+      "title": "MotoGP 2027: Bos Besar Buka Suara, Semakin Jelas Pengganti Marc Marquez di Ducati",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPRURsUG85WHh0NHlZR0hFZUxQZnlHZGpmRU9xa1Q2OGhSNEpWQjJQMUliWHNtYjRYbzU2YWdGdXpKQUZQbzlxV3p2UnMzaXVsWTNtNG9feGlWQnpINVU1RlI1OGtlOENFU1AzMUd2SFB4TWNEek1xT0R5ZU9XTjVvSGNjT2tVMTRnTUZPcjdRVW11bUhUNjZiVjR2M09kRkFOVmJMQnJWY3BMTmU2ZWtXN2xjdnd6R25DN0FKV216eDI1SElH?oc=5",
+      "source": "Mobilinanews",
+      "category": "MotoGP",
+      "date": "2026-12-16T13:30:00+00:00",
+      "date_kind": "published"
+    },
+    {
       "title": "MotoGP Joins The CW Network Next Year. Will It Bring New Viewers To The Sport?",
       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQSFhxSmRhUGp4Zm10cm55cVRhLWJRTVVmYWYybTNtRHJ4bFVwWFNldW9iUnEyVzhQOFVhUmNzT2MwUDNnZ3ZTeGkxY1J4MWpfYW95UVFiNGlqb3d3a3JjanA1WnRzMnpSeDFMbW56UnVmenJtZ19zT09oOFB5XzZiQWg0RGF4bnRyOXFmemNESVVGWG9rRjVBNjF5MUpub3ZDSEJEaVNDNXg4Zw?oc=5",
       "source": "RideApart.com",
       "category": "MotoGP",
       "date": "2026-12-16T12:53:00+00:00",
-      "date_kind": "published"
-    },
-    {
-      "title": "MotoGP Aerodynamics and Overtaking: Slipstream vs Dirty Air",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNUV9mNVhZTkJfaW8xWE1lUVM3eUtMYnJLc2laYXBFclkwS19QWjlKNDhaZURTVXVfNHRMUjJjbTE4a2k3LWJpcWwwZUtaajRCUTVMWXdidzZOZ3ZPdU5Nc2RMZmV5cUFBeWpJV0xUTFE0Qmsxa3hhYUFQOFZldmRIdmdkM2ZRMTNDbUxpM255bUl1ckx1ZUE1Q3RPSmF2YUtHYUdwbTFweVlKZw?oc=5",
-      "source": "www.motogp.com",
-      "category": "MotoGP",
-      "date": "2026-12-16T11:57:01+00:00",
       "date_kind": "published"
     },
     {
@@ -104,6 +184,14 @@
       "date_kind": "published"
     },
     {
+      "title": "Marc Marquez fires back at Valentino Rossi with classy response over MotoGP feud",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNbURGczZvWUlXZFFiRm9CWU5meGo2ZFZUakxORl9JWjlscjYzblVueldNV2xnR1lvWWVrQWdNbW1qUnRrYS1jYVlPeGtLRGMyZ0d3UTI0T2w1dUJXdnBEU0tKWnp3cjd0blhORUhuRHlTdVZTS2NveFB5cUJRc21nRlpCR3gwM2tQcEJTVXR1VmpKanl4c2Z1NXFWdnRIY2dJdDBMaWd3?oc=5",
+      "source": "Visordown",
+      "category": "MotoGP",
+      "date": "2026-12-16T11:04:57+00:00",
+      "date_kind": "published"
+    },
+    {
       "title": "Marc Marquez Belum Rela Pensiun dari MotoGP",
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQMlpXR0NSZDRGVVd1RDZDamxNVXRSY2t0Y0JOdUpaZXFhSkZrVjRyU2t6RzlsNkRPdUlpNDROdW9hQUktZ2VVZzJQQVNVVUQyUHFhRktBdjZQV3V6RVh2emlWdk1RQ0oxQkNYbXNsY0pfREdhSUFLWklWS28tRWlkOFNHTkhWZE90cjZGMEphNy1xVjJRWE01YmlRVjdfZXJtOXp4ZFRZUlgwSUdm0gGyAUFVX3lxTFBFaFVXcGxZVDdPUDlEeF9tLTRRb0Z1cnd5dUh2N3M3VmQzajdockgwbFk1NnRhN2xBYlRLS0FiLWVQamllN2ZOTmIteG5lZ2tnS19lV3NuZF9QZF9MQWt2SWlnOXIxVU9XSndqRjQ1a0xZRzVTbHNpTTd6TDc3aDlZYjlmNXhWREYzX0liZGNkRUNwUzBucWNpQnJEZUtpbmdMNUtsS3k2UHBCalV1WllERFE?oc=5",
       "source": "CNN Indonesia",
@@ -117,6 +205,14 @@
       "source": "Formula 1",
       "category": "MotoGP",
       "date": "2026-12-16T10:24:42+00:00",
+      "date_kind": "published"
+    },
+    {
+      "title": "Valentino Rossi Prediksi Kandidat Juara Dunia MotoGP 2027",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOR2NUSkFYVGhLNThkTnF2a3JVenZkZFhxeGZERTR0RFZscE9XcXVDNkx5X1RnY051Q3RWTHdlbXBNYm1BRTRib0gwLUVldGdnVE1QeG90MEZROWotUzBvbV83NlJHQkh2MG51TlRsM25tUW9EWEVNZDRacWdCOXd0dlZBbk1EQm9rYnY4T3VOeG95Z9IBkAFBVV95cUxNMU9kUGpjYk5ZNXdxVUpBbnlMT3hCOXk4Yjd6WWJYSWRiaTZocG1pVU83aFpySmxSTFUtRldfS3JfeU9NYzVlWkZIRFNHYzFwdUxWdy1wREFSUEc4M1BmSGtQbHV6NTlxaUE5YnAzcGpuS1VFRmVYczVYUklkNkg0ZUlVczJDamtPZnF5OEJtTzI?oc=5",
+      "source": "MerahPutih",
+      "category": "MotoGP",
+      "date": "2026-12-16T10:24:07+00:00",
       "date_kind": "published"
     },
     {
@@ -257,7 +353,7 @@
     },
     {
       "title": "Jorge Lorenzo Yakini Quartararo Pebalap Motogp Yang Ambilalih...",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQQkRQLUF4cHRVOHVyRUJnTjhlTE02bWlBaUdQWThFdTZ2aXBPLVJpZ0M4WXVLZWJzYzRLbm9wQkZWa2t1T3lhNkowOHFjejcwTmVrRzdmZ0V4QVBpU1ZBUjBZbEtURlZjSUNGQVZpdzV1bFRlcE11Ymc3SzhoVklSSV9pdldGMWxyTXY3T1dmQk90b3Y4aUJWclZsMk9YaFhqVEp2Z0t5THRSM2JBc2NyWFNMRGRqTUxhMUh0dXY0eTRqN2FqM3VtcTlhVFpxb2Rha09sbmQ0UdIB3gFBVV95cUxPRkltQmhFclZINXNQUk44QXFuU1lyVERxVW5wQ0piOE9hM0RfYk9LbkRBcV9hb195N3ZsMlJ3SnpVbHVhUU5CT1pxMThEVXE0c3Q1YWZjOGxxclBfXzIxcVd2SU5BVktSMW1vdGhVQk55RkgtY2ZYeWxVMjgxZ09FQkZ5X3RwX1VCRmFVVDZYb2xwaTc5YTJNVm40RXR4MEFWTkRWWHZSOG9nbEVMWUNVdW1NZ1AwYTBnREZZWXdja2dmcVBsQ2VQdGtVTzY4cnZYcmtQakZaN3BDSkZHa2c?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPRkltQmhFclZINXNQUk44QXFuU1lyVERxVW5wQ0piOE9hM0RfYk9LbkRBcV9hb195N3ZsMlJ3SnpVbHVhUU5CT1pxMThEVXE0c3Q1YWZjOGxxclBfXzIxcVd2SU5BVktSMW1vdGhVQk55RkgtY2ZYeWxVMjgxZ09FQkZ5X3RwX1VCRmFVVDZYb2xwaTc5YTJNVm40RXR4MEFWTkRWWHZSOG9nbEVMWUNVdW1NZ1AwYTBnREZZWXdja2dmcVBsQ2VQdGtVTzY4cnZYcmtQakZaN3BDSkZHa2fSAd4BQVVfeXFMT0ZJbUJoRXJWSDVzUFJOOEFxblNZclREcVVucENKYjhPYTNEX2JPS25EQXFfYW9feTd2bDJSd0p6VWx1YVFOQk9acTE4RFVxNHN0NWFmYzhscXJQX18yMXFXdklOQVZLUjFtb3RoVUJOeUZILWNmWHlsVTI4MWdPRUJGeV90cF9VQkZhVVQ2WG9scGk3OWEyTVZuNEV0eDBBVk5EVlh2UjhvZ2xFTFlDVXVtTWdQMGEwZ0RGWVl3Y2tnZnFQbENlUHRrVU82OHJ2WHJrUGpGWjdwQ0pGR2tn?oc=5",
       "source": "Langit7.id",
       "category": "MotoGP",
       "date": "2026-12-16T01:25:18+00:00",
@@ -376,6 +472,14 @@
       "date_kind": "published"
     },
     {
+      "title": "Veda Akhiri Moto3 2026 di Posisi Ketujuh, Honda Bidik 2027",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBrbnpldWpKN0E0WGxoT2dKVWpsU3AxZHk2eHFsNEY0TUhORkpYbTVWSTJWRW4tR0VvUzdac2xxYWlJbU5MUnNhVE1YajFFQW5pOGVZ?oc=5",
+      "source": "شبكة تواصل الإخبارية",
+      "category": "MotoGP",
+      "date": "2026-12-15T15:22:35+00:00",
+      "date_kind": "published"
+    },
+    {
       "title": "Nicaragua hosts the Latin American Supercross and the Central American Freestyle",
       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNVThEb1Z6OENaclR1NVNHdXNPb1hoTjFYS3l6VExfMzJGZEdUaHRzcmFMc2gyNkk4YnBna204YXlKMXVhVG9fa1lpbm9TQVNMNHdGdVkzcGxpQXM4UzJkS0V4ZEVOcGpqYk9neXFFNUg2eHRNbEFzYlI3Vkx4NkthZjFIRHowNWQtX29XcG90VUNtY0RlTkxRUEZTN0UtZXVmZENRR0ZtTVVCWnRWZF8zTA?oc=5",
       "source": "Foro3D",
@@ -432,11 +536,19 @@
       "date_kind": "published"
     },
     {
-      "title": "MSi Gandeng HRC untuk Kembangkan Pembalap Moto3 2027",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBuVkxhU2JWOVFTLXlLOWlOaWlpVWhqWksya2lScEgyMFV6NGI3OWlSUzkwajBsZlBJWWtMVGtNMjBOMy1zQ2taWm8zVXhmWC1UWkNOdGVBU01OMmlSaEtFR3l1d0k?oc=5",
-      "source": "Limapagi",
+      "title": "HRC Gandeng MSi untuk Kembangkan Pembalap Moto3 2027",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9XaUs3elB3d1BESEFTWE0ybGpjVjdYMnZHcTJZV2pxaG93N0F4VFdXanBDODRaRWxfODVmUjBXcW9tc2NHOUdEYjdlbFZ5VkhjSjJZ?oc=5",
+      "source": "شبكة تواصل الإخبارية",
       "category": "MotoGP",
-      "date": "2026-12-15T13:21:48+00:00",
+      "date": "2026-12-15T13:35:51+00:00",
+      "date_kind": "published"
+    },
+    {
+      "title": "MSi Gandeng HRC untuk Kembangkan Pembalap Moto3 2027",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE95RUhyd09jSUFyRW5WaFY3c3JKZjRxWjlTR0Y3WGJCQ19OZVNpR0x2bWlzRzRkU2FpUGQweERuUVBCYUtTYzlhVmp0SldLalBER29V?oc=5",
+      "source": "شبكة تواصل الإخبارية",
+      "category": "MotoGP",
+      "date": "2026-12-15T13:31:51+00:00",
       "date_kind": "published"
     },
     {
@@ -568,54 +680,6 @@
       "date_kind": "published"
     },
     {
-      "title": "Bukan Le Mans, Ini Sirkuit Paling Banyak Kecelakaan di MotoGP 2026 Halaman 3",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOZXZESzBVVDRyZG9nVlpGSDJMZmw5Z2NOb2dNaVNPeEtPbEtSUzI3X2o5VXgtbzRXbmtuSnVpWWRia3I2QVVsNEluM3ZsTF9mMThObnE4UUFDcmdGLV93Nk45Q3lMT3BMWk5qV2dWOVZ2NGdmNHIydU55aTBFYXk0NjlXc3k0ZDQ3ZF8wWkwzaFd4cDhUQTdIZDBoeml3bmlSdFY0X0gya3RtdE9ZbkUta1M1NXEzb3VUaVcxbHozdmVkaXRONEE?oc=5",
-      "source": "Kompas.com",
-      "category": "MotoGP",
-      "date": "2026-12-15T09:07:06+00:00",
-      "date_kind": "published"
-    },
-    {
-      "title": "COTA Catat Kecelakaan Terbanyak di MotoGP 2026",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBSTDl1NHZTU0Q4N05WeXdnaW0teDc3XzBHTzE2TlV2QlB0b25vaG5TT0xLaXVwNWJ4TkZHYTRIVi1WZ003QXNNVTlRNVNNZEZqaVJJZWdYR1hCaFRUaERzVzlGRkxrWU9kMjlJQUdB?oc=5",
-      "source": "Limapagi",
-      "category": "MotoGP",
-      "date": "2026-12-15T09:06:01+00:00",
-      "date_kind": "published"
-    },
-    {
-      "title": "COTA Catat Kecelakaan Terbanyak Sepanjang MotoGP 2026",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1KS0Q2UklJaFR2c29KYUFuM1NqV19IUHlHMUpJZTFtZXIwbDJ5cHRhWjZaUFJpdjJyVWlsR2I4NmtrTWVHLTQxX2FlQTQ4Q24wZ3lKYTFVY0Z1ME1nUks4UVFjS0s4aUFC?oc=5",
-      "source": "cwibc.co.id",
-      "category": "MotoGP",
-      "date": "2026-12-15T09:04:01+00:00",
-      "date_kind": "published"
-    },
-    {
-      "title": "Bukan Le Mans, Ini Sirkuit Paling Banyak Kecelakaan di MotoGP 2026",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOdXdxNWVOblFYdkxHeXdJQmYxSVZnQ3ZFX091SVFuOGJtenVhbGlLVWtybGlSeG5kZmdQdGhTZlhSV0E2WG51MUlQWW53VTdUTG0zbG1UYnZWNDZLMXhCcENWQXRMb3g4WFVKOGU5dzc5U1FwaXlZQVJvUzF4YUhxUDNIYk1JbzVlWFlSaHc4WjRHdGQydHFNVDhzbXVwUFpUSHdYVExBdTgtUjVCdWJ1NGtOUHlLRk5td2N3?oc=5",
-      "source": "Kompas.com",
-      "category": "MotoGP",
-      "date": "2026-12-15T09:01:00+00:00",
-      "date_kind": "published"
-    },
-    {
-      "title": "FROM THE INSIDE: Akhir Pekan Terakhir Marc Marquez di MotoGP",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOejJUVEpvUzk1YUo0Rl9zNjQ0VzhMS2I1cmlqRTk1bUlqMTB1dDBhRTQyZ0lFN2lua292Z2NHd2c3N0FvVERheFh1YWYwR0JLa0lfSHJLdzZfX1NCZ1B2eVFpM1Jfcms5NmN3dW5jVzE0VDYzR0MtUG83eDhZSFFNQXYxLUxhOWhFY011U2ZuU2lsT25XODJ4VVpvUUNnbXc4Vm5SMjVEQ1lmcTNvYWNnNA?oc=5",
-      "source": "www.motogp.com",
-      "category": "MotoGP",
-      "date": "2026-12-15T09:00:00+00:00",
-      "date_kind": "published"
-    },
-    {
-      "title": "FROM THE INSIDE: Marc Marquez's final MotoGP weekend",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOV1oxai1xN2tkOXB0MGUxT0lZbmFUWFlqU1JxVDVoelR1Vm9sekVkS2lRMWk5bFNxUDlqalF3emJPNzE3cUZLZnkxMGt3OFJQLUwwR3BMM1lQX0lGbWRtenEwckNMby14b2xQak5HbGZ3XzdxQW9Obm9TdVlyOEJfb0VKZGJHaU1rVzEtR2R1V2FCbGRpYVAxSmN6dFJIOVN6Q2xfaQ?oc=5",
-      "source": "motogp.com",
-      "category": "MotoGP",
-      "date": "2026-12-15T09:00:00+00:00",
-      "date_kind": "published"
-    },
-    {
       "title": "Joko SS Raih Juara Umum Pro Grand Final Kejurprov Grasstrack IMI Aceh 2026 di Gayo Lues",
       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPUWxIOFpqZkVHZ2pqQlB5a3NfRFlKb0pmOVdIUUxFaGdiWHBEbklPODRHTGw3eHREM2g2a1ZtWDVWVThFZElYR1IxdWh3M2JrMnZSTjlqaVgwNkp2OWlGRmtPLWtLRllvN3pKcnV0cUwxY1ZFRDlHQXdUTVQwa3NJT1lkNURlUEF5eWw0RkpVOVUyUUVPSmFhc0ExV25GcjUzaVpfM1dzNUxTNWlIVkNZMFhSdTMzeldGWC1id1N3?oc=5",
       "source": "Habadaily",
@@ -648,35 +712,11 @@
       "date_kind": "published"
     },
     {
-      "title": "Daftar Line-Up Pembalap Moto3 2027: Tersisa 3 Slot, Veda Ega Belum Ada",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNclNsMlZlRjlvVmxzdFlsUEMtbWFxanIwTTdlMWhuSHRfWTFuRDJRS1Z3NUhrSnd0Vm9YLWJaQzBjalk1WmNYaUg1NUdDRlA0d1AwMkFPdjlub2N5Y0NJcWdEc1JGam1aMXZyN1dFaW40WUFFTHpKUHplTXpqYVRJVmVUdW9PWkVwckRwbDd3dVpUS2VfbXc?oc=5",
-      "source": "Inilah.com",
-      "category": "MotoGP",
-      "date": "2026-12-15T06:29:00+00:00",
-      "date_kind": "published"
-    },
-    {
       "title": "Panitia Grand Final Kejurprov Grasstrack IMI Aceh 2026 Bupati Gayo Lues CUP, Kumpulkan Rp 100 Juta Hasil Penjualan Tiket Untuk Korban Bencana di Gayo Lues",
       "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOX2E5b3dZcTk5OWphUjhjcFZiODVxalhlNWl5WHJ1aUd0blZ0T0JkTUprbVJQZURHUzlBN3JDV0lEWnpCRTBDYnNIUmEzdHRaeXJHSzFUNWdENElrdWR6U2hRRFE1c2hpRm9EMk9kZm5uRDBvUXVFZEJpdzRiOXBscFdTb3Ffb1BpdXhzaF9KcDlYVXlGaFR3Z1M2eVd5bnJUUDlqcUhybU9VTzJhTS13bldvT1NGTmNlcmRzcWxtS2t5Yy1rWFJLbmZQVHJ5cjlZdXpydHpyREdNcTdsSlNIOUNtc1hMQ1FjNnQxaFRPdEg1c19maWJVMUR3UHRvckphYVVKNE9fZ0M?oc=5",
       "source": "Portalsatu.com",
       "category": "Motocross",
       "date": "2026-12-15T06:21:42+00:00",
-      "date_kind": "published"
-    },
-    {
-      "title": "Like a MotoGP bike or a slowpoke? Lecuona and Morbidelli are at odds",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOZW53dmRGaFQxSGRna2IyR0Q3TjZwOHJjdVpfZUJLeXcybENJQ1lPXzc0N0UyQ3FlM3JzSWRZODhrcnNEN00tSU5MdUlBX0FXN3ZldEJid21IS0g2UTBoaTd6cnE1bmhFUVhKSTJBaXEtajEwRm9vSjMzTU43TTRiZzdGSDVqUkNWT2xudWZrOHBKUQ?oc=5",
-      "source": "SPEEDWEEK.com",
-      "category": "MotoGP",
-      "date": "2026-12-15T05:02:05+00:00",
-      "date_kind": "published"
-    },
-    {
-      "title": "Livery Spesial yang Curi Perhatian pada MotoGP 2026",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOeEQ4NV84UGwxRC0zSFJRR0Z5MWdYX3l6WS03T3MtSmNjMEF1NGNuRUZnVmNFVE85WG1MOTA1aHIxak9mdE50QkJ0NXNXV0FEU3kwOEJEU1VoOHEzZkVCZmYxS1N2WC1jT3VrWkJSR1R5OXBuNXlwUnJZQUNnQldudmU1Q0FVV204cUhMZlJEaVVUVXdnVnVlRTBoMWNueW9VT1lB?oc=5",
-      "source": "www.motogp.com",
-      "category": "MotoGP",
-      "date": "2026-12-15T04:52:31+00:00",
       "date_kind": "published"
     },
     {
@@ -824,6 +864,14 @@
       "date_kind": "published"
     },
     {
+      "title": "Ducati WorldSBK Partners with Milwaukee for 2027–2028",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOYWNWWTREeFJlM091MkRYNjUybzNTcUdVRWhzdzVrR2hIVXJBUDU0RkpLb083QVNqT1JwdWg0TzF1cXMtRTFkN1B4R1hEWDV0cHNtSjBqUVJLcmsySUZqclpHY0tyMk9oNWhlZ05kSEd1VDFBam5FN3FreHhHMUpWamk5amhObHpreEZpd2t1b3o0Z0taOFpRRg?oc=5",
+      "source": "iMotorbike News",
+      "category": "WorldSBK",
+      "date": "2026-12-14T09:39:13+00:00",
+      "date_kind": "published"
+    },
+    {
       "title": "Patih Herman AB Apresiasi Yamaha Batara Road Race 2026, Jadi Wadah Positif bagi Pemuda Berbakat",
       "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQTks2OHhLNmVjMUxGa1J1bWdjTkpLWkJHWDhqMGtFd0ZhemsyZGd3Sjc1Wm0ycVk0UnNNbnhTdy1VQTVsbFVXM0FNV2d2V0tIS0dZcVU0M2JTckh1NkJXNHp5UGdnRDF3cjJxTkdVRXAwUV8xRFJfcVBVaUpJUWVSQURRXzNoVl80ZGJQNXA4c1lXRXl2cXRpQThjYkdONVB5ZnJKOEpvZExCX3RvT2l3YlF0M1dlcGphTzJqWUxIWW5qSU9kckl1NEJXQmkwNTkxZUVmQXFSeDRTX1k?oc=5",
       "source": "KaltengSatu",
@@ -945,7 +993,7 @@
     },
     {
       "title": "Juara Dunia Supersport Naik ke WorldSBK, Albert Arenas Ungkap Kesan Pertama Ducati",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxONU1FVXBIMVVLNUNfVDFKYnBCejA5WUo1VTFOVnNzUEpRNWVVSDB2enN2dUhyRWU2bFRqU3lTRHVDcTJiajNxWWU1REhFY1lJY1owSmtNVmZ3ZUk5Z1pfZFd3QWxxWlpob3d6LUxNY2FXSWlZRWVILXVSRXVwZndxaU9PbmhHd2Y2Y2VfTWZtWmlqVjNoMndibVlsdnpXNkVyVlpMZXlBc2dCVFBGSXM0TzBRX3VZZFhwMU9sdmltUzlQUWd5Skp5Y0lCM0RFc3Z2UjJrdFdn0gHWAUFVX3lxTE41TUVVcEgxVUs1Q19UMUpicEJ6MDlZSjVVMU5Wc3NQSlE1ZVVIMHZ6c3Z1SHJFZTZsVGpTeVNEdUNxMmJqM3FZZTVESEVjWUljWjBKa01WZndlSTlnWl9kV3dBbHFaWmhvd3otTE1jYVdJaVlFZUgtdVJFdXBmd3FpT09uaEd3ZjZjZV9NZm1aaWpWM2gyd2JtWWx2elc2RXJWWkxleUFzZ0JUUEZJczRPMFFfdVlkWHAxT2x2aW1TOVBRZ3lKSnljSUIzREVzdnZSMmt0V2c?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNTDlLMG9oLW5pa2JYYk5nbGpDRGxWNkNWdHBFamJVN3czODFqX18zc0d5a0VvRUdfYlRfeS1GQUhOdlhVM1JWZUl4YlhyX0JmcjlGdFR5MEVselJndS1nNDdhTmluRTZXcEpsMGVqT2V5SGZVcEVjclpVWWQ0eFRqdXd4bzB5V2s2cld1aTloTmk3V1c4bXEtWlBxN3QzTzBGY05ZeFdDQjVCNXZqM3RtelZpNWJHRTd3UFRIT2p2cm1PRmRGR285NkVDSmJtdkJO0gHWAUFVX3lxTE41TUVVcEgxVUs1Q19UMUpicEJ6MDlZSjVVMU5Wc3NQSlE1ZVVIMHZ6c3Z1SHJFZTZsVGpTeVNEdUNxMmJqM3FZZTVESEVjWUljWjBKa01WZndlSTlnWl9kV3dBbHFaWmhvd3otTE1jYVdJaVlFZUgtdVJFdXBmd3FpT09uaEd3ZjZjZV9NZm1aaWpWM2gyd2JtWWx2elc2RXJWWkxleUFzZ0JUUEZJczRPMFFfdVlkWHAxT2x2aW1TOVBRZ3lKSnljSUIzREVzdnZSMmt0V2c?oc=5",
       "source": "Pontianak Post",
       "category": "WorldSBK",
       "date": "2026-12-14T02:22:19+00:00",
@@ -1688,14 +1736,6 @@
       "date_kind": "published"
     },
     {
-      "title": "MXGP Veteran Jeremy Seewer Is Headed to US For Pro Motocross 2027 with PMG Suzuki",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOSG5WaS0tX3NOS1J5UkJ1NmxYQzAzYzRjci1GcTctWmRMYUN2TXJSM1Z1MnFZRG80cWgzeDBHWWh6OVl2Tml3MklQeWRCYnhGQzBRckF3anJaeU5WT3E4QktvU3ZPd01HdnNSWVlYV2ZxZzd5RnVVZkNISlIwVldrTV92NlBrekYwSzVSMEVmQUNlOTFJcldJTTFXLXktREhRM2VmRXAxbmt2bWs?oc=5",
-      "source": "Vurbmoto",
-      "category": "Motocross",
-      "date": "2026-12-10T16:37:14+00:00",
-      "date_kind": "published"
-    },
-    {
       "title": "“I like the way the bike behaves… it feels great” – Morbidelli feeling at home after WorldSBK testing debut",
       "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQY0JESFptNFdXWkVFbGZ6VkY0d1lPX3ZuRFloNjFpSGxoejdSSmN1TjR3bjlzVnQ5d0JqanpEanhoRWNKcnlLSFo3UTFMQkJQc2dqdlpQdEhjT3p0OFJMcnNpZ3ZOOTAtQ3dCT3JJd1FXVWI2SFpmV2pGeGdlRkxRc1hsRjlCVnQ2dzRkcHhUWEN2Z21pb0tOVm1PczRmTnkySDMzUjItOFN4bWRBM1dkaFk1MVItM05NbzZqUk9QWjE0N2laZVhjR0YwaExyTDJEVEZsWndMbXo0VE43aGx2aUxhS2RDekIxZ2c?oc=5",
       "source": "WorldSBK",
@@ -1712,35 +1752,11 @@
       "date_kind": "published"
     },
     {
-      "title": "Morbidelli Jelaskan Alasan di Balik Perubahan Nomor untuk Debut WorldSBK",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNZllkeVp4c1Rwc2taRzBJMVBNejYyQnIzeXR5Wkt5bnlhR25SRVJnMWNnMUVCb0JlMDBrSlNaVHlWLXVGWWs3OU9CeGpCMkgzWHZrSWlsbVpNY3Rab2R1NllXMWM1eUFSQXpwcFRkVXZLb1l0bG5xMVNIYTZSSmpHZktFZW5QSUNtY2Y1REZ5MnlhejlvbnhzTzUzdk5jS01IUWZKb3N4UHpQeW1uSjZVS0hpTUlLU1hp?oc=5",
-      "source": "Crash.net",
-      "category": "WorldSBK",
-      "date": "2026-12-10T15:57:00+00:00",
-      "date_kind": "published"
-    },
-    {
-      "title": "MXGP AND AIROH EXTEND PARTNERSHIP FOR A FURTHER THREE YEARS",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNUFlFRUtjajM4eGVnLTJFR2hjbTdXUUczQXpHLUpWS1FqcS1MSG0xWnB4YnplemdXMW9BOTJuSFBrc3FQTmpjd1o2cHU3ZE1BekRTSUVXenQ2MVYzWFFUTzN2X05hajVYakxyZW5Ma3JLazRMc2dQZWR6TzVOU3dZV1NHaVBMZw?oc=5",
-      "source": "MXGP",
-      "category": "Motocross",
-      "date": "2026-12-10T15:17:19+00:00",
-      "date_kind": "published"
-    },
-    {
       "title": "Drag Bike Ultimate APK Download for Android (Terbaru 2026)",
       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE43cHRISzYtb0RvU2pvQ0trYVFNa19DUVQzcnlMc2pFZjBxcWhCMURkNzNXYUt4RlItbVhTSm9qYUxmamRiaHJnQXYwUjRIUm4yTUdEeXNWVl9weXEydXVHdlZHYXJfQmhGZDhz?oc=5",
       "source": "Nesabamedia",
       "category": "Drag Bike",
       "date": "2026-12-10T14:53:36+00:00",
-      "date_kind": "published"
-    },
-    {
-      "title": "Confirmed: Águeda to remain on the MXGP calendar through 2029",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQWUdtcDQ3bXcwVFYyampab1JqdzdNQ3RjX2FBcDRXMk9SV2F6dWZ6T3NVLTlFSmYzWklIWWVQTXVfY0VSdzNqcWxCb1hjQWwwMm8zYkM2YVAtR3g2NDIxOEpyd2ZpbkpkZDNfMkhTRm5ULWFHa1J2QnBTS2VtRDlZX0FDREQ4YUxvRUE?oc=5",
-      "source": "GateDrop.com",
-      "category": "Motocross",
-      "date": "2026-12-10T14:52:57+00:00",
       "date_kind": "published"
     },
     {
@@ -1768,14 +1784,6 @@
       "date_kind": "published"
     },
     {
-      "title": "Throwback Thursday: Jeff Matiasevich Earns Strong Start at the Daytona Supercross (1992)",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOZ1JjUjVPci1TWUpLVzNySm5rUWNtMUduOGItX2pYUHlKcTltaUlRLW9zbENTLW0wYzRRXzNPWEo0WmNwMHdpeXNmMzNLYU1kVnpYT183eXR1TW9RRWdTdWQwZUtUUEFZNl91alY3eGxpdXFNZ1NWN0l3NEE5cEJQYU14MTBSb0wyeVJ1LVZNTFR1VUs2c2ZCRV9yU1NOcW5td2dfWG9tNDBwVlczY0JmbEZwMWd1bnU0Rzd1R1VhR3RtVm5qejBv?oc=5",
-      "source": "Cycle News",
-      "category": "Motocross",
-      "date": "2026-12-10T11:38:42+00:00",
-      "date_kind": "published"
-    },
-    {
       "title": "Wakil Ketua I DPRD Lepas Grand Final Kejurnas Drag Bike 2026, Dorong Batam Jadi Destinasi Sport Tourism",
       "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNS3Q0MUE4clljNklsZ09FOHpsemxlQXlKM2Jsb3pVSGE0TXBCNWRpOGd6aFpfUERqdlM0OFgycDZ6WGNUREdEU3hnWUVzWW8wTWJ6dzg5SUx5dm9PZS1EQVNPNTk2bUxUeXpLc1ZGSkIyMmdfLUJiYjBpa2hwdWFPbWsza2E1V0FjZUZKZmFDZHlobHFENi1sVTdTb3VZVmJBSkJVOEF1XzRIYzE5bmNtSmxqNl96bmRvRGUtLUhvRHhjbzB1T3BiSA?oc=5",
       "source": "HMStimes.com",
@@ -1789,14 +1797,6 @@
       "source": "Otoinfo.id",
       "category": "Balap lainnya",
       "date": "2026-12-10T06:54:32+00:00",
-      "date_kind": "published"
-    },
-    {
-      "title": "Acerbis 2027 Gear Preview: Revolve 180° Modular, X-FLEX 2.0 & MXGP Kit",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQNE9sUS1RNjl5VGJIOUhLMG1hOUFubUtqcVo5Sm93THE5Vnc4RXRYcmdnZ2ZtWVVBU2NxdWJxY184SS1fTnpNZzg1UjJOaFg2UGI3Y0NDc3dxZ3l4ajBETVpCNXZwQnpENm5ENXVqNXdZeGstSmlLTkV0WEppZmpjZEdOV2lEQzhzUFZqMExWX3dsd9IBlwFBVV95cUxNQnB4YXZldE51cjBJT1JObE15V0RJaXlDTHRJVWNDRkNIZXFJa1BZTU1xVHRNYlZDNE1PbE5fc3F6RGhLSHI4Ymh5Y25yNmI2Sm84dURoeFVlVm5aYU1nMUdibzM5c0FyS2pmNWk5aDFkQUlaU3gzbktTSHJaZzFreTVvbkg2MlI2X2pwM3JYRWxpdzg4aXow?oc=5",
-      "source": "CrazyWheels.it",
-      "category": "Motocross",
-      "date": "2026-12-10T06:05:00+00:00",
       "date_kind": "published"
     },
     {
@@ -2264,6 +2264,14 @@
       "date_kind": "published"
     },
     {
+      "title": "Preview - Rookie Drag Bike Competition 2026 Gresik : ‎MISI SPESIAL AE INDONESIA, MENGANGKAT POTENSI RIDER METROPOLIS DI LINTASAN RESMI",
+      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPMVl2TUdvcXFTc1c3Rnphb08xMTFidzdzWTJqWW02TWt6NG5LU3lGNkRPNjJBV3pUNkZKeWF1NGJEX2EtWG1iUUY1aUMyTEVueUk3YVhOLWRSV2JLcW1NZWduSmdmc2d4VUVCZW0zYklUUFU1eW81ejNLMzlLMi1ZZGJQcHY5Rm4xVFExZGh0N0VaNHlfdGZ2c1hqd2lSVDhwd20tdHZXaUw2TldMX0dhNzVzcTR3Mms0MHN3VTNUYWVjajBmZXJhX0l4UmRRaEM1bHZpcGcwVm9ydEoyMF9VTE9tSVl0bm1LTUpKeHRIN3dmZw?oc=5",
+      "source": "autonine.co",
+      "category": "Drag Bike",
+      "date": "2026-12-03T08:00:00+00:00",
+      "date_kind": "published"
+    },
+    {
       "title": "Yamaha Racing Indonesia Bidik Gelar Juara dan Podium di Laga Pamungkas ARRC Buriram - Halaman 2",
       "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNdUxNWHpHRlYyMVI3Z3IteGU2SVhMTGZiN1hWdFdrSERNT3hNVWh5ckJxazFQc0hyNWFDeXgtOXY0ZEFWenRTQmRoM2k3NUhUdHNudW9Od1MxVGFpUzdvdHk5clhVUmFpS2ZvNnI4dTdsTDNfMjRCci1VM0NQMDhhTnFLOS05M0pEM1ZGMERSRnZKZmZfYW5yZVNqMXlpVnNCOXM0SU8wQ2pZV2xlekUyVndrbURCaGk1MW82OXRvS1RabWVudG9ZSE9TSVpmZHZzS3hqVzdHaw?oc=5",
       "source": "Tribunpontianak.co.id",
@@ -2293,14 +2301,6 @@
       "source": "Fajar Cirebon",
       "category": "Balap lainnya",
       "date": "2026-12-03T06:21:00+00:00",
-      "date_kind": "published"
-    },
-    {
-      "title": "Preview - Rookie Drag Bike Competition 2026 Gresik : ‎MISI SPESIAL AE INDONESIA, MENGANGKAT POTENSI RIDER METROPOLIS DI LINTASAN RESMI",
-      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPMVl2TUdvcXFTc1c3Rnphb08xMTFidzdzWTJqWW02TWt6NG5LU3lGNkRPNjJBV3pUNkZKeWF1NGJEX2EtWG1iUUY1aUMyTEVueUk3YVhOLWRSV2JLcW1NZWduSmdmc2d4VUVCZW0zYklUUFU1eW81ejNLMzlLMi1ZZGJQcHY5Rm4xVFExZGh0N0VaNHlfdGZ2c1hqd2lSVDhwd20tdHZXaUw2TldMX0dhNzVzcTR3Mms0MHN3VTNUYWVjajBmZXJhX0l4UmRRaEM1bHZpcGcwVm9ydEoyMF9VTE9tSVl0bm1LTUpKeHRIN3dmZw?oc=5",
-      "source": "autonine.co",
-      "category": "Drag Bike",
-      "date": "2026-12-03T04:43:44+00:00",
       "date_kind": "published"
     },
     {
