@@ -1,11 +1,7 @@
 {
-  "updated_at": "2026-12-16T23:36:35.341096+00:00",
-  "source_errors": [
-    "GDELT"
-  ],
-  "provider_status": {
-    "gdelt_retry_after": "2026-12-17T01:36:22.557647+00:00"
-  },
+  "updated_at": "2026-12-17T03:35:04.687690+00:00",
+  "source_errors": [],
+  "provider_status": {},
   "items": [
     {
       "title": "Honda HRC confirms 250SX East / West 2027 AMA Supercross Lineup",
@@ -16,11 +12,27 @@
       "date_kind": "published"
     },
     {
+      "title": "9 Pemimpin Lap Balapan MotoGP 2026, Rider Aprilia Paling Sering",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQUDdOUUU3U2dzYXY4UjNMSFdfRlhWQVdRNVhocGtMYnloUFZnLXdZSC11bjQwMS10N3c2ZXNYZ3gwWVc4NkVxSFN6VzlHdndRRkt6RGZ4U3RZeElRMXpBSm1URHV5X01uMjVvaVhJQmhGNUtfcFZLR2ZfNnV1WVlJakdaT2dlejJOeDBFYksxQlFYWjhn0gGaAUFVX3lxTFBab2lLcURYTkN2RGlsYnZoWmZNT1hOR3RjMENtZFJQR3hMU0pLNWp0TkM5dFJZNEFMRGdLWnJRdy1DNHY4dlBDV3d1a1JLSEtXVjBwQ0dqdzhEZzBaOS1qRVBmdktBTHVmY2M2U2pCU2pRN1hISlo2TXNVbGpJSHhXT1FzUnVHOXd4STlkWFdsUnp5aHFBb2RFZGc?oc=5",
+      "source": "IDN Times",
+      "category": "MotoGP",
+      "date": "2026-12-16T22:34:00+00:00",
+      "date_kind": "published"
+    },
+    {
       "title": "Max Sanford to sit out 2027 Supercross season",
       "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPelZvb29HV2NuTWY4a1NCWEV4ejNhS0ZfdkV2RnJoUk9oM2xON3I4Q2dYRU9oXzRMR3l3Zkp2QzQ0dnl6V0F6cWFLXzdHZmVKY193Z3JUWEhDYmRDSDNxaEI2VjRBTm9KN2trY0N3X1FsdW5fYmxUSXFMZEtqV2l5ZDJB?oc=5",
       "source": "MX Vice",
       "category": "Motocross",
       "date": "2026-12-16T20:20:46+00:00",
+      "date_kind": "published"
+    },
+    {
+      "title": "Terbaik dari Unheard: Lelucon dan Kebingungan di Cooldown Room MotoGP",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZFBueWJubnM4REI3bWFTaVhWLTZPMEM0OVJzRmUxSTVHcS0wNnJ2dmJTQkVNNjV1UmhHUTFkTjZCajRBM0NlWkhvemtjNFZibmJYNmVfMzVOSUI4T3ZqbE5lSmRHQXlLUld0UGIzdFpzd2twS2tNZThGLVBZd0E5aE5BOWc0UjFGbVJrNWxHa2FnNUphbkgwTjRVNTVwU1pQcXgyWGFTOG1zX1NfcUtVamxNRQ?oc=5",
+      "source": "MotoGP",
+      "category": "MotoGP",
+      "date": "2026-12-16T20:04:58+00:00",
       "date_kind": "published"
     },
     {
@@ -58,7 +70,7 @@
     {
       "title": "PRE-SALE TICKETS FOR 2027 MXGP OF ARGENTINA ARE NOW AVAILABLE",
       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOTWMwQTVMYWY4Ym1NYmlGcXNYcjF3UVotQk4td0xTem5QSEh3N1M1UnQ1WmRCZWJfSDZtd3hRNTh3TjkxdkpiYmlOcXBFQzkwd2cwa2JtZ0lORWF0SkRwekd2V2R4M2dEYjdPdW5rVWZycFFkVkN0QkZEYnJ3Zzg3MEFUb18wbkE?oc=5",
-      "source": "Home | MXGP",
+      "source": "MXGP",
       "category": "Motocross",
       "date": "2026-12-16T16:53:37+00:00",
       "date_kind": "published"
@@ -165,14 +177,6 @@
       "source": "Motorsport.com",
       "category": "MotoGP",
       "date": "2026-12-16T11:53:34+00:00",
-      "date_kind": "published"
-    },
-    {
-      "title": "Terbaik dari Unheard: Lelucon dan Kebingungan di Cooldown Room MotoGP",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZFBueWJubnM4REI3bWFTaVhWLTZPMEM0OVJzRmUxSTVHcS0wNnJ2dmJTQkVNNjV1UmhHUTFkTjZCajRBM0NlWkhvemtjNFZibmJYNmVfMzVOSUI4T3ZqbE5lSmRHQXlLUld0UGIzdFpzd2twS2tNZThGLVBZd0E5aE5BOWc0UjFGbVJrNWxHa2FnNUphbkgwTjRVNTVwU1pQcXgyWGFTOG1zX1NfcUtVamxNRQ?oc=5",
-      "source": "www.motogp.com",
-      "category": "MotoGP",
-      "date": "2026-12-16T11:32:54+00:00",
       "date_kind": "published"
     },
     {
@@ -353,7 +357,7 @@
     },
     {
       "title": "Jorge Lorenzo Yakini Quartararo Pebalap Motogp Yang Ambilalih...",
-      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPRkltQmhFclZINXNQUk44QXFuU1lyVERxVW5wQ0piOE9hM0RfYk9LbkRBcV9hb195N3ZsMlJ3SnpVbHVhUU5CT1pxMThEVXE0c3Q1YWZjOGxxclBfXzIxcVd2SU5BVktSMW1vdGhVQk55RkgtY2ZYeWxVMjgxZ09FQkZ5X3RwX1VCRmFVVDZYb2xwaTc5YTJNVm40RXR4MEFWTkRWWHZSOG9nbEVMWUNVdW1NZ1AwYTBnREZZWXdja2dmcVBsQ2VQdGtVTzY4cnZYcmtQakZaN3BDSkZHa2fSAd4BQVVfeXFMT0ZJbUJoRXJWSDVzUFJOOEFxblNZclREcVVucENKYjhPYTNEX2JPS25EQXFfYW9feTd2bDJSd0p6VWx1YVFOQk9acTE4RFVxNHN0NWFmYzhscXJQX18yMXFXdklOQVZLUjFtb3RoVUJOeUZILWNmWHlsVTI4MWdPRUJGeV90cF9VQkZhVVQ2WG9scGk3OWEyTVZuNEV0eDBBVk5EVlh2UjhvZ2xFTFlDVXVtTWdQMGEwZ0RGWVl3Y2tnZnFQbENlUHRrVU82OHJ2WHJrUGpGWjdwQ0pGR2tn?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQQkRQLUF4cHRVOHVyRUJnTjhlTE02bWlBaUdQWThFdTZ2aXBPLVJpZ0M4WXVLZWJzYzRLbm9wQkZWa2t1T3lhNkowOHFjejcwTmVrRzdmZ0V4QVBpU1ZBUjBZbEtURlZjSUNGQVZpdzV1bFRlcE11Ymc3SzhoVklSSV9pdldGMWxyTXY3T1dmQk90b3Y4aUJWclZsMk9YaFhqVEp2Z0t5THRSM2JBc2NyWFNMRGRqTUxhMUh0dXY0eTRqN2FqM3VtcTlhVFpxb2Rha09sbmQ0UdIB3gFBVV95cUxPRkltQmhFclZINXNQUk44QXFuU1lyVERxVW5wQ0piOE9hM0RfYk9LbkRBcV9hb195N3ZsMlJ3SnpVbHVhUU5CT1pxMThEVXE0c3Q1YWZjOGxxclBfXzIxcVd2SU5BVktSMW1vdGhVQk55RkgtY2ZYeWxVMjgxZ09FQkZ5X3RwX1VCRmFVVDZYb2xwaTc5YTJNVm40RXR4MEFWTkRWWHZSOG9nbEVMWUNVdW1NZ1AwYTBnREZZWXdja2dmcVBsQ2VQdGtVTzY4cnZYcmtQakZaN3BDSkZHa2c?oc=5",
       "source": "Langit7.id",
       "category": "MotoGP",
       "date": "2026-12-16T01:25:18+00:00",
@@ -632,6 +636,14 @@
       "date_kind": "published"
     },
     {
+      "title": "Diogo Moreira Percaya Diri Jadi Tandem Fabio Quartararo di MotoGP 2027",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOQVZSc0hTWGNGLUIycHo5cmVpdTA2WXVDTDcyQ3hTUXZETW1rWU9vYWxEcm5GR0pzbVd6QVlMU05Md01ERmJRa1pORDc4VnhPUWxRVFd4elQ0bTVYSWdFRkZPRVlGZTNDSDBKS3lJRjQ1M3VWNGZIaWswYUdKR0w0LUY3QkJzdkJ5U1dDRi1tUmQtcVpFSnNUVE42dXJ3QzZhV2VBa2tObUp3T09WWTlRS1RqZHZoaFpqbVFzZC1QdC1UUnpLV3VZ0gHMAUFVX3lxTE5vdlZ4ZGdCZldmZXBkSlRPeVg5elRXWXRHY3E1d1gxdzI4aTkwSXY5c3c1X3BsZ0dzTE81QnR3Tkc2amQ3RzMtaGthWjV0V3JrZkRjTEsyTjRQZGRVRjhjc2dLdHk5ZE9zQzMya1RLeFJGb0YzdnRBcVo2cjJsNDQ3VU5vT1YwVHI2QlJUQ1BoNmoxREZLbnZ0aWx4UkdlTnd0Qm1XM3hZRS1JR24xWGxTem9tYnJxa1FqeDFFdm9GNnQxUGlOMFBqZzFETg?oc=5",
+      "source": "IDN Times",
+      "category": "MotoGP",
+      "date": "2026-12-15T10:14:00+00:00",
+      "date_kind": "published"
+    },
+    {
       "title": "NEW‼️Drag Bike 201m Sunmori Mod Apk v7.0 Latest 2026 || Drag Bike 201m indonesia Mod Apk",
       "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE4xQ3FRYzdKU2JOaE9vb1JhbE1XT3B0T3pzRnlIVzhJckNXTVQycThfUE9ya3NIRE5SMU5tSjl2RUhnZw?oc=5",
       "source": "YouTube",
@@ -656,27 +668,11 @@
       "date_kind": "published"
     },
     {
-      "title": "A day full of smiles with MotoGP and Fundación Aladina",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOVkJrSDdOT3o2SXROZmJIQXVFTmtJT2tIS3BwWEtkbHNSdm8yS2Z2azVaMGozeW5tckpvOUdRdjFrSWpzMVVDTzJoLUNBNE5SUU45LTRWZkVoSkhCMWVMYUFuQmhlam1rMmFUMzR3RXFPZHkzMXpOeUlfSmtEaW5fbHk5TnZ5Y3E5M2c1NnF1S3pKWElZR09VRklkR1ZTVUdxWGtnOXdhMEI1UQ?oc=5",
-      "source": "motogp.com",
-      "category": "MotoGP",
-      "date": "2026-12-15T09:30:00+00:00",
-      "date_kind": "published"
-    },
-    {
       "title": "Honda Vario Evo 160 Curi Perhatian di Pro Motorsport Road Race Championship Palembang - palpres.disway.id",
       "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNYjZmU01adzQ4Y1J5QzVOTlJXN21JeGNxaFBRbWR2UVRfVlBDaFIwNUc0U2k3QUtYVm1mQWRaUGMyUE5PM2xtUnV0aEVFZHd1UGVEcHByTXZKNmNtYXkxMklkUWdWVGF0NGpzUnJHekpLcDh5M1hwNW9jdTFtcHd3emhNZEdHYld2X0ZPaGZqeFRETGZzeU1JNDdZdlZ0aEVRbXNscWNVclk5QUI5aWlRR2d4aVFobVNaVkM4QzY2c2Itbm5Cd3FLM9IBvwFBVV95cUxNNDNzQ3RpMlQ4NURqVEo3c1p3anRxbjBRQ0lDYm1mXzNUOHptVlpPdWZobHlmRGo1SF8yQnc1MDNOTklVRXhSYmx6X1RiZ1lSV3RGbUpPMU8xV1o4OG9LYkxpbFNiRGttcUNpVUEwQmI2WHM1WVlDWHNuTnNaZllXQmVXOG12TE1iSFVGS21sR25rUTJMQkhvVmFnbEw3eGlUZFpRTU1XU05mZGZ5RjAwOE56MHRmQ1drTnB5a2Y0cw?oc=5",
       "source": "PALPRES.COM",
       "category": "Road Race",
       "date": "2026-12-15T09:30:00+00:00",
-      "date_kind": "published"
-    },
-    {
-      "title": "Bukan Le Mans, Ini Sirkuit Paling Banyak Kecelakaan di MotoGP 2026 Halaman 2",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQdXc5bjlHZUFLaVpWbXBvTGE3czhxaTJzU3FIU0JSOWd0d1N3a0E1T3N6SFRmT1lOci1jZTYxU3ZkNjVfMmhqYWVhblcxYi01cDg3ZldwLWdXN3VTUHdlXzRZZDdOelM4NVVOZjlwamNiRG1HTEJEX1M0dDByUXljb1lJRDk1WnpPamxIUVFNRmFEcS10aDd6cG92d3VIS2R5TGdZTXJac1ROaGg4ZnBFVmp0bk5VU1E1aU9YdVgzRUVlNjdpbkE?oc=5",
-      "source": "Kompas.com",
-      "category": "MotoGP",
-      "date": "2026-12-15T09:07:07+00:00",
       "date_kind": "published"
     },
     {
@@ -2056,6 +2052,14 @@
       "date_kind": "published"
     },
     {
+      "title": "Pembalap Herjun yakin tampil maksimal balapan kedua final ARRC 2026",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPc1MteDlaRGhxcUxMQUdTZjlUM1k1NlVVZzAwLXJUNGJPdjNUNHZVVGhVeFJjMG1yWnNsU3pMdEVhOFhubzFFR1cxdDdCRlFndnZBMUhJTGp6SVI3Njdidm4yNnF1T0FPZW9tUmZTN1hMc1NFMHJ5OUhIZURQUlB4UWZHMzNsZ3FWaFBiOWIyZkpQaTBtNW5zQmpvc043V1pNVzdkWFBJdWY5Ni1qRFdkUUl3?oc=5",
+      "source": "ANTARA News Mataram",
+      "category": "Asia Road Racing",
+      "date": "2026-12-06T08:00:00+00:00",
+      "date_kind": "published"
+    },
+    {
       "title": "Fadli Rigani Jawara Race 2 UB150 Final ARRC 2026 Thailand, Runner up Klasemen Akhir, Tradisi Spesial Tim Haji Putra",
       "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNVEZTcVFQRHdWWTdnMnpmOU53dGFwOTdMUC14bE5zQ1VHYkNPd1lSZkEzSVdUemwyMzJESVJhZmQ5STVnaEJWSGpZLXdRd1VjYW14MU1UUDVTWUZGOXFpbzhSRkV5c2lJbURzenc3RkVaRTFDZkNiMW5aSi1WWENqX2k1WjVEVnJmay1iR01OY1c0VWJLQWtYT0UtaFE0YVNmbUhqU3A3dG5DYVlWcXpETGRFeWxzTEdnRUxNX1RtNHdIcTJTRFF4QTZkcUVSSUo3cEpKRA?oc=5",
       "source": "BeritaBalap.com",
@@ -2077,14 +2081,6 @@
       "source": "BeritaKaltim.Co",
       "category": "Asia Road Racing",
       "date": "2026-12-06T04:51:31+00:00",
-      "date_kind": "published"
-    },
-    {
-      "title": "Pembalap Herjun yakin tampil maksimal balapan kedua final ARRC 2026",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPc1MteDlaRGhxcUxMQUdTZjlUM1k1NlVVZzAwLXJUNGJPdjNUNHZVVGhVeFJjMG1yWnNsU3pMdEVhOFhubzFFR1cxdDdCRlFndnZBMUhJTGp6SVI3Njdidm4yNnF1T0FPZW9tUmZTN1hMc1NFMHJ5OUhIZURQUlB4UWZHMzNsZ3FWaFBiOWIyZkpQaTBtNW5zQmpvc043V1pNVzdkWFBJdWY5Ni1qRFdkUUl3?oc=5",
-      "source": "ANTARA News Mataram",
-      "category": "Asia Road Racing",
-      "date": "2026-12-05T22:21:54+00:00",
       "date_kind": "published"
     },
     {
