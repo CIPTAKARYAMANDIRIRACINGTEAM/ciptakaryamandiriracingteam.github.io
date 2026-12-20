@@ -1,8 +1,20 @@
 {
-  "updated_at": "2026-12-20T20:12:06.181869+00:00",
-  "source_errors": [],
-  "provider_status": {},
+  "updated_at": "2026-12-20T23:43:15.071253+00:00",
+  "source_errors": [
+    "GDELT"
+  ],
+  "provider_status": {
+    "gdelt_retry_after": "2026-12-21T01:43:03.051340+00:00"
+  },
   "items": [
+    {
+      "title": "Pastikan Kejuaraan Bupati Cup Aman, Polres Ketapang Terjunkan 20 Personel Amankan Grasstrack 2026",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPeTNucGF5ZWFlRndPVVZRNG5URFgtaGxyT3p1SjljLW9FWVZ5WXJQZ1hfNms0cVR2dG03OC04T1AzVWtWUU95V3lUeGhCMGFpekZvYmpUREFDcUdodHJTYVdzR3dhNk16Q21RaXlqTm45eS1NakF1UlZ3Qi1kbWNsM1hiRUZzSzV3cVhVQnFEMUhmMFNTV1lZaXVzRk5kNVZQR29vUEFscDJJN3U5TzM4MERBQVc1aE1Oc2RfQ2FZZ052c2NBa3lFT0ZlbGhKOWRSQWVyZEdSTWdESktCZW5ReVl5Vk4?oc=5",
+      "source": "Tribunpontianak.co.id",
+      "category": "Motocross",
+      "date": "2026-12-20T22:21:27+00:00",
+      "date_kind": "published"
+    },
     {
       "title": "SDG HARC-PRO Honda Philippines Racing Team together with Alfonsi Daquigan Wraps Up the 2026 Asia Road Racing Championship Campaign in Thailand",
       "url": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxONmdqaGdKU0Y4dDUwX2dnMjdQV3JxMVZtakx3cndvZmtibVNRVlJHVXVGT04wemFyY1U2NDh5ZnBvYTdIUlN3VXRUWFRqMkV4NFZMZVlUUWM4bGl0cTFNem1KVTVJdjlCMnJhSVUzVmZvNGRKZUdoZ0tVZjhxd3lmakotTWxvYlVnZGNxNXBQTjdZeno2WVJOTHdiUDZIN2tKMVIxSXpFdlI0STFlOWNNaVZlcXZmU0FKQk92VUFrbHAwUm5mSjUxdXlWVkc5VUNWMFM2ZWpuNWNEbXNlTFAwUFdqTE5rZk05OWZZSXZEUHIxaElsVHhQdWtEcDJReEdVTHpMY2hIT2ZNNDllUll2ekNyZnI4bkh0UFlDU0lMbDdwckY4V0VxY19R?oc=5",
@@ -73,6 +85,14 @@
       "source": "MX Vice",
       "category": "Motocross",
       "date": "2026-12-20T14:47:19+00:00",
+      "date_kind": "published"
+    },
+    {
+      "title": "Gas di Sirkuit, Bukan di Jalan! Open Drag Bike Dhira Brata Cup Championship 2026 Resmi Dibuka di Samarinda dalam Rangka Hari Bhayangkara ke-80",
+      "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxQNktVX2xPdk5XVlNHUGRBbTYzclFnQlhEUnBFb1RoS0I3QkN2WE5Cb0NCS3RiQkJFT0pObEpmZkNfekYwQTVsT0ZUNklRd0gyREhKTEZXTXRuakNKRjNSZmdfT0hWU0pZbWxrLWFtVlFGN05YUU9UNEczcWdPQTRwZnVtWU5nOEdLb1FBbnlDSjJCVS1zVE9jdHc1cDk2dG1VSDNzMG5tR3MtSlJUWndIN2cwOFVaVUx2ZkJFVkRkWTVVM1dQeWU1TGZZeDlGRUY0b1RjNjdDVDR6LXZ4T3pOaXpQTGl3eTJvazljb2kzUS1iczNCOVdmV1ZyYy03T2lkVU93Z0wzX29qUzF4MGc?oc=5",
+      "source": "Tribratanews",
+      "category": "Drag Bike",
+      "date": "2026-12-20T14:30:00+00:00",
       "date_kind": "published"
     },
     {
@@ -148,6 +168,14 @@
       "date_kind": "published"
     },
     {
+      "title": "Grasstrack & Motocross Bupati Kendal Cup Championship 2026 Didorong Jadi Agenda Rutin Tahunan",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPTlA2TnQtaVlYbVd0V1NQVTR6R0trYlRxeDFETzVaZ2VVanY0S0d2TmJabkEzRmEtdXhvY0Z6cUpMeGxVcWt4N3NFZncyMXAzWjB2blJFMzlIRWhBRDVocG5JTS1MNl84bFdqVVlZWkh6TlFVVGdpemRWM1BVLU9iNGQzckpZd2l3aGFQOWNlQnZpLU4tSlFkRGZpQVF0Q2NGVjlsLW5UWHFocWpDVU5iWXN6U1NQU01YUEpDWGpYOEI?oc=5",
+      "source": "Harian Muria",
+      "category": "Motocross",
+      "date": "2026-12-20T12:39:56+00:00",
+      "date_kind": "published"
+    },
+    {
       "title": "Hasil Lomba Drag Bike 201 Piala Kapolres Tegal 2026",
       "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5zZnN2NlZETURyQ2tzTWI1RjVEaG9mUHdvbzREdzNEN1JGc0FiN3haZjJvVUs2STNCUW5YbFp2MlB3T2dCTEJGRzM2bkdKdFVwZ2VsWWpBRlVlclRyS0tkNHctQXdIRTVhVGgtSjVqMTgxZUZqZGRkb2hiZw?oc=5",
       "source": "Otoinfo.id",
@@ -169,6 +197,14 @@
       "source": "Buser86",
       "category": "Motocross",
       "date": "2026-12-20T12:03:52+00:00",
+      "date_kind": "published"
+    },
+    {
+      "title": "Umi Laila Buka Grand Final Lampung Dragbike Championship 2026, Diikuti 500 Pembalap",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPbXJ1VDhCSGVVSE5mQ01ud1BJY3VNYXpJSlRGMk40YjB6d2RBMXUzU3dSQnlnVmZLZzh3anpocTBfSWx0NlVjU1hwckEzaUZ4aXVWV3haVU9hcTg2Tmt0dURuMDZKYkw3OEozVmhsMEVyWWo2c0JGcFExbHYzdUt1UXdlcENESU9rd1RfTjVmLWJYMWM?oc=5",
+      "source": "Jempolindo.id",
+      "category": "Drag Bike",
+      "date": "2026-12-20T12:01:42+00:00",
       "date_kind": "published"
     },
     {
@@ -220,6 +256,22 @@
       "date_kind": "published"
     },
     {
+      "title": "Pastikan Kejuaraan Bupati Cup Berjalan Aman, Polres Ketapang Terjunkan 20 Personel Amankan Grasstrack 2026",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOVWhmX1VMX3BsZnhfU01BMFZLNlY2T2c3OFN1Z2lSdkM1bXQwdTQxM0Jycl9ReVFJOUdQRmc2b3FDb3pOTU1mMHdCNlZsNzJBMkszZDJaNm1udGlnZWU2QkpFWXBicXoyZWdkTmFKOVJiSXNvNFJhRWptdC1LRm1kQXVLaWl0VEQx?oc=5",
+      "source": "Mitra Mabes News",
+      "category": "Motocross",
+      "date": "2026-12-20T11:28:00+00:00",
+      "date_kind": "published"
+    },
+    {
+      "title": "Spektakuler, Grand Final Kejurnas Grasstrack 2026 di Sirkuit Cambora Sumedang",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQUDh6S21QcTFjci1RQVQxSEJJOVpiMHFCaGp2ZXFEM2lWN0FpWVVDSE0wM3F1UXg1dXJSS2ZqNVV4SXI4X3U1TjRRTlJ6QkU5SjRUd1ROS29qVGthZUdZSkNYSnRidEZCVGZ6UTRaZ3JCajUxRm0yd25lc0lBZlJnYUpNcktGTUgxbmNPYzBFWUpSS2FadUh5ZDdjRVB2eHZ3em9NcVRDRdIBrAFBVV95cUxQR1FDMkdIampYRGlhQW9KeldjSEVYdGZpMWJIWS1rcUdhbWg5bU9nYUFqSlVGTVpjcHIyeExJNEhVeGVEUXA5dFFfaDNyaEZwanBGQWx2ZGs0aXdVTUY3YnBWZlU3dFZJQUhLTkEzaUdCdDRHZWNidkhwVnZTOGY0VDJWWDhVSHNOSlBQT0s5aDNIa3hFMFdieTFhcTNsVGRRMXc1SklfSjhBb0ow?oc=5",
+      "source": "Fajar Nusantara",
+      "category": "Motocross",
+      "date": "2026-12-20T11:11:27+00:00",
+      "date_kind": "published"
+    },
+    {
       "title": "Pembalap Malaysia dan Selandia Baru Ramaikan Grand Final Grasstrack Piala Kapolda Jabar di Sumedang",
       "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPS244aWNrRElZdTdNcDRKS3JEdldabHNETHk5UWhQUGx0TVp4clNCRjBNaHpYV1RkZjF4RWtkckpXVHlhRUFQSjNuZnB5NHNWT2pvM3EzNHRMQkFWM0JPRUxLSUZaR29ndW1DTXNQNl9pOHBnTEZtdWxoTjRROGxYc1JPbktVLV80cnY5OGRjY3F6UllNaHZLUExmTHhSY0RUdUJzTW5JajBzRERFSWl6b2RWdGdKM0JKTmtkMXF1b1E0OTJOMFpfRlBLS2FOVm5ZeHctMVlzR0ZDUFN1U21QaUM2dmwtdmUyOGxBeTcwRTdmeGw2WFQ5Mmc4WkxQWVk?oc=5",
       "source": "Kabar Priangan",
@@ -265,6 +317,14 @@
       "source": "BeritaJateng.id",
       "category": "Motocross",
       "date": "2026-12-20T09:40:30+00:00",
+      "date_kind": "published"
+    },
+    {
+      "title": "225 Crosser Ramaikan Grand Final Grasstrack Motocross Piala Kapolda Jabar di Sirkuit Cambora",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPc0ZYMTEyZnh5UU1MU29xNldJU2wtYzZzcnBpSmlhTHRTSEpZSE01a09WZkx6anA2TFNJX0J3ZDJKRWhEeks4M2hPbzBYc09NSFAxa3FOaGVXaWRBa2x4NTdQcElIMkRrb1c0RzJ0aXJtUkNSV2V3VGp0Z3B0NHBfOGU5ZVFiVElCRTlZZG1ULU1ULW92c2g3UE1fZDVGQ09DUDJJVXdHZUkyallKRk5YeGdobW1aNjRyOVBURmpUQTUxUDlOZUtOdE0wY3RJdw?oc=5",
+      "source": "www.radarsumedang.id",
+      "category": "Motocross",
+      "date": "2026-12-20T09:40:05+00:00",
       "date_kind": "published"
     },
     {
@@ -321,14 +381,6 @@
       "source": "Crash.net",
       "category": "MotoGP",
       "date": "2026-12-20T08:00:00+00:00",
-      "date_kind": "published"
-    },
-    {
-      "title": "Umi Laila Buka Grand Final Lampung Dragbike Championship 2026, Diikuti 500 Pembalap",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPbXJ1VDhCSGVVSE5mQ01ud1BJY3VNYXpJSlRGMk40YjB6d2RBMXUzU3dSQnlnVmZLZzh3anpocTBfSWx0NlVjU1hwckEzaUZ4aXVWV3haVU9hcTg2Tmt0dURuMDZKYkw3OEozVmhsMEVyWWo2c0JGcFExbHYzdUt1UXdlcENESU9rd1RfTjVmLWJYMWM?oc=5",
-      "source": "Jempolindo.id",
-      "category": "Drag Bike",
-      "date": "2026-12-20T06:52:54+00:00",
       "date_kind": "published"
     },
     {
@@ -788,16 +840,16 @@
       "date_kind": "published"
     },
     {
-      "title": "Winner as an MXGP rookie, Vialle looks for more with Honda",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNTE1odDl0dWZJVFJHN0ZBNE1yaWpGZS1nMEw3OG1IVFdISktPbnRncThfNFlkMmhfZjVBNGM2YXRjMlN4TTB0N1FOelI0YjlHc3gtVnIzZjZkaXB3OFBCTUt4UVN2X2xyYk4xWWpjTzgxbzlvMGQwaXRKUlRIOEdfMlppM2RjRnZjcmlXOUdINDBsM2JQUVhTeTVWUEw2NHZKcy1OOWpSMnQ1NXdHV3F5SQ?oc=5",
+      "title": "Winning as an MXGP rookie just makes Vialle hungrier",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOV0VaQzRDMXNrOUlyUG5UdUY2ajRjLThoaVBjM2NfX1l1Ukt5azRINjJBMHJnTkVxTFp1YjJMaUxjcVNwR1FMc0NsQV92VzZjNVJNS29VeTcxQkViV2JMQ0xUaWdFaVVnQkUtQmtzS1NWODdSck9TMWNFNFRCWlBkVVZIcVFtalYxY2VFSmdFeGVsQQ?oc=5",
       "source": "RACER - Racing News",
       "category": "Motocross",
       "date": "2026-12-18T20:28:00+00:00",
       "date_kind": "published"
     },
     {
-      "title": "Winning as an MXGP rookie just makes Vialle hungrier",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOV0VaQzRDMXNrOUlyUG5UdUY2ajRjLThoaVBjM2NfX1l1Ukt5azRINjJBMHJnTkVxTFp1YjJMaUxjcVNwR1FMc0NsQV92VzZjNVJNS29VeTcxQkViV2JMQ0xUaWdFaVVnQkUtQmtzS1NWODdSck9TMWNFNFRCWlBkVVZIcVFtalYxY2VFSmdFeGVsQQ?oc=5",
+      "title": "Winner as an MXGP rookie, Vialle looks for more with Honda",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNTE1odDl0dWZJVFJHN0ZBNE1yaWpGZS1nMEw3OG1IVFdISktPbnRncThfNFlkMmhfZjVBNGM2YXRjMlN4TTB0N1FOelI0YjlHc3gtVnIzZjZkaXB3OFBCTUt4UVN2X2xyYk4xWWpjTzgxbzlvMGQwaXRKUlRIOEdfMlppM2RjRnZjcmlXOUdINDBsM2JQUVhTeTVWUEw2NHZKcy1OOWpSMnQ1NXdHV3F5SQ?oc=5",
       "source": "RACER - Racing News",
       "category": "Motocross",
       "date": "2026-12-18T20:28:00+00:00",
@@ -932,22 +984,6 @@
       "date_kind": "published"
     },
     {
-      "title": "Gratis! Grasstrack & Motocross Bupati Kendal Cup 2026 Siap Panaskan Sirkuit Kedungbegal",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNZmJOQTQ0VkRlTWxmUUNJUUVkTjVLclozcDdDNWlOV20xTDN0NEw3UExIV2lHM3d5Nk01WTlBbnV3bjA1NDItclpFSngxY0hOWmlhVjViekFHS0V4ZXhNMWtwRTBySFNpQzBra1NaaTFoZ3ZJZHdYNWdzTGh1czNJNGp5dkNjRFpLN1k5WkZTQzhqaUpWc05iUnRBWmVfSV9DaU1sYVpmZ1R6d1V3SGFyWnpPUDVlRHB4dEZ1X0hDWlJXVzQ?oc=5",
-      "source": "Akurat Jateng",
-      "category": "Motocross",
-      "date": "2026-12-18T06:56:37+00:00",
-      "date_kind": "published"
-    },
-    {
-      "title": "Sirkuit Kedungbegal Jadi Arena Kejuaraan Grasstrack dan Motocross Bupati Kendal Cup Championship 2026",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPSXg3U3kzM1I5VUYxQWZVMjYydUhDSnp5V00ydWdfWkR5U3E2VXhzMDlNeXp3aHpqMTVhblpudHNSX2NtME0xT204MkVVWm9Fd2pVVmE0M2gzaXU3LUNZRXdZeE1OY3JtMmVaOWgwQUFQeFNxdDNDWUZwXzA2RUluQ1c3RktLMHlOMDNsVmx1ZUYwdVk2TmJ5WGYxeTJoVTVNeWRjeVg3VlFGQUE1c3RQYVY0MEtIQjNBOWRDbFR6bTRGYTdHY3RPWlpUWFNBdG5HM0VsSmhB?oc=5",
-      "source": "Emsatunews",
-      "category": "Motocross",
-      "date": "2026-12-18T06:49:41+00:00",
-      "date_kind": "published"
-    },
-    {
       "title": "Watch The best overtakes of the 2026 WorldSBK season",
       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOUHNXMjhlQ242THRkaGI3aGJQekZEeDZfdkc5RGFZOFJVODBCVFo0dFJ5TVh1WG1GTy1GMDNtWG1lZjJiT2Mya1p5VjduRTI5WE5TOUtzcFpSYk10Y0JMMXZkdmt1YnVqU0EwTlM3V1VjN1VGZEF1TDhha0NmMHUwUjZUSjFMdlBOMHFfczRoNWJNSTlKWnllTXhid2thMXVSNWc?oc=5",
       "source": "WorldSBK",
@@ -996,14 +1032,6 @@
       "date_kind": "published"
     },
     {
-      "title": "Grasstrack & Motocross Bupati Kendal Cup Championship 202...",
-      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQVUN4Wkd0WkVJVi05eWdLX0ZMRm1CVzVJbk1SWkZzY3pNYzNhaTg3OVUzT1VqNG9iWGdRZWRsalJfSmk3dFQwNGlhM3ZjTEsxN3h1NXE4VU80SWxGUUlIMjgxamJLMHhJT1BHTzdDSGNPbzM4VHNLMmRHZUtzdVF6WXp1dEhQRnRLY0YyYk4xVHhhdF93ZEY2Ml9venJQQU5CYlRkS1hTQVExMmpWMWJZdTVTdFZ4THJ3a1FQdDBSX1FTUDUydmFldzN5NEhOTHdqTDR0c1V5ZzA4S1pH?oc=5",
-      "source": "Portal Kabupaten Kendal",
-      "category": "Motocross",
-      "date": "2026-12-18T03:36:23+00:00",
-      "date_kind": "published"
-    },
-    {
       "title": "Crankworx Updates Global Enduro Series Schedule, Starting with Tasmania Round",
       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQeTdTZ3NKVXJHTGpzd0plUUZSM0swZ1hqNC1RMFF4WEFsN05sSmJaQVJ1Y2xSc3BVRTluU0pLR3o4NVBEVlVNQ2pRTWthczhmbkxTQnlFSm5CVzYwUHVIcUVMNUJ1VU5QV3NiOTZyZmZNNi14N2FGeUgxUFNoMmdJQl9DaDRhNGF1UGNFWVRSa1Vyc3FFNnp5Yld6dTR3dEpkLXRQYWZGNENVcThBV1VUYg?oc=5",
       "source": "Pinkbike",
@@ -1020,27 +1048,11 @@
       "date_kind": "published"
     },
     {
-      "title": "MXGP World Champion Jeffrey Herlings: Property portfolio worth 39 million euros",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOanJFSmQtdE9nUTRqeHdwRjMwemJuX3lFZUFxaWxvQXgwSUdrbFItSkFJR1cxdGVWVV9ybU9HSkIwcGdQMXE4U3Axb25qRjJlbmNDbGlZVWRmM3FWWkZEbjV5eU1JdG05SWF6MkhBc2VmcVpMdm9qd1hYcUtFazlhUHBHOFJtSU5ZdkpR?oc=5",
-      "source": "SPEEDWEEK.com",
-      "category": "Motocross",
-      "date": "2026-12-18T00:32:00+00:00",
-      "date_kind": "published"
-    },
-    {
       "title": "Manahadap Management Kembali Gaungkan Stop Balap Liar Lewat Balap Drag Bike 201m Yang Perebutkan Piala Kapolres Tegal",
       "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNbWF6em9aOWdtb0lXMjNfY3dEOXhpUXI5MG5GMEN3MS1qVlRRWVVzZzFIVlpyYVVTVV92V3kxOW0yUVBGTGFqMGZtOWtPY2duWl8ybTJ3M2xaZjA0VVU1ejdCNUlSTmFwM2Ffa0NZR3BmbXdCb3BSb2s5WW45RG9DWjRnaHE0WHBzZWdqRHdQTXVRRTJ0T1RHOXRYQUMwRXVtRk5HT2tDbzhETnItaGQ3Vk1DUzN4X2VhX1k0ekRHXzNUR3U1RjhsRG5BSjBjOUJkd3BTMw?oc=5",
       "source": "Otospeed.id",
       "category": "Drag Bike",
       "date": "2026-12-17T20:22:55+00:00",
-      "date_kind": "published"
-    },
-    {
-      "title": "HRC USA aims to reclaim the Supercross title and unveils rider line-up",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQVXRXdUpzLUJ2S0k0clJKamg0dXY1eEs2dkJub1JsX25rQzQ2UVpHcnAyZHZURnJ5ck93bF90UnVDaG9LaU1xUHphSEU2Q2pVUWtrWkJwMjlGMGNSQTRyTElnQ0R6ZDBNdk03dklMal9ZMG5XLUlQNnZoQzExT1FreS1vR0twUERNTV80?oc=5",
-      "source": "SPEEDWEEK.com",
-      "category": "Motocross",
-      "date": "2026-12-17T20:12:36+00:00",
       "date_kind": "published"
     },
     {
@@ -1389,8 +1401,8 @@
     },
     {
       "title": "KTM's European Motorcycle Rally Is Heading To Albania. Do You Have What It Takes?",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxONnRYcFhBMlJYZGZPYWQ4bVdUNDZDWmFCaFBBQ0ZZeVZrRjB5VHdLR0NYZWZMYS0wU1VMb0ZaRnNWMVJXMUNqMmlFT0ZyOWVEYjdlRWFkLTNkcnEyeXk0aGkybmhmLXk0N19mbHd5dnp0bW0ycHQtMWxDc1ZtSXlwUTZtUUswc1RVSVJwRXRrQ2pkMGZybUtNcEZkVVlMYVJ1OGNKV1Jn?oc=5",
-      "source": "RideApart.com",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOWlh1ZlNhTkpRNUZQYVpmVlczSE1VeEFBNzllcmhVTU56a0VhM19rS2lHMlQwbHY5U01lZzhEVmJsZEFXZzZoOVpqNHBZREw3Y1dpclhjQWNidm9kNHN6ZVhjSVdqdWRkUGNVT0RIT0FmajdPOUVadk1nVWJ3d3RuUURtQlRCT2J5eVBqNWhIaGdNT1gxcmIzOUZn?oc=5",
+      "source": "Yahoo Autos",
       "category": "Enduro & Rally",
       "date": "2026-12-14T14:37:00+00:00",
       "date_kind": "published"
@@ -2313,14 +2325,6 @@
       "source": "iMotorbike News",
       "category": "Asia Road Racing",
       "date": "2026-12-07T03:44:53+00:00",
-      "date_kind": "published"
-    },
-    {
-      "title": "Tag: Hasil Juara PBS Racing Drag Bike Captain Baros Stone Horse 2026 Serang",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQOGlpU2xGYXp6THFoU1BfQVVYOFZGeVRMbzcwODNiaUpXa3BlRVBzS1FCaGFIeW9mWm03TE1EY0tYdWg3Z1hjbUtKVzlIczhBa3o2dzhNb0tkYUdUXzZySVdiODFiUkZNSlZfZ1N0b19wekpvS05JS2libGNTTlEyOUxOSHZYTlIxTV9HWVFwVGtldzZQSng5R0lIZFoyczd2?oc=5",
-      "source": "BeritaBalap.com",
-      "category": "Drag Bike",
-      "date": "2026-12-07T01:37:43+00:00",
       "date_kind": "published"
     },
     {
