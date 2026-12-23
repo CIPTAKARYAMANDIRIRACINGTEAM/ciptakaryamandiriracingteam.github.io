@@ -1,18 +1,50 @@
 {
-  "updated_at": "2026-12-23T02:38:55.309465+00:00",
+  "updated_at": "2026-12-23T09:15:05.701568+00:00",
   "source_errors": [
     "GDELT"
   ],
   "provider_status": {
-    "gdelt_retry_after": "2026-12-23T04:38:42.271323+00:00"
+    "gdelt_retry_after": "2026-12-23T11:14:53.687727+00:00"
   },
   "items": [
+    {
+      "title": "Jelang Tes Pramusim, Polda NTB Tingkatkan Keamanan MotoGP Mandalika",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQTmtwOXdCaWstN3JOM1lOOUlPcFF0REdrRXB5eGpnWGFiY1dLU2VfQVlUalZVRUZ6MnZXa3p1MGNpamRxbU5HSFB3eDl6YkNmMm5TOEk3SmlvTzFuMmV4dlFwM0ItcEFacTJXaExoYTdRMWxHbE1LblBlUC1MMVFzLVYzdC1aa1VFR2txRnZVZHRMclAxRTZLd2dqSEpWU3VLX1UyZG5rSTdhQ0E?oc=5",
+      "source": "Tribratanews",
+      "category": "MotoGP",
+      "date": "2026-12-23T06:44:17+00:00",
+      "date_kind": "published"
+    },
+    {
+      "title": "Polda NTB Kerahkan 2.500 Personel dalam Pengamanan MXGP Samota",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPbE9ILVl2eUZVVXhRV25wMmxpUkNFa3R2NkF4UzBaN3BILXpHWm5Db0tDT181azhXemdaeEJ4TTRBWGVOZTE5ZVZGZ2xuWVhYemlHekgzbDBNbW5aVDdra2gteXlXZmJoSV9JVG1OcGlnRmpBTXBmQm5rUzJkaFl1ZXdjczB2T3Z6b0R1cHFCaWJNXzQwWXFqdUc5VlBfbU5nRk55VEJn?oc=5",
+      "source": "Tribratanews",
+      "category": "Motocross",
+      "date": "2026-12-23T03:27:33+00:00",
+      "date_kind": "published"
+    },
+    {
+      "title": "Ducati celebrates MotoGP, WorldSBK titles with limited-edition Panigale V4 R",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPam1EN3plRTZteEN5NlVFMzVsdnlKbDE0WFI0bjBQREJnYVVOTm5BMDd5WFhjejhVNTNmdC1vTWJ2MlVicTRUeHY5dGVvUUxQMDl3VW15QkRuNGs2ME9YWFgxTlJvekN6ODlHZExYZEdCcFM3QzRSS1NWaF9palgyckktRDBCWWF5NERQTFotN3lPdk1ZT0xPSTZ5M29NcWlhejV2ZkpQOGtYVHk5YjBoZUl6Y2VUYVhuYWZVZlZwOERvY0gxSlVwRWRn0gHPAUFVX3lxTE9mbnFOMkwtTHRfaG9MblE1QlRXNHhmRXlwa0tPLXludy1oUVF5SW1MZ3dBQmtrOWJQcjlCMHRDS21Zak5fX2NGMHRxd2xBd1RCcUhEd3Y2WlJpQTNjREhlUlVXMDBYOGRaR0VTRXVRMnRJT1NOQ1JnQUZUUWFOc3Y3Z2xldGFCSVJPSWlKWDcyclY5bFQ2ZVFRUEJFZUZLakg0SldfYVl5N2pQeV9qZTBnWGtERUpYaHk1dVZlYW83NThROU85NFVmb2tyVEpKTQ?oc=5",
+      "source": "Autocar India",
+      "category": "MotoGP",
+      "date": "2026-12-23T01:30:02+00:00",
+      "date_kind": "published"
+    },
     {
       "title": "Pastikan Kejuaraan Bupati Cup Berjalan Aman, Polres Ketapang Kerahkan 20 Personel Amankan Grasstrack 2026",
       "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOQWlkUGU0U2xzTE9yTnJCX1dnZ1FQbk91ZkNHOVg0RXlfNlZFOU40WUJ5RVZFNHFzZzFkRVJORExNTE9ZMjZTZmdWd0Nxcng3UEwxUkwwZ0UzbnlmNXRHOGhhN3lxWUxpOEVyU1BsQ0h6OEF5Nno4Sjc0MFFTUE5WYTdoTjZsRlVRY1lBdkY0OUNydUE2dTFPMkpqNXVCZk8zSWJaVEhDY3oxbUwtSkNjd3A4SDA1YVVidE1XX2dheG9VM3ZJQXdFTjBpbmJ4UQ?oc=5",
       "source": "Mitra TNI POLRI",
       "category": "Motocross",
       "date": "2026-12-23T00:55:13+00:00",
+      "date_kind": "published"
+    },
+    {
+      "title": "\"I work to win.\" Haiden Deegan Has High Hopes in 2027 Supercross",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOWUVvQnBoVzF5ZkR1eEFFRXhDY2pFUFl6QWtseHpXSEVWMVBSc0NtbF8tajN4Z3VHUmhBQU1lWFBHS3dRcVo0a1o1ZERMTWxOdWhkUmFNU2ZCLS1DUVBvSDNyOXVjWHVCS3pQLUw4VjBWa0l5NW5sb2x1T01UdjB0djctQjVOcklkSDEwZ1dIY1lPVEhXM21PREZFalhCMDdydzRVaDlFTlVlRFJzbHB5UFRpMXU1RmZRWGlpQW1B?oc=5",
+      "source": "Racer X",
+      "category": "Motocross",
+      "date": "2026-12-23T00:33:01+00:00",
       "date_kind": "published"
     },
     {
@@ -69,14 +101,6 @@
       "source": "Tribratanews",
       "category": "MotoGP",
       "date": "2026-12-22T19:30:29+00:00",
-      "date_kind": "published"
-    },
-    {
-      "title": "\"I work to win.\" Haiden Deegan Has High Hopes in 2027 Supercross",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOWUVvQnBoVzF5ZkR1eEFFRXhDY2pFUFl6QWtseHpXSEVWMVBSc0NtbF8tajN4Z3VHUmhBQU1lWFBHS3dRcVo0a1o1ZERMTWxOdWhkUmFNU2ZCLS1DUVBvSDNyOXVjWHVCS3pQLUw4VjBWa0l5NW5sb2x1T01UdjB0djctQjVOcklkSDEwZ1dIY1lPVEhXM21PREZFalhCMDdydzRVaDlFTlVlRFJzbHB5UFRpMXU1RmZRWGlpQW1B?oc=5",
-      "source": "Racer X",
-      "category": "Motocross",
-      "date": "2026-12-22T18:31:37+00:00",
       "date_kind": "published"
     },
     {
@@ -161,7 +185,7 @@
     },
     {
       "title": "Ritual-ritual dalam MotoGP",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQMGo3YmMwNTJZOUNwZGdKcHlRNmctdi1URDBWckFlRHV5QTFaOVo0WUxXRllIdlBPcFZnOVBmYTBZUlVLLUxVOGdmQUVfTVNVaW1UUzg5TUVLRTV2U2c5Y0dUMi02M3JIRzE4ajc0Q2dBVFRILTREc1NvU0NyOHdSRUlUdmk?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPM1V5dHEwcjVMbWFfT0lib2t6dmJYenVGTUZfVm1KdGdtaUMtdkxMWXZUbnVWWVlCNjVEMjQ1TGFncE9Cb0RzQU0wSlQ0eUNsNGpmVmRqRmZIaVNhLVVGZV9ydXNESHhXMUxPMnZjUUJ1N0Y0MUVPSDQzaDhfcndiRXdsUGVBMDJjOFNiV1BoNXdDdGZFZ19MRE13SmQ?oc=5",
       "source": "www.motogp.com",
       "category": "MotoGP",
       "date": "2026-12-22T11:52:00+00:00",
@@ -213,6 +237,14 @@
       "source": "Bloomberg Technoz",
       "category": "Drag Bike",
       "date": "2026-12-22T06:23:00+00:00",
+      "date_kind": "published"
+    },
+    {
+      "title": "Video: Isak Gifting MXGP comeback – The Viking EP1",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1GcVJfUXpSQkQ1ZEYxeUVrMzFTZE0yVC1Lc2ZkeVZOLUFPdldUaTZPZTJkRUh4cE15dXhiemFLUkdSWFBSUTZTWmlUTmpmNGQz?oc=5",
+      "source": "GateDrop.com",
+      "category": "Motocross",
+      "date": "2026-12-22T04:43:19+00:00",
       "date_kind": "published"
     },
     {
@@ -485,14 +517,6 @@
       "source": "Media Suara Mabes",
       "category": "Motocross",
       "date": "2026-12-21T10:59:39+00:00",
-      "date_kind": "published"
-    },
-    {
-      "title": "Video: Isak Gifting MXGP comeback – The Viking EP1",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1BRmdiekwtUThVbTluZTJ1U0p1SWdRbUdSdm1EdjVJVGhiZU03SXJ5enhrRnZuT1VvdXRXR2NCTVBVVkRNUGpTVnJVbVNnNHFzUEgydEVpYktLNUw3UjNmMG80bzZTRTRmWWFxNjN2VXJmaDU1QXNEaw?oc=5",
-      "source": "GateDrop.com",
-      "category": "Motocross",
-      "date": "2026-12-21T10:58:19+00:00",
       "date_kind": "published"
     },
     {
@@ -952,14 +976,6 @@
       "date_kind": "published"
     },
     {
-      "title": "Inside the engineering rooms where Ducati's MotoGP decisions are made",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOQXBzQjBTcjZqOTZYNE41LXFEQzIwcndPSzN2bk14YzVZNWdjR2tkZDlCVXVoU3N2V215WDZ5SEhhMlJCQ0tfVV9nZVNLT19vWi1leWxReU9BTE9zVEVhZ1NZZ3Nxak91N2hJcC1EZmVzcjYxMk9CbWxyTUtZNVJ6Ui1RbnI0dVUwOWRlUXE4bUlpQTNyX1liT3o2NHA2QmNqSFBEVUxsMUNGZWFWclNaNlV5amZ6ck9J?oc=5",
-      "source": "Motorsport.com",
-      "category": "MotoGP",
-      "date": "2026-12-20T12:00:03+00:00",
-      "date_kind": "published"
-    },
-    {
       "title": "Tag: Hasil SDW Drag Bike 2026",
       "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9ybDBZMHlkLWd4b2EyaWhUYUREcXNNX3hDXzhOWnE1RHkxM1JTODFEd0JtNlhGWDhydmlzS2tkaEkydVhQVnZDbmY3Q1NXV0t1cER4ZmtYUDNESktpOEhacktydw?oc=5",
       "source": "BeritaBalap.com",
@@ -976,27 +992,11 @@
       "date_kind": "published"
     },
     {
-      "title": "Ruang Publik Aman : Polsek Rajadesa Gelar Apel Kesiapan Pengamanan Open Grasstrack Tunas Harja Feat RJM Mandiri",
-      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOMVI1UEhjcEZTVmlZQThGVnVxSDR3dEZENTE0aDkyaEI2cEcxcFFpaHhUOC1zTGEwelcxZjhqbFhOVEpRTFMtODZFWVVVeDdtTkRORTNWNzRjTFF0b0ZneGdnbEZJYVRXbzg5TXhON0duZmY0UnlwWEtGY0t2eUprLVM3bi1TMnBETGM1TVZGZzVialBoa29CckhsUVh2QXR5bDlkeXRyalpxclRaTnVWTkM0cFdsSkZ0cmRaU243OVAyeFRRbDB4TlNLZW4xQVZKSnEzNXE1V3FiTWs?oc=5",
-      "source": "MediaSakti",
-      "category": "Motocross",
-      "date": "2026-12-20T11:46:19+00:00",
-      "date_kind": "published"
-    },
-    {
       "title": "Hasil Juara Drag Bike Piala Kapolres Tegal 2026",
       "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE40THQ2YmRBdjJ0M3JaUVJ5dTJabWV4aTZzdzNZWENOa3ZmdWtUZnlPRVV1YnpMZ0dhb29EQTYyNXVVSVN5elpoVTdsM2RFUlZHdl9EdzVzTk1EZlN4YlFUdTR2OXBtamd2SFNid3ZodHlfQmZCVURDcFdrZlI?oc=5",
       "source": "BeritaBalap.com",
       "category": "Drag Bike",
       "date": "2026-12-20T11:37:37+00:00",
-      "date_kind": "published"
-    },
-    {
-      "title": "Superbike World Championship with Michelin: Why former MotoGP riders have the edge",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQMU1TNHFmSmJHRzRMSmtWcG5PbTdIQ1djUDAzTl96VEk3VGNTTVlDTVpvWE5lRGZTbWxsQ2Y2Rzh2a0JoWndxeU5DMnZqdGo4dVpWeU01QnVtV01kN0lKS01vWnkwTDlfSUVkWm03VWgzWUhmRGpXWE5OSFNZNUlwVm9DTnRxN3ctOGVFZUFuZ0pqZkREUDZpQUx2V2cyRU03X0MxZERSNA?oc=5",
-      "source": "SPEEDWEEK.com",
-      "category": "MotoGP",
-      "date": "2026-12-20T10:55:00+00:00",
       "date_kind": "published"
     },
     {
@@ -1632,6 +1632,14 @@
       "date_kind": "published"
     },
     {
+      "title": "Wakil Ketua DPRD Batam H. Aweng Secara Resmi Melepas Grand Final Kejurnas Drag Bike 2026",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQZXpsVU13ang5M1Q2V1kzc0pBVElZa2FpLUJZUzJSR0lhaFFYQS1tb24xU2JPN1I5TktXckVLTkxlR0x0c1YxQklEdnZhZlU2bDJsOEx3M3JwVjJ6RVhrY3hOZUNRQTJ0ZDRmUEd2bFRtQWpzSFhWbV9KTUh2UXJiamw5WnVNd0FCVUNMdmRKaGhiMDFFeGczc3o2WEltZU5mOVNnMURuQlVfZlR2QUFsNW5TWGtUczc1Qk81UmxR?oc=5",
+      "source": "rmnews.id",
+      "category": "Drag Bike",
+      "date": "2026-12-14T10:17:00+00:00",
+      "date_kind": "published"
+    },
+    {
       "title": "Bukan Balap Motor, Pelaku Penabrak 2 Mahasiswi IPB hingga Tewas Ternyata Sedang Jajal Motor",
       "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNMTJPVE9NeDRaazBHODNXclZwTEFnS21pQjNwcXk5WFM5RHB5MThIOUFkTlVYdXNRdEplaEdLUF9XSXN0T2pyU045Q2NIX1lnOTFLTkVGeTNBQ1lPOVRfM1RZLXRteHRmTXRXc2x5Z05oSHFCaDNDQV82YXN2X0h0emR4eWdYOGZqYWxKbUZ3aEN0ZkNTWEVONllJYVV0RHNpUWMwaHBpMU5HRXRPaDUyT21keEpSS2ZoR293M2dpSnM1Um16R2FGbjRNRQ?oc=5",
       "source": "Tribun Video",
@@ -1688,6 +1696,14 @@
       "date_kind": "published"
     },
     {
+      "title": "Polisi Sebut Pelaku yang Tewaskan 2 Mahasiswa IPB di Bogor Sedang Jajal Motornya, Bukan Balap Motor?",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPb3BsN0pxeERfTWEyWXFKU0pTeDB1NzlYSW9XUWVCVlhfOHUxcG53MGE3VWY4U1RsbFlFOW1CWTFiN0E2RTZhdU1CTzROWlVjblU0TTRRbkk0c1RpRFJueEhLTlAtVGIzQjQ0THk5QTNGcllvZi15V3JDTlpWa2U2NXRzNm00dWdYSDB4Uk5YVnF5Sk5WUnc0WlZ1NVhuM2ZHQWl3YlI2SGJaU0RrdjlWOXpBYlBpUjRxeXFfRlVmWFo2Z1RKWTNIUVBlaE9tNmVCWUIzcUpSbG9fd0xoR0E?oc=5",
+      "source": "Tribunnewsbogor.com",
+      "category": "Balap lainnya",
+      "date": "2026-12-14T08:00:00+00:00",
+      "date_kind": "published"
+    },
+    {
       "title": "Memori Spek Mesin 5TP Jawara Yamaha Cup Race 2010 Yogyakarta Rider Hendriansyah ‘Dewa Road Race’",
       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQZnB6bWtHclFrS0VYbl9sYXd6aFJfSUp1MXhWelB2c3ZvSjMzaWJBV050V29xUUtHSURKUUNYVlpKVEZCcld3Rjd1ZGdRZnFnb2IzZHhvc0pvY042WV9vWGkzQ2tpZjNKZjRHY3FNcU40ckcwSW4wQ0VCQmNLbURaWXI0MUduQTZPR25EWVdyQlBRcXp1c1FBZ0NMRGotSUJaLUlKRjlxaElYbXgyZV9qUEJWLUo0TklmczAw?oc=5",
       "source": "BeritaBalap.com",
@@ -1709,14 +1725,6 @@
       "source": "JPNN.com",
       "category": "WorldSBK",
       "date": "2026-12-14T07:03:58+00:00",
-      "date_kind": "published"
-    },
-    {
-      "title": "Polisi Sebut Pelaku yang Tewaskan 2 Mahasiswa IPB di Bogor Sedang Jajal Motornya, Bukan Balap Motor?",
-      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPb3BsN0pxeERfTWEyWXFKU0pTeDB1NzlYSW9XUWVCVlhfOHUxcG53MGE3VWY4U1RsbFlFOW1CWTFiN0E2RTZhdU1CTzROWlVjblU0TTRRbkk0c1RpRFJueEhLTlAtVGIzQjQ0THk5QTNGcllvZi15V3JDTlpWa2U2NXRzNm00dWdYSDB4Uk5YVnF5Sk5WUnc0WlZ1NVhuM2ZHQWl3YlI2SGJaU0RrdjlWOXpBYlBpUjRxeXFfRlVmWFo2Z1RKWTNIUVBlaE9tNmVCWUIzcUpSbG9fd0xoR0E?oc=5",
-      "source": "Tribunnewsbogor.com",
-      "category": "Balap lainnya",
-      "date": "2026-12-14T06:57:34+00:00",
       "date_kind": "published"
     },
     {
@@ -2224,17 +2232,9 @@
       "date_kind": "published"
     },
     {
-      "title": "Hasil Balap Grand Final BMS Kejurnas Drag Bike Championship 2026 di Sirkuit NP Tumenggung Abdul Jamal Batam - motorace.id",
-      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOanJfOVo4d0FLTm45NFo4ZkhkbUxNU2ZwZTFTTzBpSTNRQlFBcWpfSEpKWERvTDNrTUJRSThqNzZkWVhTQUZsT3NOVmd5bEt4aUkzblpnMTJRSFRJN1REM19SQy02NWhGYkhUYUxlTHd1UTZVMmxFXzZFalFZVEpMcUpUaWNPSTVLa2p4OWN6Z0hvc1Qtd2NxaHVTTHYtUjVucWE4R0ppZGxoOE5YaGJoN0trbDdxUDdsdFRDa05RcnJZQWlIQlY0em9jaXRqakliNzlzQXM5WVNSMFZxMEpYUGNwRXhfQ0HSAeYBQVVfeXFMT19TakxVVURwcVFtel9QbkloTXo0RVVsLXJ5Y3FJYWN0dS00TFFsRzRnRnR6QkJMWGduR09ZX19FQW14bkRPS3JNeFJ6SjBrSXZCRUhxRmhuNWxVZW5YNGU1cFpkMUFzUnRSZzBaNkJnckFxOTVPbDdOZTQ0Ul9CM2hFQTRvUUxIMXFrMGlvSFdreUM4QVB3OHRuTkVOWmFuelgzOFFFay02c1B0WTBGMEtrMkZYSHowc3lnd25lUklmUnprcUVlSDlWUkszZ0ttRDVWVzhlU3BLXzI1akFOdGRJdzdxSkE?oc=5",
-      "source": "motorace.id",
-      "category": "Drag Bike",
-      "date": "2026-12-10T08:00:00+00:00",
-      "date_kind": "published"
-    },
-    {
-      "title": "Akhiri Musim ARRC 2026, Yamaha Racing Indonesia Berprestasi Tembus 3 Besar !",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPeFlrRlRoV0dBZk5IT2xvYUZGSW5GNVRhQm1XTV9VVF9UQW5IbEotTXhkbEFVMlJBOE1VanlvYzJCVEJ0ZURpT1ZUX2kwWVFPZ2sxRThGZnVGcDI2VGFIejlHYzBwbnNrc2ttQklvd3djeEJqS0JuNzgzSEpRZ2o5RkVFTHhTQjlKTmY4UHh5LVl3MHBxVkNUdXZ5bzgtWk1GdmhKcDR1Sk10SWlxUnNlWlBB0gHTAkFVX3lxTE9pMU8waVlKd2hvUXBUaGktZWRKNmJXRE02UUdZYTFCWTB6TUhRRXh6MzczUm44OVpCQkcwTGJGblNWZ2RXVE01NmdlT05nUjV4b0pUWVRIXzV5NFhXeUFtdjM0R2lrQmtXT0VHbnZhTGhjME9iY1Z6V0dickpiNHBWejM5NzRXNm1VRjFWZ2h1bG5qRHBlZ2owQmpnM2lpV2xXWEphcEJZWWJETGNVTllQQzdkUVc2aEctdXlxaUNTQkoxT0VNZWc4TnRTU1RYcjdFcTY2Sm1HRmxLUEItQVZwV0tiX3ZXaFljbElKSkNfeFp2V09sOER2eXdfWEZFREJtMkZ0c0J1VmxqNlhtemVwWWZLY0RkODFSa0k3bnB4enE2RDhabDQtMVhkVk5ZRl9pSnZSWi1ZMHYwM2FvWGliNHA3b3NWemdQZHQtaW96eEtiSQ?oc=5",
-      "source": "Aripitstop.com",
+      "title": "Akhiri Musim ARRC 2026, Yamaha Racing Indonesia Berprestasi Tembus 3 Besar",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOSVhseFp2VmZzMTVlMEhCeFFxcmoyVU8yYnM2N0RNSkJ4aWZjbFd5UGNaZTg2RnpMbUpDWGZSczI5WDh6TVJmTi1TQXhsNWhUMW9sYjRiWnZKSmdCVmQ3Z2RHQTRVV3d2emcyZGRVSVotczdnMlV3VzlZQ1JPRGlKZThSSFJ3RzhzaG1KQWphR291ZENmLUxaamVXbTkyODljYXFLTFAwLXg1V2t6Q0swd3EwaWpQcFhLTFJCd3RfdWlNMFRMdVczRU9n?oc=5",
+      "source": "Tribunpontianak.co.id",
       "category": "Asia Road Racing",
       "date": "2026-12-10T08:00:00+00:00",
       "date_kind": "published"
@@ -2245,6 +2245,14 @@
       "source": "Otoinfo.id",
       "category": "Balap lainnya",
       "date": "2026-12-10T06:54:32+00:00",
+      "date_kind": "published"
+    },
+    {
+      "title": "Yamaha Racing Indonesia Tutup ARRC 2026 di Tiga Besar, Runner-up SS600 dan Posisi 3 AP250",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE16d3h4M2pOTzd3Xy1TUllSSERpb3pIYzhaZ21pNWxwUW83aThtMmNIb2lNMzJWTkI1S2loMG1STGFiajA1S3FBcWxtSWV0Vjk3LXdSSkxVSGNtSDNpM0RXa0tLNU03a0VUSUlNQjRTV1kzaDJOSkZBcGdR?oc=5",
+      "source": "Kaltim Faktual",
+      "category": "Asia Road Racing",
+      "date": "2026-12-10T06:27:33+00:00",
       "date_kind": "published"
     },
     {
