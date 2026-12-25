@@ -1,18 +1,58 @@
 {
-  "updated_at": "2026-12-25T16:42:56.858611+00:00",
+  "updated_at": "2026-12-25T21:42:37.385694+00:00",
   "source_errors": [
     "GDELT"
   ],
   "provider_status": {
-    "gdelt_retry_after": "2026-12-25T18:42:43.394571+00:00"
+    "gdelt_retry_after": "2026-12-25T23:42:24.405655+00:00"
   },
   "items": [
     {
-      "title": "The only six riders to have won MotoGP titles with multiple manufacturers",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPbGVDMGNUWnZvbkFmLTcwazhLRW5lMTd3bVJCTU40MzBfUGlRMFVlR1J2LS1EWU9vUHN1Q2hJbk9SQXM4N2N4LVBheFZMNzBiUUM0STh3a190RFRDOXhEOG9OWGhUellXZE52eVFxbUY5cWs3T1VRUUFhMTFNWWFCM1EyTWFMekxWWDNVQUZUUkdSSUdyWllKWFl2cEVNd2N5bmVEeTZsNE9WYzlRVk9HVXZncnNINmctS2xkX2JpeEI5YUtT?oc=5",
-      "source": "Motorsport.com",
+      "title": "Supercross USA 2027: Honda Locks in the Lawrence Brothers Through 2030—All Riders and the Schedule",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPb2tvRC1senRyZXhNc3FBR3A3LS1tdnE1QXpBRjFSOW1WcXVjdnVEZGpGN0RxTDZfTWlYX1lwNFVtaFFoVFlLQkxSTkdkRENCenR0TnVqSzNjT2N1eE5YUUlyWFZGdFJiLUxrc1lMYkpEZzhRb1B2VFBSMXhqdmlNc3Z5blQzU3hjMDVfcl9aVkF0T0xuY19GLU5QQVZza055S1R0cGV4QlFtVDdSYTZ4RjFmRndkLXprUE9TR2laeEttVGZVaGY4U1pUa3Y5bFNoQnp1SQ?oc=5",
+      "source": "Corsedimoto",
+      "category": "Motocross",
+      "date": "2026-12-25T19:55:00+00:00",
+      "date_kind": "published"
+    },
+    {
+      "title": "Marquez: Kebanyakan Drama Bikin Karier Pembalap MotoGP Jadi Pendek",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPM2JZQzdpaXBLZXQzQndKMEl3ZG1FMnN4NnFjaFYzSWVJUEc4LVBkQW5DeUZZaHlVTUEyODhDZG9RSUIyeFk4OUhkUllwM3M5WW1TX0hhcV9qTG5CX3dnbUVvWDk3allGLV9zYTRHU0ZKay1SclVzb2hhem5yUWdwWVVjd3Q2VjNTaWJSTjJqRmxQUzFJLWRVLVpiOGw1eUd3TUJiVGxCVUlmUzItRXUzNEduYkMwb0pFSjk5bWVlbFJLOExVdGhVUF930gHPAUFVX3lxTFBUM2lEZFVhZkRSajh3eUF3WmgyWWhWVHR1X3BlWDJxMnYwTkdsTkI0cnp5ZnRkYTN5NlY4QTc5YWFRRWhPeVNpcG1UeVgtaEJINFdtUHBQN0xIYlZjZi1kenFrT0hoWm5kdHFqUllfcmxZNFZWMzNHX0FpUHpNSENfc0thRW5Uajh2aGRuZG9xVU40VGRVLUxrMWpWM1djWDlmX3BSLWRUaUZkcXZ3OWtESTZWcXhDbzZmanBVa0pjVEhXSG1LbEpQbEZZR3gtSQ?oc=5",
+      "source": "CNN Indonesia",
       "category": "MotoGP",
-      "date": "2026-12-25T12:37:30+00:00",
+      "date": "2026-12-25T19:45:14+00:00",
+      "date_kind": "published"
+    },
+    {
+      "title": "Iker Lecuona says he sleeps better in WorldSBK, passing the comment on to Brad Binder",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQU1BYN3RwWUVLM0Ewc2hBZkN4OTVNNUd3YV9EanBZSFJNOS1sOXN2V3A0WXBXUnZUQTVqdGUwTFZQUUNpdW5GQllVc0NleUFLUHA1Y0NrV1RlZlVFNThEdjFpTDBxYy1yT2JWcFllczUtWnEwNXQwbEh4N1Z0N1RvbHRXMzhHNWVOTHl3QmJxZ3NNeEU?oc=5",
+      "source": "Motorcycle Sports",
+      "category": "WorldSBK",
+      "date": "2026-12-25T17:23:15+00:00",
+      "date_kind": "published"
+    },
+    {
+      "title": "Nicolo Bulega’s MotoGP move opens door for five WorldSBK riders",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPTlM3ZkVZSzctZmFjSDEwaVVfX1UtQVhmM3hhX01YbzY1TXdodE1TVVhoNTVxaVN6N1VMSHFSZ3JnMUU0QjlvRnBVeWFGdFNDMS1zemtmd3ptTkhZMWtJaGdUTnBKOXZsYXppY0RDb2s3cGlHM0VkRXRDX0V0MHpIdDJ3UzlVMUUxZXB2MlVabmMxVzlqSlhF?oc=5",
+      "source": "Motorcycle Sports",
+      "category": "MotoGP",
+      "date": "2026-12-25T17:21:41+00:00",
+      "date_kind": "published"
+    },
+    {
+      "title": "MotoGP: Ducati simulations raise doubts over Adelaide circuit",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOZG15UG16OElrN2lCTVZzeTFrVTdMNDA2Smc3QWNrN1E3Vm5POS0xN2xxcUtRQU9QV0N4UkFNbDdDUDE5bFA4S1Z3UXd5NkFQSnBxV1NJeGRCUGZxM3FLMHVSc2VweXdtV3dhWTg3aHJKUGxGaVo5UFhwUkRjZndGTTFhYXBmblYwY3ZmQ19JQ0V1TTJs?oc=5",
+      "source": "Motorcycle Sports",
+      "category": "MotoGP",
+      "date": "2026-12-25T17:19:19+00:00",
+      "date_kind": "published"
+    },
+    {
+      "title": "Ezpeleta Ingin MotoGP Pakai Jendela Transfer seperti Sepak Bola",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNVElmMzVTZWdaWWJ1dzBLRWZtYzV3c01vTS1wd0F3d0NvRjZPU0RHYTZDQ0l3cHpLLURfcTU5dHEwMFdXREt5UGlqV3U2d2RBeGN1emJtejVpaTFOWUlFazQzM1dZbC1ha0JfWWQ5WWs3RWpmaGZuWDc5Q3BxQTdVRTNwbHRSWjRCT3lnMWJLSktXWE9XUkFybEwyVmZ4WEljeXQ3ZEtOWDc0R1AyZGdSMUxOZTF1czlBQTF0VkVzTlZBUlBEeVZj0gHMAUFVX3lxTE9lTXJJSFNkQko3MmN1MWdDdFlmNjlVdXFkaDlOOVY3OXdXS1ZuZXNoeEtwSjdSSi1pWFNyRHRnQTBxRHRDT2c2VDR1ZFBfNFRwTk55blZuYTFRR2djRGh6QW5TY0NPVHpGQV81ZmMtMThmVTcwcVlmWWhLc1lyLVY5bFA1ZGFmcFVfbVpMUGFVbEE1OVg4YWFUMVhIMUs1cmJXOVlEblYzMVk1VFlwaHhMVG1IVWFfSTBOVE5tbkU3RHA3SXQ4ZFF6WG5lOQ?oc=5",
+      "source": "CNN Indonesia",
+      "category": "MotoGP",
+      "date": "2026-12-25T17:15:27+00:00",
       "date_kind": "published"
     },
     {
@@ -20,7 +60,15 @@
       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNZVFLcktzeEtYUnpWS3dObTBOYkI3dm9OME9URFVSeGdxeUtnekFoZTlKdkt2VndXY0V4WjFkUi1WeE1YRFdwWVZnWGlfYjVrVVY5azYwa0tVQnpNMGItZ1FCUkh4WVliMGVPcjNuSnliaW9pVFBCQTdNMFItQi1ZbUhmRjBhYlQwNGMwakVzTkFHd29GWmNQUnZaN0dmellGUXJFdkxR?oc=5",
       "source": "Poros Kalimantan",
       "category": "Motocross",
-      "date": "2026-12-25T11:49:06+00:00",
+      "date": "2026-12-25T12:46:00+00:00",
+      "date_kind": "published"
+    },
+    {
+      "title": "The only six riders to have won MotoGP titles with multiple manufacturers",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPbGVDMGNUWnZvbkFmLTcwazhLRW5lMTd3bVJCTU40MzBfUGlRMFVlR1J2LS1EWU9vUHN1Q2hJbk9SQXM4N2N4LVBheFZMNzBiUUM0STh3a190RFRDOXhEOG9OWGhUellXZE52eVFxbUY5cWs3T1VRUUFhMTFNWWFCM1EyTWFMekxWWDNVQUZUUkdSSUdyWllKWFl2cEVNd2N5bmVEeTZsNE9WYzlRVk9HVXZncnNINmctS2xkX2JpeEI5YUtT?oc=5",
+      "source": "Motorsport.com",
+      "category": "MotoGP",
+      "date": "2026-12-25T12:37:30+00:00",
       "date_kind": "published"
     },
     {
@@ -384,6 +432,14 @@
       "date_kind": "published"
     },
     {
+      "title": "Resmi! Trackhouse Racing Rekrut Manuel Gonzalez di MotoGP 2027",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFB4UU5aUkl4c0ZneG55SzBzN3ZURF9jQmdHR29POUVIbjh2RXBITWxBbnhjTWtnVDM1Y2syakk5ZXBVSFdkZWZvVlBTRjNCVmpEeGZNeHZ5LVdQNFNM?oc=5",
+      "source": "www.motogp.com",
+      "category": "MotoGP",
+      "date": "2026-12-24T03:12:14+00:00",
+      "date_kind": "published"
+    },
+    {
       "title": "Jack Miller Kenang Tiga Momen Terbaiknya di MotoGP",
       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNa2ZwOXdydy1MbFJ0UTZaMEViTlJhdE5mTHpPT3JMY3k3a216enZCdE9VZXB4eHp6YXpTOWNRdUxmVEtHR2RZU2dxZDNUNmhkUjRFNm51cFFpSzlIb2hPOWhMVnlLS3BsWlpJajNVSnZfaXdnY0NXeWV6eHZLdHE2X2dhclJlUDdlb1pHSTR3?oc=5",
       "source": "Headline.co.id",
@@ -440,6 +496,14 @@
       "date_kind": "published"
     },
     {
+      "title": "Keg Roll Biker Games at Iron Horse Saloon | Sturgis Motorcycle Rally #game #barrel #motorcyle",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPZF9jVjVCbElibEFPam1pVFZWd3JYUHJwWTh0UFRacjJEa1Bab2R2X0pZMDVJdTB6eFZPZk8xTkhzZjRkOURrOHNVVE9RUTRXeEVUdmNQRnUzQ2ROcTBqeVE0bEZHZEkxRDhUalhHcmI3SnUtaVk0RzF5V3RYYXN4QWxDRU1ZbEhCQV9fMmc1U0NrMXZWN0VSRmpwV21SQ28xWTRwbTlsTmRmLXh0NzZNY2hOR0RBanl4c2xJa09xcDBXbFJmR2pBY1M2N09WZWdwYktRbU1TLUZaaVpF?oc=5",
+      "source": "NewsBreak: Local News & Alerts",
+      "category": "Enduro & Rally",
+      "date": "2026-12-23T23:27:58+00:00",
+      "date_kind": "published"
+    },
+    {
       "title": "MotoGP's next Aussie star expects to have 'some good laughs' with Guenther Steiner",
       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQa01kaEx1Z1k0NGVWR0hMa2JSeHpJUnQxelJuVEM2aUFZYjJxbU1LSkFnX1FCSWx6aUxkcmxOS3gzbzVzRnFwQ0xLdVNJUUVpRnVQTk9wRTJWSDFhcWRVZlFpSy14NzU0N054c05IWWRLR05zM2xFcFU5WkxtdFB2dXhPYzdzQnE4a3d2Rg?oc=5",
       "source": "Yahoo Sports",
@@ -485,14 +549,6 @@
       "source": "Yahoo Sports",
       "category": "WorldSBK",
       "date": "2026-12-23T21:15:00+00:00",
-      "date_kind": "published"
-    },
-    {
-      "title": "Daftar Lengkap Line-Up Pembalap MotoGP 2027!",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPdWtoLVpRMll0TUhXNWJqWFRicUpLMC1JNWt2R2hFaXRMVlpyQWV1SC15Yjd3TDdGZ2hIVVNTbFV5c3ZTcXAweVVha2VFQWZzcXYzSEJCU29HMF9lOGxYa2wxSmdILTVHQ1FjS253Q0pHd3VzNTl1Vk8xWURTeHBaTTNKWW4zSHYxeXB0V1Z1TnNCUUVlLUE?oc=5",
-      "source": "MotoGP",
-      "category": "MotoGP",
-      "date": "2026-12-23T21:11:15+00:00",
       "date_kind": "published"
     },
     {
@@ -544,14 +600,6 @@
       "date_kind": "published"
     },
     {
-      "title": "Former MotoGP racer and WorldSBK champion confirms next career move",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNWk9zcHh6RHFMQTVCb3F4TlVxakZVWnpxV20wa2ZqeTlUc3VlTERjTDl6YmRtdHdBX1pHajhjdzdJWDVBVjZ1T2gzcjJDVmNNRzBvclJkd09FM3NyeGI5NmllcXZJdExSX2N2b1p3Ri1wckxDNnE2Qy0tU01KSFpIcm1vTlFlbjRyUG1iZGlaVTd6ZFRyckQ4LVZoVzJ4eTVzcmNoX2pKMU5Rb3hPNVE?oc=5",
-      "source": "Crash.net",
-      "category": "MotoGP",
-      "date": "2026-12-23T16:50:02+00:00",
-      "date_kind": "published"
-    },
-    {
       "title": "Announcing The 2027 Liqui Moly Beta Supercross Team",
       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOVXBseWZQQVZ6ajlpOUlLYmIyZ05XV0xTSlUxSUY1Ymg0eGZhbE9zRU9fT0tOM3JDSGlYRnBpSTlKeXF3X0RXbG12blpEZVA5Wkx5Y3hoZzdmam1fY1JNN2VWb0lmUU9kbGFnamhzYjFsc2xPOWg2d2JLazZXSF8wNU44SkF3UXVKUmFjVHZWbXo4QQ?oc=5",
       "source": "Monster Energy AMA Supercross",
@@ -565,30 +613,6 @@
       "source": "KOTA Territory News",
       "category": "Enduro & Rally",
       "date": "2026-12-23T16:00:00+00:00",
-      "date_kind": "published"
-    },
-    {
-      "title": "Trackhouse confirm final piece of 2027 MotoGP rider line-up",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPUS05OFJQTVNjU2NZODFXWi0yV0pGTllOaS1XNlpxSTRsdXNIaW5sZXhUVElMWEx0Z2N5azVXR3VaVW1BLVB1Ukh4UFRfVUVqM016VlhDa2pMM3BaTnN6c2RJQU5MMjI5N2hTRUxsX0tjV01UanVyNmY4cWszTEFyUTJFZE84SHFRWklVRnpSWlp4RjhOV0N3?oc=5",
-      "source": "Yahoo Sports",
-      "category": "MotoGP",
-      "date": "2026-12-23T15:46:00+00:00",
-      "date_kind": "published"
-    },
-    {
-      "title": "Resmi! Trackhouse Racing Rekrut Manuel Gonzalez di MotoGP 2027",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQd1Rqd0JzZVpmX0N3cjk3QjlaRjlqV0JyUW5HYWV4Q0szc0xEdE9RTWhaX2VyNldwN0c5QVdJdW11c0w1cGdXcVc1MW5naFBtUHlXTWcwcFRwSUtkQkI1ODduZ183R0I2cV9ycUdJdFNsOWNsSXV4elZlVEJmVHlvUUNlVmNJWTJaVEg0cmxLeXBZaEkyeE5wZjY0YnZ6WUZuampIUFdibm96ZzV5NlRROQ?oc=5",
-      "source": "www.motogp.com",
-      "category": "MotoGP",
-      "date": "2026-12-23T15:35:27+00:00",
-      "date_kind": "published"
-    },
-    {
-      "title": "MotoGP 2027 rider line-up: the grid so far!",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNZG9adGdxbHREMXl3aEZ0N3dOTExqeWhyMF9UbWtXTC0xdTBMRWV3S2lSU2lGQldrblk3bFhESHdhV2lPVFNtNGphXy1ZYi1Ub0tBSFlMWUhqY2lRT09LeThlYlNvVm44dGtyWXBaYVpqN2hpTGw1WTlycndsel9wZWJKbVZmeS1RREtoWmduaGFPdkdJcFE?oc=5",
-      "source": "motogp.com",
-      "category": "MotoGP",
-      "date": "2026-12-23T15:32:45+00:00",
       "date_kind": "published"
     },
     {
@@ -637,6 +661,14 @@
       "source": "Tribratanews",
       "category": "Drag Bike",
       "date": "2026-12-23T09:53:19+00:00",
+      "date_kind": "published"
+    },
+    {
+      "title": "Cara Dapat Koin Drag Bike 201m Sunmori, Ini Tipsnya! - kumparan.com",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNZGdqRC1VSUpiaEJoRlJyRXNxUE03ZXgyTmVHVVRzTWVvcjFpMlBnTkI2QTZfS0FfR3NyOHg3bnJPaGlvclRUWU1aRzdpbGJ4Q2RHczdPLUpPQWZZRTRYdWNNWnVabGllUW9mV3BTN0VFLUVEbjlRX080WGozcEFiSGVwSkZWa3d3NWtHZVYtcHdiVTdLX2pMZ0ctNy1DY2Vk0gGoAUFVX3lxTE5WdEp2MUhwNFRsaW1RWGV3ejFuelNYSTVlQ0RFNmxadlV4MW9YVnRLNjJHMHVFa0xOWmU5UDBhTWJoUXpVTVRKMkprSFo2Y3RYTkZkLXEwMVI4SVh2Zl9NMFFCS1BzZ19Gb3ZBMWVpZnY1ME1DY053YmZMLW14WkoxRzR6RGgyMnp5TEhWWjNJRFBiQUZWOE9pNkZMbFlwdDQtLU1zRHV5Qw?oc=5",
+      "source": "Kumparan.com",
+      "category": "Drag Bike",
+      "date": "2026-12-23T08:00:00+00:00",
       "date_kind": "published"
     },
     {
@@ -1037,14 +1069,6 @@
       "source": "Daily Observer",
       "category": "Enduro & Rally",
       "date": "2026-12-21T11:30:53+00:00",
-      "date_kind": "published"
-    },
-    {
-      "title": "Pastikan Kejuaraan Bupati Cup Berjalan Aman, Polres Ketapang Terjunkan 20 Personel Amankan Grasstrack 2026",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQdXk3UVFGclhNbUhrMTNjR2hhdk1JR0xFeEpaNlpwY0ZmWXlYb1BRX3IxMlJBaWEyWFBIX29SNHFWcWYydjFKaGxLem9aMHFSbUZHd0xYR2pBaC01OHBpdkFaOVUzVXlRd1k4WlJJSGtZcHRCS0x2clM3RExmQ2JrUnViV3NOajQ1ODY1UUY3RG5ydzdhZkVNRnJ0VDEtVEhma2dySkRaZlozUWZzZ1l0ZXVvbGNQOGVObHBBc2YtY0RqVll4X2J0TWJZZlYxbnQzMS04ckc3RQ?oc=5",
-      "source": "Media Suara Mabes",
-      "category": "Motocross",
-      "date": "2026-12-21T10:59:39+00:00",
       "date_kind": "published"
     },
     {
@@ -1912,6 +1936,14 @@
       "date_kind": "published"
     },
     {
+      "title": "Download Drag Bike 201m Sunmori 6.1 Update Mod Unlimited Coin Uang Tak Terbatas, Simulator SSK 500cc",
+      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxObGw1V0NkVk1CbHVyLWRpUWV1UEc3YnVNQ3A3dU9zZWYzYm9xalcxR1o4cjBVcl9pZ1A3clJoS3pYNjZta19XYlY3OFBZQ1VscGJfRXlJdFV5NTRxSE9DcVN6ZHBRb0NxRkxQS21UNThtTnpBR2NPUllWSW9BS3U5U3UxMkFGSlhZMWVHVy0yNzAyZExOc3BCMnNPTmNXX2pNSFMzbEpaal9jZjhkd0FQeDJXVWtWVXlqOEMyVWxfWmtFNEtfa2pJY2szemZEcy1LUTgtWl9wdnBiRTBOM3hKUWVROXl5UWRsSS1PQl90WGdRU1Z4WmljM19R?oc=5",
+      "source": "Berita DIY",
+      "category": "Drag Bike",
+      "date": "2026-12-14T08:00:00+00:00",
+      "date_kind": "published"
+    },
+    {
       "title": "Memori Spek Mesin 5TP Jawara Yamaha Cup Race 2010 Yogyakarta Rider Hendriansyah ‘Dewa Road Race’",
       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQZnB6bWtHclFrS0VYbl9sYXd6aFJfSUp1MXhWelB2c3ZvSjMzaWJBV050V29xUUtHSURKUUNYVlpKVEZCcld3Rjd1ZGdRZnFnb2IzZHhvc0pvY042WV9vWGkzQ2tpZjNKZjRHY3FNcU40ckcwSW4wQ0VCQmNLbURaWXI0MUduQTZPR25EWVdyQlBRcXp1c1FBZ0NMRGotSUJaLUlKRjlxaElYbXgyZV9qUEJWLUo0TklmczAw?oc=5",
       "source": "BeritaBalap.com",
@@ -1964,14 +1996,6 @@
       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQWFUwWS1vaDY0emN1THpmRjhFWEFPM1BYNTRFUDVsM2o4U1VMY1pSdTBEX0VZNnZYaDRuTmVJeDdtZlFRa2R6SmJKMFB1MUhqbUtyRWl1LVR2RU1sZ3Rod1NQUVBMYXFmbXAycXAtNTNmSFMxUjVyeDk0ODlOVTNJT2c0YjY1YjhXc0dnQ1M2TmgxRmZOU1pSYWJmWjJXZ3kwa2t6Ug?oc=5",
       "source": "Paul Tan's Automotive News",
       "category": "WorldSBK",
-      "date": "2026-12-14T08:00:00+00:00",
-      "date_kind": "published"
-    },
-    {
-      "title": "Download Drag Bike 201m Sunmori 6.1 Update Mod Unlimited Coin Uang Tak Terbatas, Simulator SSK 500cc",
-      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxObGw1V0NkVk1CbHVyLWRpUWV1UEc3YnVNQ3A3dU9zZWYzYm9xalcxR1o4cjBVcl9pZ1A3clJoS3pYNjZta19XYlY3OFBZQ1VscGJfRXlJdFV5NTRxSE9DcVN6ZHBRb0NxRkxQS21UNThtTnpBR2NPUllWSW9BS3U5U3UxMkFGSlhZMWVHVy0yNzAyZExOc3BCMnNPTmNXX2pNSFMzbEpaal9jZjhkd0FQeDJXVWtWVXlqOEMyVWxfWmtFNEtfa2pJY2szemZEcy1LUTgtWl9wdnBiRTBOM3hKUWVROXl5UWRsSS1PQl90WGdRU1Z4WmljM19R?oc=5",
-      "source": "Berita DIY",
-      "category": "Drag Bike",
       "date": "2026-12-14T08:00:00+00:00",
       "date_kind": "published"
     },
@@ -2048,14 +2072,6 @@
       "date_kind": "published"
     },
     {
-      "title": "WorldSBK: Jack Miller Reflects on His Yamaha Debut",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNQXQzSGVidjc0Y1pyOHpMYjlIVXJjNmxQUktudjNURURxeDJpQ1QxcG9kTDZ0QVNOZUc4RWt0NTVZQ0Qwa3pSbnpKMVk1TGJkU2t5ZGM5c0tHR3lfLUF6RXprbkZycWdlMVJqOF9VMU15LUlsZ2JfYlg0Wl9xSjJDQmFiVzNjRWI5MmlUWFlXZG41N3lBenYzNnZITEFEX2Y4d3dtdTFtRTM0TGY3SVZ0QUxVbS1VN1FCeVVyLQ?oc=5",
-      "source": "Motors Addict",
-      "category": "WorldSBK",
-      "date": "2026-12-13T15:59:28+00:00",
-      "date_kind": "published"
-    },
-    {
       "title": "Tag: Final Dinar Jegeg Road Race Championsip 2026 Bali",
       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQdHM1NHVhYkY3MmtTeGFRNXFRR1dDQkVSYjNaaWpMRVpwWE1GLVlnSHBqVFlfVWI5Nm9UV1VnOG9sT2tadjRQeGdOcU1kclhnTnZ1QTVrQ0RENUZlNERjREVsd1NmMG5QY3laQWh5bmJCWVJiQ2ctdWJ5VHk5dU1ka21TemY?oc=5",
       "source": "BeritaBalap.com",
@@ -2117,14 +2133,6 @@
       "source": "Media Jabejabe",
       "category": "Drag Bike",
       "date": "2026-12-13T11:34:57+00:00",
-      "date_kind": "published"
-    },
-    {
-      "title": "Ketua DPRD Kutim Jimmi Batalkan Kejuaraan Road Race dan Drag Bike Usai Kecelakaan",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQeHBwYVJuOWhWWXRVczBPYTIyM2I2bG1OcDlwaEdpTTd0WnRBYWFhdUJGODlfSzdWeVQzQWsxRUNNdUZMVDl4YlFXYU82MzhhN1dfT0dsV1hMUF9pb0U2TUw2SUUtVVlaaUtOaENsRmxhUkc1U0JkOUNONFNOU0c1SGNtWVhHRE1DRFJxQjRYd1V3SWlwdVJaVDROOTNvZHpjT0RBOWZXTDVLRV9oMGdiRnlMQ3BzMHcxVW53M2MwdTVOUnhjOFZzQ3I3VQ?oc=5",
-      "source": "Tribunkaltim.co",
-      "category": "Drag Bike",
-      "date": "2026-12-13T09:29:20+00:00",
       "date_kind": "published"
     },
     {
