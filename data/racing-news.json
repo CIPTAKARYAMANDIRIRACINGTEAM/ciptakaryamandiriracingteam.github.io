@@ -1,18 +1,38 @@
 {
-  "updated_at": "2026-12-26T23:09:12.753605+00:00",
-  "source_errors": [
-    "GDELT"
-  ],
-  "provider_status": {
-    "gdelt_retry_after": "2026-12-27T01:09:00.296026+00:00"
-  },
+  "updated_at": "2026-12-27T02:41:08.536551+00:00",
+  "source_errors": [],
+  "provider_status": {},
   "items": [
+    {
+      "title": "Sat Set Gass Poll! IMI JAMBI Siap Gebrak Musim Balap 2027, Kejurprov Balap Motor, Drag Bike & Grasstrack Bakal Dikemas Ala Kejurnas!",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxObEhiOFdjbVp2QjMzUmtCMnJWekQ5Q3h6THcteklVOS0tekpIVVc3WW5xcENkTElXeXRDRFpNZV9aLWVVM2xnWU84SWZkNHd0aU1RUERiT1lBdFg5T29ZLUFQdHlkRWtmTncyQ1ZBZEJIaExCdUdZejNxWUlHU1BZWkNsR0Vlc1Q4UTJyMXgzdE1SVERnaGJ5aWwwUmduc1JBTFg1RjZuQXUtZ01tUElKUUNteVNGaWVHaTdqTUoxVDNTRUxJSEkxYzB2c2JVRVE5M2c5MFltZnNRRzhTcDlqUA?oc=5",
+      "source": "Otospeed.id",
+      "category": "Drag Bike",
+      "date": "2026-12-27T00:45:52+00:00",
+      "date_kind": "published"
+    },
     {
       "title": "Detik-Detik Uji Mesin, Motor Gaciru Antam FC Milik Ripal CS 135 Menggelegar di SJM Trans Jasinga Grasstrack",
       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNaEE0dm5aUDg0cjFKUm5nSzdDakNFZGpSX2Z1N0d2cWlKbTRxbzFrNE9lS3lxNW1tUDlXdURkYWN6UEQzOVJxQjdJUVZUbDlvTFRQYktKNVRjeTJraHRrRzFhcjhsR3JrR3Q5M05NZ3RGRHVqV2ZNLWdVbEItNjZzMVU1cnAwSVd0dmhINjYtMExwTEYyME1SZTdKb2ZTb1k?oc=5",
       "source": "Jabaronline",
       "category": "Motocross",
-      "date": "2026-12-26T21:53:00+00:00",
+      "date": "2026-12-26T23:26:48+00:00",
+      "date_kind": "published"
+    },
+    {
+      "title": "Polresta Mataram mengerahkan personel amankan ajang Drag Bike 2026",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPYVdiQU02MWZRbV9mQVF3SGZTSVczeS1LX3VVUjlYRkU5LUJYdGQ3OEtRT055QTJIdmk0UmZmUkprQ2pfTmhjcy1WWGg0dDZhUGZ4TUlPdFBnWE9xY0NVamo2bU1fZ2ZONHUxR0UtbERPX2xiamF3cldiZHVNYXdMQXZYRkRhYXpBZkNuaGlfTExLTE80UVpQR21kdlMwaFdsNk5KSUtfSzN4QVhwQVVUdA?oc=5",
+      "source": "ANTARA News Mataram",
+      "category": "Drag Bike",
+      "date": "2026-12-26T22:51:48+00:00",
+      "date_kind": "published"
+    },
+    {
+      "title": "Pengamanan WSBK 2022, Polda NTB Libatkan 2.148 Personel Gabungan",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPOGNQMHJ6eGdHNnFUYW15Ry02YTJpUEhKT1dpMl9iM2hSRUZOVlpRdlI1djFQRTBtOV93cGNXQU02Q21mZGw3a1hXQUpEUERSVHhzMkViQ0hzc0dGVmNVNXBuM2RmQzFjb1EzdTladHF0YVZGWHQ3QlJ6d0RMbEh5X0ZFZE9DZzFRajY4aV82OXJlSmVXTDRmcXF0MENvcV8xNUhMR3NUMA?oc=5",
+      "source": "Tribratanews",
+      "category": "WorldSBK",
+      "date": "2026-12-26T21:03:19+00:00",
       "date_kind": "published"
     },
     {
@@ -192,6 +212,14 @@
       "date_kind": "published"
     },
     {
+      "title": "Polda Bali Kirim Puluhan Personel dan kendaraan Taktis Guna Amankan WSBK di Sirkuit Mandalika",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxObEMtb1EyYnFTX1FPdjJOcFEweXhyQnR3Um1YU0Z3N3dQcXAydkxMT2hfQ1RLNl9SeUJhSnNON1hqSU9uR3I3WUFTWU1zMVgtU1lFWlZ0ZkdMX0F1ZGJmSnJ6SHQ0cEQwWWhpMjV0ZXB0akd5a1BvV0V5QnZNVnBabVM4X3l4enAwT0NrLVVsbEdaMkEyWXZIazJHeW5Eb2x1TDZPaFhNaWswNE1hN0hqdkV5cjFwRGFBY3FIR2NYdGY1WThtM2QyejV0UTVVUnM?oc=5",
+      "source": "Tribratanews",
+      "category": "WorldSBK",
+      "date": "2026-12-26T10:36:52+00:00",
+      "date_kind": "published"
+    },
+    {
       "title": "Honda Alami Penurunan Prestasi Meski Motor MotoGP 2026 Lebih Baik",
       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOQzNZSTZEWkd4a2pMWVpaNnVkRGg5a1FWbVQ5Tl93MEdYU0Y1N1FmODQ3czdfcFpaUTFpMjJ5RzJqNFAzRURfcGVaSTlaQ21mcjlYNm8xcnI1dVNfUkdwZVVReDE1aF90cnlsN09oS0gzZlM4cDZuSTRKd1A0Uk1wNkVvbkZSYlVyS0drRkdNMG03TS1mQ1Jjb0lwVGRPV2FpZmVrUVJnak1SVHNmS29sZg?oc=5",
       "source": "Crash.net",
@@ -237,6 +265,14 @@
       "source": "MX Vice",
       "category": "Motocross",
       "date": "2026-12-26T09:01:07+00:00",
+      "date_kind": "published"
+    },
+    {
+      "title": "MotoGP 2026: 10 Pembalap Terbaik Versi Crash.net",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPc0xxbHdXdkNDSTBaYV9MYzN0NE9nUjRkb0JUNWZMaGxaRGlhc1VkYzNRTnhXSnZUQU82elBSX3dRR25RbmRUXzRPejZQM1E2eFVwV2NwbWEwN3RfR01XbnJFQTRJUUJwU0tQeUlTWEFnTERpUE82Z2ZBUEZqNlhpTFpvWWhQOWg5S3dzWFRqMFVFZkNTZkF0b2N3aHdDZFRYV1haeUpoTFZoVGdLYUN2NVgtZlRjNlQ3dzJHamRBOA?oc=5",
+      "source": "Crash.net",
+      "category": "MotoGP",
+      "date": "2026-12-26T08:56:16+00:00",
       "date_kind": "published"
     },
     {
@@ -488,14 +524,6 @@
       "date_kind": "published"
     },
     {
-      "title": "10 Pembalap MotoGP Terbaik Tahun 2026: Siapa yang Bersinar dan Siapa yang Gagal?",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPc0xxbHdXdkNDSTBaYV9MYzN0NE9nUjRkb0JUNWZMaGxaRGlhc1VkYzNRTnhXSnZUQU82elBSX3dRR25RbmRUXzRPejZQM1E2eFVwV2NwbWEwN3RfR01XbnJFQTRJUUJwU0tQeUlTWEFnTERpUE82Z2ZBUEZqNlhpTFpvWWhQOWg5S3dzWFRqMFVFZkNTZkF0b2N3aHdDZFRYV1haeUpoTFZoVGdLYUN2NVgtZlRjNlQ3dzJHamRBOA?oc=5",
-      "source": "Crash.net",
-      "category": "MotoGP",
-      "date": "2026-12-25T09:00:00+00:00",
-      "date_kind": "published"
-    },
-    {
       "title": "Tag: Standing Poin Kejurda Drag Bike Jabar 2026",
       "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFAyS3V6QlZRZW1ETmF4SERRVFRJdkZxaENUS1ZqN1JyNTVCZFdMMURCaXhBODlRMjdIYkNlaGZHWWhLeVBROHdhUmRIZnp1cG8xM3dGdENaRTdKQ19oNWRoTlY0dUVBSk5RUzBOWFI2d0hZMWxwMlNBaFZ1VQ?oc=5",
       "source": "BeritaBalap.com",
@@ -608,14 +636,6 @@
       "date_kind": "published"
     },
     {
-      "title": "Pengamanan WSBK 2022, Polda NTB Libatkan 2.148 Personel Gabungan",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPOGNQMHJ6eGdHNnFUYW15Ry02YTJpUEhKT1dpMl9iM2hSRUZOVlpRdlI1djFQRTBtOV93cGNXQU02Q21mZGw3a1hXQUpEUERSVHhzMkViQ0hzc0dGVmNVNXBuM2RmQzFjb1EzdTladHF0YVZGWHQ3QlJ6d0RMbEh5X0ZFZE9DZzFRajY4aV82OXJlSmVXTDRmcXF0MENvcV8xNUhMR3NUMA?oc=5",
-      "source": "Tribratanews",
-      "category": "WorldSBK",
-      "date": "2026-12-24T20:32:46+00:00",
-      "date_kind": "published"
-    },
-    {
       "title": "Soubeyras back in action with Van der Vegt Motors at Supercross Goes!",
       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOWXQ0aGZxTnJlYy1VcFFTenhwMGdCQlFtVFc0b3Z3TGxvTUlpWTJ4Qng1ZDJ5bWFzVHFyYm1BZXZ0RmdaWVRBa3lPTzd1bzNUN0VaQWZvel9jeDI2Q19zNjVWSjVLZnl4RmhDR2l3a3JZa1BveXhpMWpzVEw4TlNwak82RUpmSGgyX25WbS1JQ1pHb19mczJ1TTdMVWFVb0ZR?oc=5",
       "source": "MX Vice",
@@ -656,19 +676,19 @@
       "date_kind": "published"
     },
     {
+      "title": "22 Pebalap MotoGP 2027 Lengkap dengan Enam Rookie dan Perombakan Tim",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNeDBrVEtIbDluZnN6UUpfczlodGp2cjYwNjNySzlNUEtVeHhPbkdCMUo0Nm5NRHhpdjFBTW5ISE1UVjU2M0VjSTd6RnJrc19VM1d2ZThnaU12WXBlVGFabUZzVjZlRXFyOG9sbXpyVHgxNFVteVA1bHY4R25uMWRwNA?oc=5",
+      "source": "gadget.qoo10.co.id",
+      "category": "MotoGP",
+      "date": "2026-12-24T14:34:01+00:00",
+      "date_kind": "published"
+    },
+    {
       "title": "6 Pebalap Rookie Lengkapi Daftar Grid MotoGP 2027 Bersama 11 Tim",
       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNX0gwd3I2V005THBXS3drSzdSMUNmLXhyZ0s2MW5jT2dlcGpPbGNESTFHUkttR05hV2R3SGYxWnFSM1ZCZUt1QnJRWVhmeUdpN2VHWlZoMGhSMl8zSTR3M3hSX2pPNkhVR01EdEllSVpUTXdETGtEZHNBdHU3cm5MUE5DYw?oc=5",
       "source": "gadget.qoo10.co.id",
       "category": "MotoGP",
       "date": "2026-12-24T14:33:06+00:00",
-      "date_kind": "published"
-    },
-    {
-      "title": "MotoGP 2027 Lengkapi Grid dengan Enam Pebalap Rookie",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA0eFlpSnlWNmlJNzB0Y1JpNTNLSDI2OGMtdnJ4Q1lra2FxdmVSemY2UFhvaUFpWThvRjFJZnAzMWN0b3FReVJHTXZDUEV2YWJnZEp5UkdxUlkwcG13NkJoTFRWMzQyWVhpUDVEQw?oc=5",
-      "source": "BeritaJejaring.co.id",
-      "category": "MotoGP",
-      "date": "2026-12-24T14:06:49+00:00",
       "date_kind": "published"
     },
     {
@@ -837,6 +857,14 @@
       "source": "Monster Energy AMA Supercross",
       "category": "Motocross",
       "date": "2026-12-23T16:49:48+00:00",
+      "date_kind": "published"
+    },
+    {
+      "title": "Biker Rips 1200HP Drag Bike😳",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQNHh2R2ZsZkZka01mR3kzZ19aWGdXdGpDZk9kVG5RSzZlT1lleTBZQnpXMUQ1dVN1ekV0c0dWRFhNRlY0VXYyMEc3ZlBUYXV2c25YWnJ2bXR6cDNGcXJRZHVKNzBDckNubXVvYTBpcFJVRkZXRlBVdE9yZjlxVl8yREdvSnJucVpWWkxKR0g1NUpRZlZLN2hlQg?oc=5",
+      "source": "NewsBreak: Local News & Alerts",
+      "category": "Drag Bike",
+      "date": "2026-12-23T16:19:02+00:00",
       "date_kind": "published"
     },
     {
@@ -1189,14 +1217,6 @@
       "source": "Bogor Daily",
       "category": "Drag Bike",
       "date": "2026-12-21T14:10:50+00:00",
-      "date_kind": "published"
-    },
-    {
-      "title": "Polda Bali Kirim Puluhan Personel dan kendaraan Taktis Guna Amankan WSBK di Sirkuit Mandalika",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxObEMtb1EyYnFTX1FPdjJOcFEweXhyQnR3Um1YU0Z3N3dQcXAydkxMT2hfQ1RLNl9SeUJhSnNON1hqSU9uR3I3WUFTWU1zMVgtU1lFWlZ0ZkdMX0F1ZGJmSnJ6SHQ0cEQwWWhpMjV0ZXB0akd5a1BvV0V5QnZNVnBabVM4X3l4enAwT0NrLVVsbEdaMkEyWXZIazJHeW5Eb2x1TDZPaFhNaWswNE1hN0hqdkV5cjFwRGFBY3FIR2NYdGY1WThtM2QyejV0UTVVUnM?oc=5",
-      "source": "Tribratanews",
-      "category": "WorldSBK",
-      "date": "2026-12-21T13:01:56+00:00",
       "date_kind": "published"
     },
     {
@@ -1848,35 +1868,11 @@
       "date_kind": "published"
     },
     {
-      "title": "Tag: Sumber Production Drag Bike 2026 Hadirkan 12 Kelas Ada Hadiah Rp 8 Juta Menanti",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNNzF5UXFkbG1MenVLY2NLUFUyclZKZzU3eFF4ZF9WVUdrX2dMcldVa3BtZnNTZWhCcHhYcVh4TzZFX2QtYWt1dTE3dWE4ZTRuSnhFWm5vVjdjckRCQXFZRVJZSXdBZHozYUZMcjBxMVhPdTZicHpjSmFWYk1ORmdCTXJyY0FaTDVrU2NZbHB3MkJPTHFGS05rbTZhcVJKTkRIT1Q4N2RIVWg3cXJs?oc=5",
-      "source": "BeritaBalap.com",
-      "category": "Drag Bike",
-      "date": "2026-12-15T11:14:17+00:00",
-      "date_kind": "published"
-    },
-    {
-      "title": "Sumber Production Drag Bike 2026 Hadirkan 12 Kelas, Ada Hadiah Rp 8 Juta Menanti",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOWHQ2VHNtbjZCZmNNZzJ2UVY1N3h1dnE2TVdRc3dpdnQxWWNvVkNnRDBfejZzV1BvR29PbVpYNlptbTc5V2U2aS1nYndRMGl6SEljejBCa3BBVlFwTmV0R1B5M1ZZX0ptTTl1Y2IwV0Vrc0VXNjNELTF4TG5DWW1DbE5jd25GTGhTaW5kUXhZZ0dzOEUzUWp5QUd5NFI1Z0hjRGVyOHlVOA?oc=5",
-      "source": "BeritaBalap.com",
-      "category": "Drag Bike",
-      "date": "2026-12-15T11:06:25+00:00",
-      "date_kind": "published"
-    },
-    {
       "title": "Makin Panas! Honda Vario Evo 160 Unjuk Performa di Pro Motorsport Road Race Championship Palembang",
       "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNVnVFcTR0a01jdmFOT2tYX1JpUGZ2QmJOLU1jUFFGVzQ3V3FqY2YtTVVJdFBNU25CSVRHbUFqekphaHFhNjBvaS1uLUcxVzRWMFpIVllMZGhvSGc5OThNaFRxS1BodkQ1RXYzOXBiV2xWRUZGNUFHN3YzdkpCN1JBTjk3V1VPbkpEcl9yckZTSkVuYzkxSVB3bm16d1BVdHpMVzlMRUVRWG9XLXdSMDJGNnB2NWc3Tml3eG01X0QzaUJRaVV2?oc=5",
       "source": "rakyatpembaruan.com",
       "category": "Road Race",
       "date": "2026-12-15T10:31:44+00:00",
-      "date_kind": "published"
-    },
-    {
-      "title": "Download Livery Drag Bike 201m Sunomori: Vario Gen 2, Mio, Ninja SS, Aerox, PCX, Beat, Vesmet, MX King, PCX",
-      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQdm9jajJhc21pR1g4UWp0ZWVzVm9vSUhRUTg0SEV5blBrbDQtTUJjRzE2UVd3U3lQQi1JNkdjZEJOR3d3VHJTMVo2SWlHMmdYT1FEU1EwdzFMaVNVNkZLV3ptNTFxUkxETFJrR1U2akVaWVdNNTQ3aElCYURyWW9ON2Q3TGVlcTVzV2ZZempoQkE1dWtJY3Z5X0dHRG9UTFFCWU5qLWJ0ZXduTkdYYV9ETkNWYk5YWjJPMWs2YjJwRlc4Z29uNUxZU1dyZWpGbHNlNUktcUpiWHhLODlWbUJwOVpNRWx3dUdSdTNFbFNJMVFJRC12S2pSMFJ3?oc=5",
-      "source": "Berita DIY",
-      "category": "Drag Bike",
-      "date": "2026-12-15T10:15:00+00:00",
       "date_kind": "published"
     },
     {
