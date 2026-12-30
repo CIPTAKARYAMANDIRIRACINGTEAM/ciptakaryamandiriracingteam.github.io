@@ -1,18 +1,58 @@
 {
-  "updated_at": "2026-12-29T18:59:28.079642+00:00",
+  "updated_at": "2026-12-30T00:51:16.028825+00:00",
   "source_errors": [
     "GDELT"
   ],
   "provider_status": {
-    "gdelt_retry_after": "2026-12-29T20:59:13.979301+00:00"
+    "gdelt_retry_after": "2026-12-30T02:51:03.664146+00:00"
   },
   "items": [
     {
-      "title": "ClubMX announces 250 Supercross lineups, packs Eastern division with top-five contenders",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNRWVOODR1dkZaRHJzdmItMmNIVXkwTnB1NFJGUUltbkZ2NTBxYTFOMWJWV3ZqbTdQRDNDVkdZVUZrT1RKWm4zcWt2RnlXWUxleDJ1SUVCX3lETmxaUkdUcnhTNGxHbF8tdFpkLVlVc2QtZlVaa0p2M1NGNUdaamxFcDhvRlpidkxtSklEQnRoejZ0UVkxVC1xc1h5dWY?oc=5",
-      "source": "Yahoo Sports",
+      "title": "Hannes Soomer in Aragon: Ersatz für BMW, zwei Stürze und keine Punkte in der WorldSBK",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPaEhIS0VDSEdVbmZvSGlXeWVvVExudGVjSHF1Z2QtZmI1V01SRFFMMDJXdFdrYWFBZ0NQLTZBcjNXZnMwV2h5eGdZVU43MXRWUWVXUjF6OWd6em5aWU9pWnkzTDZyQi04YUhzcXcxNHdMbDQ5Q2NSRVFpRnJCSlQyT0dlaDc0ZWNvamowNVRNeC0xUWdwN015b3BaVHVxdGhs?oc=5",
+      "source": "Motorcycle Sports",
+      "category": "WorldSBK",
+      "date": "2026-12-29T21:00:00+00:00",
+      "date_kind": "published"
+    },
+    {
+      "title": "Somkiat Chantra 2026 MotoGP season review: 26th",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOcUJCekRsVHE4Qjk3dVhROTF4b1d5NTBWSVlYS0JiTzlfMTJia0RrWGx4Q2txc1BYMnVUTUt3ZW5YQVNtTktabUVycTM5QWVDZVJTc1dKVGIyc3NmVkNBaUk4UmMxcW13UjVFVEU0MEY0djN1eXNOQ0dTWkZOV2M0SHZ3?oc=5",
+      "source": "Motorcycle Sports",
+      "category": "MotoGP",
+      "date": "2026-12-29T21:00:00+00:00",
+      "date_kind": "published"
+    },
+    {
+      "title": "Somkiat Chantra torna in MotoGP a Motegi: 13° al Gran Premio del Giappone e tre punti",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPOHpCcGxUel9EdFlFVEJtVDhEdGc5V0toeUpyRHVldzh0MmZCZFNqYnVJM1pJV1kyR3VZTzBKVHlfcmk0QWFWLTBzYlhFOG0ycjY0dndCeXhfZFEwSExocHhBcV9hX2dsZTB4YmZaMHNPcHlUNnY3SElyV05KVnJPMWNvX3FWdVZNS3NZVXJsSUZ0NFk3WE9CQVlDemZCNXhZ?oc=5",
+      "source": "Motorcycle Sports",
+      "category": "MotoGP",
+      "date": "2026-12-29T21:00:00+00:00",
+      "date_kind": "published"
+    },
+    {
+      "title": "Rick Elzinga 2026 MXGP season review: 22nd",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE44SWRWX3ZaeExRMG9zWXU2ck9GUkluZW1VeVIwSXVCdlhlWjVvaXRpc1l0VTMwMENqS3NjaXF0N2NsbThHLUhiLS1RTkIzMWpVclpWSzg5dWEwOWtZdzdrWUtyNGktU1liYlBMTDhrVnpLTWstcGl1TnI5RQ?oc=5",
+      "source": "Motorcycle Sports",
       "category": "Motocross",
-      "date": "2026-12-29T18:26:25+00:00",
+      "date": "2026-12-29T21:00:00+00:00",
+      "date_kind": "published"
+    },
+    {
+      "title": "Pensiun dari MotoGP, Marc Marquez Jadi Pelatih Arco Yamaha",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOUU1ZVXdRdjhSNi02aVRjN0x5QldzaTJhT0t4RXgxdWNHY3VxaDZzMEFqUE1EcHY1dE5TenVTdE9ieHRicDZYSXdpUG1XeTFLaTlDT21Bc1lYbDFZQ2NLZWRHbDZqemRuLTk1VHZ0eEtTNGdaU09XYWg4SGVYbkVPQ2ozWmQ0TWw0bGhhRTM0OGc5UzdnQkhISUxxQnlSQQ?oc=5",
+      "source": "ValoraNews.com",
+      "category": "MotoGP",
+      "date": "2026-12-29T19:00:00+00:00",
+      "date_kind": "published"
+    },
+    {
+      "title": "ClubMX announces 250 Supercross lineups, packs Eastern division with top-five contenders",
+      "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQSjJySGxUY3RUclI2R1owcTZ6MmNhaUREOGpNclR2Y3paNkpCcENLNVRJRFh3eENpRjBvQ0xYeXA3angzamRZcGU5NWhYLUlTcWVoX0F0eXhsWGE1V3ZOeEFkS2xqU0t1c2hacnAzSTc1UDV6TkxiMm56MHNHNHJZeEJtRHJSb21SUzBoa3hlQmM5Q19GVzdhNEwtM3FaT2Z0RlZxRnNxOTQ4akd0US1NeV95eEFUUUV4V3lRWExYUzhKR1k2U2RPMnJJRmFMbG5YRVpHUkFJLVFJZ3ZMcmcwWXg0NV9MT25Ha3l1QUxhcVluaExfSkFlYXM4MkszNzdVUnRkeHMwcTg?oc=5",
+      "source": "NBC Sports",
+      "category": "Motocross",
+      "date": "2026-12-29T18:28:05+00:00",
       "date_kind": "published"
     },
     {
@@ -728,19 +768,19 @@
       "date_kind": "published"
     },
     {
+      "title": "Kresna Group Berjaya! Borong Dua Podium Pertama di Jasinga Grasstrack Open 2026",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNVG9UVG9tSUhhelZQY084SXJZMmtkRHlGZUdZTHRiejBEUGF3VjBnb1cyZk5lRXZtRGo1S3M1VVlmUWFCZ2dFRGQzYmNZbHprWmFVSkpIaDItTGtLdVV1M0tGX3pLRUZacFdTMjl0SGd1dks4eGRkZXZOaFM0RUtJU1lMdlZ4cmM1YUZ4SGpMZUhHckI1VENmSFEyWng0anI0dHJWN3VkOWI1VkFtTE04?oc=5",
+      "source": "Jabaronline",
+      "category": "Motocross",
+      "date": "2026-12-27T23:27:54+00:00",
+      "date_kind": "published"
+    },
+    {
       "title": "Aan Triana: Jasinga Grasstrack Open Jadi Wadah Menempa Atlet Balap Potensial Kabupaten Bogor",
       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOc243emZNWjR5aEdFWHdpSnFCS1B1TDhXQ2RKT2lId1VUdnBuVzJNaGFzX2NhRmFPMEVJZTd1QjdkVmFsaGZ3NFZYQlhOb21HUWxiZmVFYTh4N084UDlza1dJQVZZYVo4UEk4aEdieC1GVU80MEF1bmxYanIzZm1vbTI0UU5DX1FqMExHMjFQeE1UVE1ETUFoOVNWV2hPdmZ1UVlZdTA3eUNkN3c?oc=5",
       "source": "Jabaronline",
       "category": "Motocross",
       "date": "2026-12-27T23:14:24+00:00",
-      "date_kind": "published"
-    },
-    {
-      "title": "Kresna Group Berjaya! Borong Dua Podium Pertama di Jasinga Grasstrack Open 2026",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQbUhmdmNZNjc3dkY5dlpoWEotSG1MTklwV1I1WFJDWFpOOVhoNXRWbDJUcG5JYXlSZGFSdTFFdGNOdno1N2l2MHFEWm90S2RrX24tQ3poeVFyTGVaODVfSEc5R2Y0TnNDdWo1LWhmcE5LUEpQRjRJa3Z5Z0syVmJUQkF6bWpkYzNFWHB0MDJFMlJ3ZlJ1OUNFS1p4YVloeER1N0NKYg?oc=5",
-      "source": "Jabaronline",
-      "category": "Motocross",
-      "date": "2026-12-27T23:09:18+00:00",
       "date_kind": "published"
     },
     {
@@ -921,8 +961,8 @@
     },
     {
       "title": "Honda MotoGP rider Diogo Moreira caught drink driving on Christmas Eve",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOeFBTUnZYdHpJeU5kblVQZDVld0lYUl9XdFgyR05mclpkMWd2UmVqR09zeEs5QnpWYy1Ock1RcDhWUGtwUl9vT01qa2F3YWREME9EMTc4RlpUaS1Tb0pXTTluVEliODVkTmtmd2g4QWZoakxrTHhqUVJyeW5XMzdvY0RRWlhJZF81SHZQR2s2Qjd2RnhDNUxnUlBXTmRHbDN1Rnc?oc=5",
-      "source": "Motorsport.com",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNYi15aExObVVPNUxXNVBVU0tTM3dxR1JEbHRSUGUtdklrcW1yZkZsTlFyQmo3QWZYWVpNd2tYbkh4MTNQcWVVVlRRekEzNkdzS2hSdXhQWFAzanBjU0F2SEhnRTVyTnI4QU5zUmt0SEZmZWxFNmJWZEVQay1PNGtxODlRZ2s3V2NlTlVQOExqMnd0cGM?oc=5",
+      "source": "Yahoo Sports",
       "category": "MotoGP",
       "date": "2026-12-27T11:02:53+00:00",
       "date_kind": "published"
@@ -976,14 +1016,6 @@
       "date_kind": "published"
     },
     {
-      "title": "Punya Banyak Keuntungan, Bezzecchi Dijagokan Juara MotoGP 2027",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOUnE2aW05QXMxMDBBSzM0RnZFem8xMjhkNVhrTWpHblo1b3RmdGdqM0NZM3RKSGVFNmczVXJ1X3lPaGkzUHhMM05TZ0ctNGRTVmF3SW9zckVvdlFwRVItOXBDTnBQTnpUUlVScWh6NlFVTUVKV3AwR2xYNklDc05lZkJBR3NmUkpHcENtTkdwX1NldGtlZTVkSjM1YWRTazlWbXZ0RkVjUzhDN2wtX1NmY1Y0RGRPM2NnY3UxZTZUOFZ0Y3It0gHKAUFVX3lxTE9vc2V3d01Uc2RsTVFDa0Jva0lEWXN3eGdtX0Q3QVJUdTJNRzAtTFlxSmNvNGU1U1ZVbnEwZnpXVmJRZ25HMlRNTlZ0bkxUY3NBRG03b2FYcTBzLTh1SHJuMlBXTFJNZXJWZ1hUQzhFOW05WUJYZlducGtmaG9ESjVSUmZQZXNqbTlJdWg2WFpzM2F0MFJwaWh2blUwTVRSMkx3amZVX2p2eVFwX1JqQzE1ZXI5RTlzNldEWGFLRnZxaEhnX1Myb3VBS1E?oc=5",
-      "source": "CNN Indonesia",
-      "category": "MotoGP",
-      "date": "2026-12-27T09:04:47+00:00",
-      "date_kind": "published"
-    },
-    {
       "title": "Jasinga Grasstrack Open 2026 Berjalan Lancar di Sirkuit Citylam 124 Poling, Tarik Ratusan Starter Lintas Daerah",
       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQQm92amdDeHU3NGw1MUNJSlZfel8tWG4zUi1lUDJiLWh3b1lQRnlGRUpzT3lhc1g0WDdoX3hyQjVIaG45VnY4WGlKTUZRTHZuSy1CeTIxdW5aRVdEbUVObm1RZEtNLXBQcGNlTXFJaHMzazF4S3BWblpObTJFWDdXTmdLdFJxcnNUQkhFeXdBTFk1QkVsNlFGbWgzRlVIM1J5RnJZVUVhTQ?oc=5",
       "source": "Jabaronline",
@@ -992,27 +1024,11 @@
       "date_kind": "published"
     },
     {
-      "title": "Yamaha Jadi Pemasok Tunggal Moto3 2028, Ini Perubahan Besar yang Menanti Honda dan KTM",
-      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQajJydW9HbHBQTHpYRWlSTm15X2NrXzEza3J2alc0Nmo1azR6WWZaR0RmeTNQRUtHSTdXSXRmb09uVXM2RkEzbm1vd0hraExwYXpjNWtKWDNWRkFwSFg3MnVBVkpNbU1VTUp6SllsQzI3VTBSNVBGTTJBOU9UT3VLS3hieDlfb1pUVlBXRjFVcE9TQk5VXzM4YXNSakdpUFhfU3lIX1dzLTZoS21WcTRtVXFJaXNoMmdBd2ZjZkRvY0haWGVDYWh2QkhybzZRUm9PenhVMnhONDlEU3RZRHc?oc=5",
-      "source": "Galamedia News",
-      "category": "MotoGP",
-      "date": "2026-12-27T08:10:00+00:00",
-      "date_kind": "published"
-    },
-    {
       "title": "Road Race Padang Pariaman Jadi Wadah Pembalap Muda, 21 Kelas Dipertandingkan - Sumbardaily.com",
       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPTk42Yi1pZGNCS0FSU09zSDFtclBiWElYSWFncFVxclRNLVhNOFI0a0I1WTJNc1EwY2VJT0VPOTMyRlVUWVB3YkU2aElYYnZZQVpFVFh3Wk05cnA2NERSY3Jzb09VN2ZhZnF1UEtMQ09RM2ZfbktiNC03SDhObFFXWWNxZTNuQnZVOXdpUklRMVZSZmxPSm4xamlYRjB5Z3A4QUc4SG1sQTdwQlB4cWE2eVAza29jUUVuS0p0dmtn0gHDAUFVX3lxTE9iNTFHN19MdjNMTlRTUXJScTg1NTYxUE44Rm1SeVM2WHhxdmxqM2s0MjMtS0RsZllxX1VfNE9EMG9NckJTR2hjS0JjNDFvVzdBZGlLTDdPRF83cHFxZHgyTkJBWklwN2ZXaWE3aWJ3WTVyUm9FQXBqT0R5bDM0b0xqR2EyajVXMEFtTWtvQk1uaVphVzZ4a2V1X1A2bUpBcllqamR6MUhrMXg3TFgwT095cUdoNUFPYjZSUUNCSS1BZC10OA?oc=5",
       "source": "Sumbardaily.com",
       "category": "Road Race",
       "date": "2026-12-27T08:05:00+00:00",
-      "date_kind": "published"
-    },
-    {
-      "title": "Bos Tim Yamaha Sebut Toprak Berpotensi dan Ada Minat Masuk ke MotoGP",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNSkdfMHMyN29LdUplSnVlOEJMRDE2b0NoNGtva1J0WDJvVkZDOWlYQ2hOLWhTbTZGR1prYW91aXdxb1JOQlZhSzJQc0pJcHd0QTJ1Tzk1TG9mWTJLOFpQYmdyU09DYUlDMGwwYk5jem5XOU5PN1pLLV9oY2p6a3pXZ0tSdkJ5SEhBYV80ZXlHR2Y3aURsZXZBUUIwVXcxNE9pZUoyd2tyd01WekhQMjNBeTJsZ285eGg0dE5ISTVmNVA?oc=5",
-      "source": "Jawa Pos",
-      "category": "MotoGP",
-      "date": "2026-12-27T08:00:00+00:00",
       "date_kind": "published"
     },
     {
@@ -1074,7 +1090,7 @@
     {
       "title": "THANK YOU FOR AN UNFORGETTABLE 2026 MXGP SEASON",
       "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5BaWpuVi1fWjRJYUtQbUpUalcxNmJCb1EzNTE2b1pDRHRBR1hYZGMzQU9zWVVxVE5WZkY2VnBJMmtwOEdnSVQ3VGMxcDRxNFpRRWJHZzFoa2M4UU9Dakh1SHpCT3g0Q2M3bUNubnBvMVBoZW92?oc=5",
-      "source": "MXGP",
+      "source": "Home | MXGP",
       "category": "Motocross",
       "date": "2026-12-26T19:48:18+00:00",
       "date_kind": "published"
@@ -1101,14 +1117,6 @@
       "source": "Tribrata News Aceh Selatan",
       "category": "Motocross",
       "date": "2026-12-26T17:10:29+00:00",
-      "date_kind": "published"
-    },
-    {
-      "title": "82 Crosser Adu Nyali di Grasstrack Open Kapolres Cup 2026, Ribuan Penonton Padati Sirkuit Cemara Indah",
-      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPRDA5cXNpQ2dRSWZDdVFWeVY2MTUzbXlaa3hMN2pfUzJwajVJOW03cDdNaGJhd0pEeEduT2J6SXBSclVOaFhvSDZtMW14a0tfTEdvSEM5a3FpMklyN1h4dnExRTVXS0JBNW42WGtqdE5VM2d3b1Q0R3VhR0R6WjNFMXBuMllwRGFtWTRQaEw4cTBzT0hjQU9XVEwwQUxKdWUwdVVvMlVVRDdPaUUtQzZ6MTlTTWNkaV9oV0F0X0s5UV9wNTExTS1vVDdJNi1DZW5BVS1MeHZBeUtULVk?oc=5",
-      "source": "Laras News",
-      "category": "Motocross",
-      "date": "2026-12-26T14:31:13+00:00",
       "date_kind": "published"
     },
     {
@@ -2035,14 +2043,6 @@
       "title": "Jadwal Peluncuran Tim WorldSBK 2027 Terungkap, BMW Jadi yang Terakhir Perkenalkan Motor",
       "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPMXA4TXJQTktrSDQ5Yi03S1oydHhLZFI0bmpLMjJXODVlN0R2QzlvTk5LRllDaDQ1cjFqeHBTUmw3OXNiTEZHVzFwbDBWOFI0LWZ2eC1yY3lSa1p0Wk5ZM3NtU2hoMDMtVEQ0VFZMY1RPNUNxTHQyVzlKb3o2dVU5YUVFNURlaGhMVjh3czdSU0lpVWFFWWQycjdKRXJmdlFGQzJkSmFjUy1IR0FTTXpUUmUydFRrQU9QYXNScEZCUDJBSG00WHk5eDNvNzdfQndLX1UzanNaQdIB3AFBVV95cUxOLWtNV2pCVE12R0ZCUHlWOE5nTFgyTjFDRWd4b3Q3RXJfX0xmQk1SR0xjWE5XZGQteWNhdVd5S0tNcTQyM01oVFhGQmpnS3llRFUzamVoRkFxb0ZzVWlzd0ZfODNuNlVfZk1BaG1JWFNXNUljMmJqcWh3YWp6RXZZWXZxRDlhZ0dNbkNrbjdEN19QaTBUUUdyd3lNa3A3dGlETWZxOFl4aEpmeXI1ZWNUUlJRREE3ZEZpbk9CeDVNSTY1OGhHMnZVc0VvaXd4cjB4dEtxMVBVV0g4dmFf?oc=5",
       "source": "Pontianak Post",
-      "category": "WorldSBK",
-      "date": "2026-12-17T08:00:00+00:00",
-      "date_kind": "published"
-    },
-    {
-      "title": "Bulega Tidak Menutup Kemungkinan untuk Kembali ke WorldSBK",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQVUhCekhDZmJHYU16ZE9pRHFMbG9OOHJMR0lDaERONjA5NWpDVEYzb1Y0WG9HWE1ZQVNnQ21FWElYbURuV0hIMDhRa1IxQWdEWll3aEVVbElhZjBCd09WUUpvSFl5c0ozbHRZWWZaZTAwbFM5ZXVOcjAtRTJ3b3NyYVdJUFFpcXdFbnJaM0t1SVFwT0VnaE92b1VMREtWR0dGN1ViUHB3?oc=5",
-      "source": "Crash.net",
       "category": "WorldSBK",
       "date": "2026-12-17T08:00:00+00:00",
       "date_kind": "published"
