@@ -1,8 +1,51 @@
 {
-  "updated_at": "2026-12-31T22:53:22.435332+00:00",
-  "source_errors": [],
+  "updated_at": "2027-01-01T03:31:29.337644+00:00",
+  "source_errors": [
+    "MotoGP",
+    "Enduro & Rally"
+  ],
   "provider_status": {},
   "items": [
+    {
+      "title": "Hasil Lomba VSC Road Race Old and New Year 2026-2027 Yogyakarta",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOZ004eTJxaTg0SUVGUXVLT3k0RWpma0pmXzBhenhKQm9PNDU5RURJaWJPVElFTWgyX3FwUEx6dFFNUlc0LUJXV1N1Z0MxaXBxbTdDLUdST1dQaWFJT1JKS3hQRjd1eGExS09XT2ZEYnJsLXBUWTkyYmU3TTZVbi1XMW5yUzhVWEVmMDZ3?oc=5",
+      "source": "Otoinfo.id",
+      "category": "Road Race",
+      "date": "2027-01-01T02:28:03+00:00",
+      "date_kind": "published"
+    },
+    {
+      "title": "Motocross 4-Tak Triumph TF 450-X 2027, Mesin dan Transmisi Disempurnakan",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1qenIxLVZxa1J0b2pVQkR2ektjcDJHbnJINy1ZSWpGWC1Ic1ZYUnc2SVZTci0wcHo5MHcxWGpWX2s4R2tMY25MakxGeDZibWVUd0NSakFHaklkeGxxcnh3VUJlZ1dpQTFZd0NhemFSSDVWaGhJY1UwYVo5enQyNGM?oc=5",
+      "source": "RiderTua.com",
+      "category": "Motocross",
+      "date": "2027-01-01T01:50:30+00:00",
+      "date_kind": "published"
+    },
+    {
+      "title": "Marc Marquez Pensiun, Bagnaia Jadi Pembalap dengan Gelar Terbanyak di Grid MotoGP 2027",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNZzVVSDVTaWl1eHlKV1pBaHQ1Y1FLcF9nQV9pRTRDUHpaT2QzdVJfUXFUTXlkZmVTMGlrTXRpSnpsZG54dF9xMTRIS195N1hsdzdNNlhxblR4amY1RVh2S0FaSExaY0FDN1F2U2hfMDdEZHhEdUNwMUhYaW1VSTlkdFg4N0FYcXlaaW9oUTZJYS01ZWY3S202eWJ1WWE2UXJ4UDRmVXRvUUNTb3FOc29ST096U3dMMGRTNFQ3LUtqONIBvwFBVV95cUxNZzVVSDVTaWl1eHlKV1pBaHQ1Y1FLcF9nQV9pRTRDUHpaT2QzdVJfUXFUTXlkZmVTMGlrTXRpSnpsZG54dF9xMTRIS195N1hsdzdNNlhxblR4amY1RVh2S0FaSExaY0FDN1F2U2hfMDdEZHhEdUNwMUhYaW1VSTlkdFg4N0FYcXlaaW9oUTZJYS01ZWY3S202eWJ1WWE2UXJ4UDRmVXRvUUNTb3FOc29ST096U3dMMGRTNFQ3LUtqOA?oc=5",
+      "source": "RiauNews.com",
+      "category": "MotoGP",
+      "date": "2027-01-01T01:41:25+00:00",
+      "date_kind": "published"
+    },
+    {
+      "title": "Bulega Is Gone. Our 2027 WorldSBK Title Pick Finished 245 Points Clear of Third",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOaVhSZHoyNV9JNGY4UERqY2tIM3ZMUGdqeER0ODB6cHZHTFBvaS1rUTZQbEM4ZXVMWEVjY0w3WU1pQVJ1bmVMTXJDR3diSlFtbW5ueGpoMVNGSVpvek9heDN3dTYtQ3FCTVN0MFFrWkVmZk16d3g0aFE0NHM5ZmVvVmh5SXZIeW1XSm04aVlsY1VGQQ?oc=5",
+      "source": "Yahoo Sports",
+      "category": "WorldSBK",
+      "date": "2026-12-31T22:45:00+00:00",
+      "date_kind": "published"
+    },
+    {
+      "title": "Marc Marquez Ingin Jauhkan Anak Dari MotoGP Demi Hindari Tekanan Nama Keluarga",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1pSTF5OWNrdkEzanpUR0o0RmV2QkZVM2JrODIwVDRENEpsQUF2ZmNjbkRodlR2c1FBLUFyMlowd1JSbTJJdUE1OTRmbG1BVDRMQ21yWjNGS2hpMGZLZFptdTJ3LXVJanlOSE5KR2Fzc2Z3M0pLTnVBZ1hqSEVKUzg?oc=5",
+      "source": "gadget.qoo10.co.id",
+      "category": "MotoGP",
+      "date": "2026-12-31T22:43:53+00:00",
+      "date_kind": "published"
+    },
     {
       "title": "Pilotos de motocross y supercross · página 201 · ONBOARD RESULTS",
       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE4tQzZRSFdJUmRHVkZpWnVCUTBJS29qWkMzOUVoSGlSX1RPMFI3b0MxVHhLNjVDdkhhS1M1aG5Ia19LZVp6dHNuaDdweVloQUxxNTFBd1EwSHZmZ1NVRkNJbw?oc=5",
@@ -25,6 +68,14 @@
       "source": "Dailyhunt",
       "category": "Motocross",
       "date": "2026-12-31T21:51:33+00:00",
+      "date_kind": "published"
+    },
+    {
+      "title": "Ben Watson chiude l'MXGP 2026 al 18° posto: 151 punti e il settimo a Lommel",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPMW5ITzF2WlAySk1iWXlyQi1iRWdrb201TXRTRG5lSEhQdnRwRHlPZGhxQWY2VFJTQUd6cWRwYUhpM2Q3eGJHMjhmQmlYRlVXWF9Cdm5lUDVialFocTVjRmdhSTR2WjJ6QkRSOG55OUh1dFJCRXdVUm9Fb3I0Q1dnSXkwNTczTTF4Z3RLTkwzZWNHb0dkYUMxdEhJV3FEQQ?oc=5",
+      "source": "Motorcycle Sports",
+      "category": "Motocross",
+      "date": "2026-12-31T21:00:00+00:00",
       "date_kind": "published"
     },
     {
@@ -636,6 +687,14 @@
       "date_kind": "published"
     },
     {
+      "title": "Valentino Rossi's team in spotlight as CFMoto eyes MotoGP entry",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNMGE2eE9VZkp5eVF5QU5FdDYzSGhmTFZ6WmE5eXh5SHdjZFZxYl9UTEFidS1sUFdOTU14TTNTeHppLUtGM0N5Wl9aSlhxZmZfWXJ0dUxGZ09lYWNpVnhaZTVOOWYyQkxKcWM5SDJ6QjNqaW55OEQyUk5Xd1hZcUN6ekdmSUhxVGx4bzhnV2laVGJkWGdRV3A5STdEMA?oc=5",
+      "source": "Yahoo Sports",
+      "category": "MotoGP",
+      "date": "2026-12-29T19:25:00+00:00",
+      "date_kind": "published"
+    },
+    {
       "title": "Pensiun dari MotoGP, Marc Marquez Jadi Pelatih Arco Yamaha",
       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOUU1ZVXdRdjhSNi02aVRjN0x5QldzaTJhT0t4RXgxdWNHY3VxaDZzMEFqUE1EcHY1dE5TenVTdE9ieHRicDZYSXdpUG1XeTFLaTlDT21Bc1lYbDFZQ2NLZWRHbDZqemRuLTk1VHZ0eEtTNGdaU09XYWg4SGVYbkVPQ2ozWmQ0TWw0bGhhRTM0OGc5UzdnQkhISUxxQnlSQQ?oc=5",
       "source": "ValoraNews.com",
@@ -793,30 +852,6 @@
       "source": "Galamedia News",
       "category": "MotoGP",
       "date": "2026-12-29T11:13:15+00:00",
-      "date_kind": "published"
-    },
-    {
-      "title": "Manuel Gonzalez dan Bulega Jadi Kandidat Kuat Rookie Terbaik MotoGP 2027",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPYVptYk94RGJRUTc4bkRIUXpiZEFJemtURGJIZlN1T3VUN0padnQ2ZjNMSnhfSUtYdFp5Tk42OU4zZjVUTU95YzNYakpyVlUzY2VYQU9mNEphQzJLakZtZjdhcDQ2akVGTWtvT3luUHBjcWFmLTlCWjEwSEwxMFZRekNZT192djV2M3NvMkVhNDBpOTVTTURSQnpBQldPMXlVN1I1cmdmVGx1TDBH0gGyAUFVX3lxTFBfS1JnTXJ5Uk9tTlI3VEJqY1pFNjM1SHBPdGljV09tVmIyVWdRYzlLVk52LTBKNlVfTUJIZThlWC1RSkJLeVFVcWZnenYyZ29UVXNPX0MzdHhHak9icU9RSmtSc2QzMm4tVWdZYnhDeHAwQVpmdmVIcnJITVd5NmFYYlM4WG56dnE4elJCRFdfOGhrTjgxck0wbTM4WUxJZUdqZVh3ZTZtWndXbEZYMlJCZEE?oc=5",
-      "source": "Liga Olahraga",
-      "category": "MotoGP",
-      "date": "2026-12-29T09:50:21+00:00",
-      "date_kind": "published"
-    },
-    {
-      "title": "Motor MotoGP 850cc Baru “Lebih Seru, Kamu Bisa Membuat Perbedaan”",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNOWpXT2IxVVBGVnFLaDJpWG5CU181S09qY1R3T1ZUZFpVSmx0SHBuZXNmZlVfTEpPYWlnU1VfaHRobGRaeGt6SzJCdkZLaXlnR3l3M3pNN2ZTTGFZOUJYUlRkX3llWE9NQ3NhRTkyZlBQOEtQS1hNaTRNdTZxcjI3dnNrejYwbnRBOFVyZ2F1bUU1VXVzbWM5Qzc1TkJpcnNRZVBFc05KTTFWMVZBeGc5eVZ3?oc=5",
-      "source": "Crash.net",
-      "category": "MotoGP",
-      "date": "2026-12-29T09:30:19+00:00",
-      "date_kind": "published"
-    },
-    {
-      "title": "Kalahkan Marquez dan Rossi, Alex Rins Mengenang Kemenangannya di MotoGP",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOTklVS0tKcTRrblhJNzdfTHlyYzdiN01vSUhDeXhQZ1hwcGpqd3RLc05SOGQ0bFNtaTNmUF9ESTdIaVNNYVZaM0E5M0pENzhuMXZ1Vk9LRm1DdzdaMDlWMThPbC0yVEdieVUxQzdRVWlKbDlfRG9LNlpnanF1S0EwRFBZX1lQNmd4WmFWcFhmS0xaNWdERFR2Q050Y0dxV1dGaUNoYUFLVlpPX19QcnVfQWt1QXVlaHdSR3NyRWZVVQ?oc=5",
-      "source": "Crash.net",
-      "category": "MotoGP",
-      "date": "2026-12-29T09:26:21+00:00",
       "date_kind": "published"
     },
     {
@@ -1084,27 +1119,11 @@
       "date_kind": "published"
     },
     {
-      "title": "MXGP 2027: Who Can Beat Herlings? Ducati at a Turning Point, Adamo Dreams Big",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOZGdNQzh4ZHo2LXVDMGhtUGtlUjQ2Vm9WMUI3YkxFd2lNLTNsTzF1d1pPYTdPQjloUnk5M01ESWFCTlltX0pIa0RVLW84anQzRE9adGkyWUFVZ1M5ODdYV1VHRDlxSzgySjNoM05EMGtiTFlNNl9qTVlpcjJabElBemw2V3JYYjktazQ0SDdiejdGSHp6RGo1dUl1RHVaaTNrN2JrMzFSQnp3SllKXzVURmVzS0Vhdw?oc=5",
-      "source": "Corsedimoto",
-      "category": "Motocross",
-      "date": "2026-12-28T09:55:00+00:00",
-      "date_kind": "published"
-    },
-    {
       "title": "Paser Cup Race Diminta Jadi Wadah Pembinaan Atlet Balap Motor Berprestasi",
       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPc2ZNNzQ0eWkyTkk4dDhRX0tuaHhmaV9zVmZ4MnR1S0dVckVlS2ZlUm1LcnJNYTlBZWpmR1VaYWVXWDlKZTRqMmlFOXRqRWRRa1dvVlNwRlc1UVhGemE4TzRVRC01a3c1T3VXbUFZcUlpam5rS1Atb0JlX2xlc2x5dmFzdEFXR2lGQnVBOWRFbGd1UjlCekRkTmhHbmI?oc=5",
       "source": "RADAR MEDIA",
       "category": "Balap lainnya",
       "date": "2026-12-28T08:23:31+00:00",
-      "date_kind": "published"
-    },
-    {
-      "title": "Win Tickets to Monster Energy AMA Supercross",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQRmpwdFB5U05WMmdDYmpmQjNLLTFsRURMV0paRTV5eXJRQzJlTHFheXNmWnB0VWd1WU51VHpXM3FoWTdFa3ZOdDJXQkY0NTFmTlNNSGE0a1Zmb1Jrbm93amRwY0NBbjRUWHVkVUx5TDdISUxrcDQ0elFjVmx0TENGMGhKc05VZ3l5?oc=5",
-      "source": "ROCK 105.3",
-      "category": "Motocross",
-      "date": "2026-12-28T08:17:44+00:00",
       "date_kind": "published"
     },
     {
@@ -1396,17 +1415,17 @@
       "date_kind": "published"
     },
     {
-      "title": "Road Race Padang Pariaman 2026 Diikuti 21 Kelas, Bupati Ingatkan Pembalap Utamakan Keselamatan",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOU2NiSnZMT0hjZjRvejZURE9XLWhBaHdLcGhaNk1RNzBlWWZkNXN0SlEwNzd6Y3lPNVI5LXZEdTdBbFRaWFpnRHBlRUxqdGVwM3lEX3pWM1NTQUhXWnJiYWdkU1gzV0pPc201LVpYb05WQ2lya0hYZEd5NzlaVzBtSDBUcEtUMnRHU0g4dmFMaEhVSWU0VGF1aVo3QmxtNlRQamlGemh5RXFYM1VsSTc1djNZU09mMkZNaEFDUl9HaGY5djZUR0JScGdyMWk?oc=5",
-      "source": "Kongkrit.com",
+      "title": "Road Race Padang Pariaman 2026 Pertandingkan 21 Kelas, Bupati Ingatkan Keselamatan",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOU05QZWV5dmUyMUVRVUY1VXRCX1gzZWdSOHdkLXh3NktCbEZqQzBCenRDS1ViZ2owd3ExQklRaGFWcF92RWtpSzlSUURFV2Q5SEI0NXB3akQxNnRJRWlCZFRRRDlUcDBGZXcxWDB4dU5mdmllN05zaHlvUVd5U0luemQ3bkk4emRZdWRVSlJ6dmNUR0VMVGNqNVFwaF9LMXcyU0VSb2MyaEI4akU2MXg4U1dxOFl1cFRydlhEbTJB?oc=5",
+      "source": "ValoraNews.com",
       "category": "Road Race",
       "date": "2026-12-26T11:00:00+00:00",
       "date_kind": "published"
     },
     {
-      "title": "Road Race Padang Pariaman 2026 Pertandingkan 21 Kelas, Bupati Ingatkan Keselamatan",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOU05QZWV5dmUyMUVRVUY1VXRCX1gzZWdSOHdkLXh3NktCbEZqQzBCenRDS1ViZ2owd3ExQklRaGFWcF92RWtpSzlSUURFV2Q5SEI0NXB3akQxNnRJRWlCZFRRRDlUcDBGZXcxWDB4dU5mdmllN05zaHlvUVd5U0luemQ3bkk4emRZdWRVSlJ6dmNUR0VMVGNqNVFwaF9LMXcyU0VSb2MyaEI4akU2MXg4U1dxOFl1cFRydlhEbTJB?oc=5",
-      "source": "ValoraNews.com",
+      "title": "Road Race Padang Pariaman 2026 Diikuti 21 Kelas, Bupati Ingatkan Pembalap Utamakan Keselamatan",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOU2NiSnZMT0hjZjRvejZURE9XLWhBaHdLcGhaNk1RNzBlWWZkNXN0SlEwNzd6Y3lPNVI5LXZEdTdBbFRaWFpnRHBlRUxqdGVwM3lEX3pWM1NTQUhXWnJiYWdkU1gzV0pPc201LVpYb05WQ2lya0hYZEd5NzlaVzBtSDBUcEtUMnRHU0g4dmFMaEhVSWU0VGF1aVo3QmxtNlRQamlGemh5RXFYM1VsSTc1djNZU09mMkZNaEFDUl9HaGY5djZUR0JScGdyMWk?oc=5",
+      "source": "Kongkrit.com",
       "category": "Road Race",
       "date": "2026-12-26T11:00:00+00:00",
       "date_kind": "published"
@@ -1900,14 +1919,6 @@
       "date_kind": "published"
     },
     {
-      "title": "Watch WorldSBK's most dramatic crashes of 2026",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxObEVucVQwUlJ2S0xaYWx3T2RCVFNUaER4YnpyQ2R5ZTlsRkhhMDNDaWVleHBiSlJhXzRVSVVOY0RpQ09MZzVmOFprck0tVnJFbG95RnVSbndHRjdtaVZaU2IycnI0WWozRWoxYWxqU2d2U2VRWFlQeWw0MVg4TVo4aW9ROXlvU1p0QUxCS2xRQjFZSU04QmQ4bg?oc=5",
-      "source": "WorldSBK",
-      "category": "WorldSBK",
-      "date": "2026-12-21T08:00:00+00:00",
-      "date_kind": "published"
-    },
-    {
       "title": "Tekan Balap Liar di Bondowoso, IMI dan Yonif 514 Gelar Road Race Diikuti Peserta dari Berbagai Kota",
       "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPNDFrRGVXRnFBc2pKTVVZZXVrcFd6T054MkRXVXd5WThDNGI5MFcwYndjczY5cElkRGZnbDJ3ZGdFVkN5WFlDS25jaXVGUXZLaTl2bm96dG52MHBmVjVNQ3VwaTY2NlVuWnozMEMwM29kMlZwUmczVUF3UjZCQWM2OTRjSWUzTjhFQWx6aGhLTEVqVDNkYkw0OFlXbGpFRnFJdmIzMHVKZExxVFR2dnFBWkVYaDZrLVNldmZFbmFxQWtfVXRhVmljbEtLRXdwT0pEWXpnLXVscw?oc=5",
       "source": "Tribunjatim.com",
@@ -2217,14 +2228,6 @@
       "source": "Vietnam.vn",
       "category": "Balap lainnya",
       "date": "2026-12-15T14:03:59+00:00",
-      "date_kind": "published"
-    },
-    {
-      "title": "Honda Vario Evo 160 Jadi Primadona di Pro Motorsport Road Race Palembang",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPT1ZCVm1QWFdUdnp4QUxlay1BUDdsX2NXSXhWSF94ZFVKbUxtUGhhdzlyMGQ1TW1zVEpNOU5VZXlEanZ2ZHdtZnBONmtKRXZFczdITWlhLWVCTzhxNGlaVmYzVDdGQ2dHdEFpc096T0UzMkY2WFphdk9NUk5zdXRoNnpWeGs2cGVTV2xoaV9SQUlmNnlBd1N0Tzcwd0V0X0ZsZkU4c016R1JZdWoxYmc?oc=5",
-      "source": "KR Sumsel",
-      "category": "Road Race",
-      "date": "2026-12-15T11:27:34+00:00",
       "date_kind": "published"
     },
     {
