@@ -1,12 +1,116 @@
 {
-  "updated_at": "2027-01-01T20:09:38.948407+00:00",
+  "updated_at": "2027-01-02T01:22:02.874520+00:00",
   "source_errors": [
     "GDELT"
   ],
   "provider_status": {
-    "gdelt_retry_after": "2027-01-01T22:09:24.928763+00:00"
+    "gdelt_retry_after": "2027-01-02T03:21:48.641609+00:00"
   },
   "items": [
+    {
+      "title": "​BSRT Grasstrack Kasui Way Kanan Siap Geber 9–10 Januari 2027",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPbU1OVEl5ekxTbWhRRGd2S3JwbGVDdE4tWEVIOGJtRnk1QXlUQWdFbjNGbkUzSnRteVctaHh4My1pNHpzNVFoaDBHX2xvVTFWSWkzVkJDTmtiazhCSmM3Wld3UENpQmJEWUZta2ZtVW4wWTEzaXBaOVotTURPekhmUXg2RTlZQnlTRktVSUk0RVlEaWdnOVhBNmQwQ1FtaTR4UTRDN2tVWnBodURVaFlqbXB3?oc=5",
+      "source": "Teropong Indonesia News",
+      "category": "Motocross",
+      "date": "2027-01-02T01:13:31+00:00",
+      "date_kind": "published"
+    },
+    {
+      "title": "MotoGP Mandalika Bisa Jadi Penentu Gelar Juara Dunia 2027",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQWlZ1aDh6NWdWeXBrTFRNdy1ud0loTTNxNUhFZ1JLVUJ5RTBFVjJ1OWdDRlBfaVBsb2pEZjlPZmVVRTFoUFdSZVQyaWVJbnpLeHItVlg5eGU4NGliS0gxVmVOQzVFUW9PaXg3dEcwX2xBOWVpeWRjQm9UNUxRSmMwanF2dnBXLWNxSTRHSXUwLXdmRjhfQkkzQTUwelZiakRoS1lTMmc3MnRVNFNvbmRZV1JtNmtjTXROb0dXeUhQY9IBxAFBVV95cUxOQVp2Ni1Xc3ZsLVI3VmdYUVJDN01iMWZMeXB3d1RiSHZydTRreFZ5RDZGWUZUM2pvTmtDd2hjbjhySUFZRkt0M08zSzhXSWJFS3M0MDctREp2Vm44UTFTTjNmZVJqRzZBWWxFSjBLeUtBUk5WM2ZGY3ZQMGlPYncyY2luZWlnV21JMXV2X3JIa0VhT0VGOFVocGZnOVRidUNCN2dvWXh1UFBobFF5clBUQnhEc0NVVHhMRm1KLVYtcDRCYVha?oc=5",
+      "source": "CNN Indonesia",
+      "category": "MotoGP",
+      "date": "2027-01-02T00:55:44+00:00",
+      "date_kind": "published"
+    },
+    {
+      "title": "Link Update Drag Bike 201m Sunmori 7.5, Apa yang Baru di Tanjakan Bromo dan HP RAM Kecil?",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNMjNJcEZZYlhUXzlsUEpQWGZhWkppWlp0SWNxNExXTW5obG5PVGdxUlFrdExjR2VyblBiX1QzRGZTNXhSbTBiY0w1cF9mcVJjUzFXS0VDRzVLcnRaWU96YXpWMlk1Z0I1VExRZHZwWEFiV0hGd0g1Q1l5SHkxZ2w5UnBlQWw0STBOc0FQUDI2d25LSkJNR0NHUUVWcTZqZDFzNWhXYmtkNVIwTXd5ZWs1eFBuelppWjJ1V3EyQVMyb3dOMm5FWGZXN2Z4UlZZakVQR2FKU2R2SzBFb00?oc=5",
+      "source": "Berita DIY",
+      "category": "Drag Bike",
+      "date": "2027-01-02T00:40:00+00:00",
+      "date_kind": "published"
+    },
+    {
+      "title": "Honda issues formal warning to MotoGP rider Diogo Moreira over drink driving incident",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOOF90Ujc4WGdtSnZINHNLUHZJRW1TWUZ3bjlzNmRjSmJINW1YeUtRb1F3ZDV0dVk5RkhOZkVDTkcxSE5uNUsxOVNRZWtpMHd1a1B6Sm5RX3dQaWYteFAxcG55ejNFR2NBSXJlRVhKbkdGS1VQQkpzVU5jaXhKRTVQang1MjZpU0JRdDd3NmlyTDZhdjc3NHd2dkllVGRJbGZreDdPWTRXR2dTRXJYdnZwUzRKOHJlaDlNNnNSa2g5Z0hHbjdVVkIzaGhNS2V2c0E?oc=5",
+      "source": "Motorsport.com",
+      "category": "MotoGP",
+      "date": "2027-01-01T21:24:09+00:00",
+      "date_kind": "published"
+    },
+    {
+      "title": "Mattia Rato 2026 WorldSBK season review: 26th",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE54OFd0OFhNZlRFWmlEVHIxaDk0QkxpaHhpalU0dkU5dXY3LTBiRl9Ka25RZTZMV1h1eTR3Ukt6VlRaeE1sWmdVRXdNRWtUU1JXS2hyTTMtaGRFVTJCSEJnWkhEUUh3dlJYRWRwTFU5OVdTLUZOWU1MVkJHcVpOSmM?oc=5",
+      "source": "Motorcycle Sports",
+      "category": "WorldSBK",
+      "date": "2027-01-01T21:10:00+00:00",
+      "date_kind": "published"
+    },
+    {
+      "title": "Mattia Rato chiude il WorldSBK 2026 al 26° posto con 3 punti da rookie",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNR1VSQUw1cS1oeDlvY2w3clpVeENja1dwYXRxRk5reUxudUhybUZCa1NtQjBYc0VQY2RnNnBqMVhzQjk5V2s3eXlVZENGaHQ5eHRWMlNyVFE0UGttV3lTZnV6c0pWSFZtZExpenVTU2pLdDJOa0FURWdnc19QNkU0R0FNTXp5Qjl5bzlOdmE4THpQRUk4ZTRGWUdhYzl6N2V2RU1BZFBwazk?oc=5",
+      "source": "Motorcycle Sports",
+      "category": "WorldSBK",
+      "date": "2027-01-01T21:10:00+00:00",
+      "date_kind": "published"
+    },
+    {
+      "title": "Mattia Rato schließt seine WorldSBK-Debütsaison 2026 mit drei Punkten und Platz 26 ab",
+      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNUmVlbVpHclQ2ZkFFSDg0VGp6aUhUR1MwaE9iRmQ2aEp3V2pFWGMyRElXVWZ3WGU4WUVaUkowNzBDOVJ5emg3Zzd4NGtueWRSMy04RFlTbmpfbXpmU09PX1UtQk9vR2lDUzVydmhNLXpzTWJWS0VyZVpSckd1ZE5STGpPcGJTMm5nUGlyX05fMkQ5YjB4eHNOMzZMbm9RU1R0RzJhZ1dRZHJHMFlpZzBLMTJGUk5QSTBncDZaZHk1M0tjbnhEelhmRXdMbGRKY2xOQ2VwTk9zb3ZCNXAwQ2xpWkdtcVVTQm5fQkpv?oc=5",
+      "source": "Motorcycle Sports",
+      "category": "WorldSBK",
+      "date": "2027-01-01T21:10:00+00:00",
+      "date_kind": "published"
+    },
+    {
+      "title": "Mattia Rato, bilan 2026 en WorldSBK : 26e, trois points et cinq arrivées à moins de deux dixièmes",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQZDk3enl4eFp2Snlxa2lqcUI4ME1TY21vXzAzMjhOYlllVXRtRExCbC1HUFJKZ2FOWFN5Z1BfTVk0bzRMTEpOTnV4WTFpcC16OGtKUEZWZURCaFZmcmpSaThHU21UN3lDNloyNmQyS2YxNGl5NVNOa3NFOUlQMFRQUkFDeGNtaGRVT0pxaGtZSmg1WVpwQlp1SHVwZFhlUQ?oc=5",
+      "source": "Motorcycle Sports",
+      "category": "WorldSBK",
+      "date": "2027-01-01T21:10:00+00:00",
+      "date_kind": "published"
+    },
+    {
+      "title": "Jeremy Seewer 2026 MXGP season review: 17th",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1VeWljNFdnN05kSzhwbWQ0MWFjTDFjZzVWaUZ3Wm10ZXl5YVhCWVVSRGdlQ0JnU1RVM180a0QwUWR4enFkLWVtbVllRUNGU2t5RlVQQlkxalV4ejVzSVRmSXNIYWxOUGkySS02bXlvSHFJTXlPWW8taWhuX2c?oc=5",
+      "source": "Motorcycle Sports",
+      "category": "Motocross",
+      "date": "2027-01-01T21:00:00+00:00",
+      "date_kind": "published"
+    },
+    {
+      "title": "Motocross and supercross riders · page 270 · ONBOARD RESULTS",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9KMGRPZEhpa0VLYXd3ZFYzZzhoRW1xSTFmMkk2Z3N5dktCMjdCc3E5OHZzR3BpajVDbzVUUTdoUEFkVi1MVHJJU1JLd25aVWl1MDlVOGpIa3ZXVVR6aXc?oc=5",
+      "source": "MX1Onboard.com",
+      "category": "Motocross",
+      "date": "2027-01-01T20:43:02+00:00",
+      "date_kind": "published"
+    },
+    {
+      "title": "Pilotos de motocross y supercross · página 270 · ONBOARD RESULTS",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5UTDk1N1dhNXhUVlZkblhiSVhfQjA0Sk1tbllqV09BbmItX0lLbndycUxVRGdrajk2djV0S0FXdGdDRDJpRFVWQURseHI3SXlyVWlqYktWakJ3VlFPMEM4Vg?oc=5",
+      "source": "MX1Onboard.com",
+      "category": "Motocross",
+      "date": "2027-01-01T20:42:42+00:00",
+      "date_kind": "published"
+    },
+    {
+      "title": "Racerhead #1: One Week Until 2027 Supercross and Happy New Year!",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE40VzMwYWZCTWlBU3lVMHpBOGNFdGcxd1QwQ29sbkdteUNqV1NZSW50QjA1R0E2Yy14Nzlra2tQdG9paHUtamtEX1BDM0JsMXBadW5zeVhFdS1zNGc?oc=5",
+      "source": "Racer X",
+      "category": "Motocross",
+      "date": "2027-01-01T20:10:00+00:00",
+      "date_kind": "published"
+    },
+    {
+      "title": "Australian vet arrested over Adelaide MotoGP track bomb plot",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNcjNaSk9jN1N1eER0RHFQVklLRENKVGQ2YWdqNnVHUDlLNzlpbTY5cDloOG1PaWJ6MU5hUzdvQ3hBdVVybEhKX0lCWDVwc3RrUGx6aWlHV1BHZzFyUnQzTnU2TWh5djVZRlE4X0NHRGhjVndWVGgwWlgwMWVPS1BUNXFYTTNzaHJvZjFiQkctX3BXTHRadW54V1llTDRCb3RUdUdSQ0EwTQ?oc=5",
+      "source": "Crash.net",
+      "category": "MotoGP",
+      "date": "2027-01-01T18:54:39+00:00",
+      "date_kind": "published"
+    },
     {
       "title": "Confirmed: Cole Davies Racing 250SX West in 2027 Supercross",
       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxONjlkOWFxRUJHdERZdXNxWk5vcUdYYUJFd3N1MEE0bHBNSEtIdjF0ajkwOG9CaWIwZlZnSHZUY25EYnAydE0xZVRFVnZkQ3RPaUpPME9UdGV4clZTWjV2bjRfaGVxQmZmdXEtWEJpUXFRajZMSkhCdkFtZnRtMXJSQk5yd2V5VmxpZ0ZLM0ZndXlCa3M?oc=5",
@@ -21,6 +125,14 @@
       "source": "GPOne.com",
       "category": "MotoGP",
       "date": "2027-01-01T17:54:05+00:00",
+      "date_kind": "published"
+    },
+    {
+      "title": "MotoGP 2026: Hasil Balapan Paling Ketat dan Kemenangan Paling Telak",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPNHlkemNwMkc3SXR3TnhKaVptdU12ODBDajB3c3YyWHhQN2xRNHplbWNpSHRnR1JVckNsYmRqekhvZUtJOFdLMXFiSVVPOU91Y0pOcXFkWEw3c3U4SzRjZkNKTWw0aWZsSzBuMW9lUURscm1mQ2pLbEQ4LWkxWklBNUZtUGUyNEhkTzd5MUZ1Z3BHbFVadVozT2RPbjBsVHdna1ZRNFRPaU5kbmdULUYtZzNVOFZLelBWaE1J?oc=5",
+      "source": "Crash.net",
+      "category": "MotoGP",
+      "date": "2027-01-01T17:49:05+00:00",
       "date_kind": "published"
     },
     {
@@ -45,6 +157,14 @@
       "source": "Motorcycle Sports",
       "category": "Motocross",
       "date": "2027-01-01T15:21:17+00:00",
+      "date_kind": "published"
+    },
+    {
+      "title": "Kalender MotoGP™ 2027 Resmi Diumumkan",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNMFJUWDYxMFI5LURzakY4czFvcEVEbFVPLWVxNHZ0UXlFSkNndU9OMV9Ya05xMXdRcDN0Ukd0RHd3VVUyblRXbFNoWkotZlZhVmpPcndDWmptc1ZhQ3NySkllUWZtN2MtbnJ4QW90cWdmNG5YWDJVaVNxcGQwTjc2ZmFVb3RzZw?oc=5",
+      "source": "MotoGP",
+      "category": "MotoGP",
+      "date": "2027-01-01T15:02:07+00:00",
       "date_kind": "published"
     },
     {
@@ -256,16 +376,16 @@
       "date_kind": "published"
     },
     {
-      "title": "Ben Watson chiude l'MXGP 2026 al 18° posto: 151 punti e il settimo a Lommel",
-      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOZ0xZMU9qbGJseGlMd3o4RXNGa3llUkVPT293TFlVQU1rU0dyVXhSR3lxbG1fNm5Xc2Nrc2hqMW0zdy1YUEQ1b05CS2lNWlo1d1l5NmRpSDRRQ1B3V1BzRTZpVVVtblFUSzZSRVNJMTN2UkFOTW9iUTFFZi1rMjVGX2Jqai15alhUWDhRS3huYzV6T0doMVJXWmE1YVAtbUpHdnQzb1FBcEdiUF85aXNvbkY5UGtWaV9aWkxERjBqdURoVks0bmxheE9mUDdzMm9uQTVFQnVVNDgwNWM?oc=5",
+      "title": "Ben Watson 2026 MXGP season review: 18th",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE4wdk9VaGlZMm5yUjFmY3VVNEVfc3FqMVBsTkRaMkVPV2t2WWdMNWtEa0docG9KVFdMX0RlODFra3VWZUJ1cTdVeW5mc196bC1nLTUzcXlHU0VDbElOQ2U5cmxiTE5CcGxIS3ZaQVVlUW4wWHQyZFNLTg?oc=5",
       "source": "Motorcycle Sports",
       "category": "Motocross",
       "date": "2026-12-31T21:00:00+00:00",
       "date_kind": "published"
     },
     {
-      "title": "Ben Watson 2026 MXGP season review: 18th",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE4wdk9VaGlZMm5yUjFmY3VVNEVfc3FqMVBsTkRaMkVPV2t2WWdMNWtEa0docG9KVFdMX0RlODFra3VWZUJ1cTdVeW5mc196bC1nLTUzcXlHU0VDbElOQ2U5cmxiTE5CcGxIS3ZaQVVlUW4wWHQyZFNLTg?oc=5",
+      "title": "Ben Watson chiude l'MXGP 2026 al 18° posto: 151 punti e il settimo a Lommel",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOZ0xZMU9qbGJseGlMd3o4RXNGa3llUkVPT293TFlVQU1rU0dyVXhSR3lxbG1fNm5Xc2Nrc2hqMW0zdy1YUEQ1b05CS2lNWlo1d1l5NmRpSDRRQ1B3V1BzRTZpVVVtblFUSzZSRVNJMTN2UkFOTW9iUTFFZi1rMjVGX2Jqai15alhUWDhRS3huYzV6T0doMVJXWmE1YVAtbUpHdnQzb1FBcEdiUF85aXNvbkY5UGtWaV9aWkxERjBqdURoVks0bmxheE9mUDdzMm9uQTVFQnVVNDgwNWM?oc=5",
       "source": "Motorcycle Sports",
       "category": "Motocross",
       "date": "2026-12-31T21:00:00+00:00",
@@ -357,14 +477,6 @@
       "source": "Sumedang Bagus",
       "category": "Motocross",
       "date": "2026-12-31T09:44:48+00:00",
-      "date_kind": "published"
-    },
-    {
-      "title": "Selisih kemenangan balapan MotoGP 2026: Hasil balapan paling ketat dan kemenangan paling telak",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPNHlkemNwMkc3SXR3TnhKaVptdU12ODBDajB3c3YyWHhQN2xRNHplbWNpSHRnR1JVckNsYmRqekhvZUtJOFdLMXFiSVVPOU91Y0pOcXFkWEw3c3U4SzRjZkNKTWw0aWZsSzBuMW9lUURscm1mQ2pLbEQ4LWkxWklBNUZtUGUyNEhkTzd5MUZ1Z3BHbFVadVozT2RPbjBsVHdna1ZRNFRPaU5kbmdULUYtZzNVOFZLelBWaE1J?oc=5",
-      "source": "Crash.net",
-      "category": "MotoGP",
-      "date": "2026-12-31T09:00:00+00:00",
       "date_kind": "published"
     },
     {
@@ -640,22 +752,6 @@
       "date_kind": "published"
     },
     {
-      "title": "Seorang dokter hewan asal Australia ditangkap terkait rencana pengeboman di sirkuit MotoGP Adelaide",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQMDlNcy1seDljZjNPM3N1VlRvb1laQ3VRbXYydG5WbkVfejdSR2J3UXFFdl8zTm1CNVY4QzNUajZzdUFtOXRYemM3SFB5cUloZU5kem1mcm8wTnJidllSc0tLc1hpVDBpVzZRMWtnY2ZmNEZOOUViejEwM1FrTEI1U3U5LThnalVjVk5wb1NsV2lHRjlLc21TcjFxY2RJWC1IS0pjaFZWUXQ0bDk4LTZCMjdZUmRkUFIxMXgwem54TQ?oc=5",
-      "source": "Crash.net",
-      "category": "MotoGP",
-      "date": "2026-12-30T11:36:17+00:00",
-      "date_kind": "published"
-    },
-    {
-      "title": "Australian vet arrested over Adelaide MotoGP track bomb plot",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNcjNaSk9jN1N1eER0RHFQVklLRENKVGQ2YWdqNnVHUDlLNzlpbTY5cDloOG1PaWJ6MU5hUzdvQ3hBdVVybEhKX0lCWDVwc3RrUGx6aWlHV1BHZzFyUnQzTnU2TWh5djVZRlE4X0NHRGhjVndWVGgwWlgwMWVPS1BUNXFYTTNzaHJvZjFiQkctX3BXTHRadW54V1llTDRCb3RUdUdSQ0EwTQ?oc=5",
-      "source": "Crash.net",
-      "category": "MotoGP",
-      "date": "2026-12-30T11:36:17+00:00",
-      "date_kind": "published"
-    },
-    {
       "title": "Canggih! Ducati Desmo450 MX Factory Siap Adu Kecepatan di Ajang Motocross",
       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNQWYwV1lqaGdRZnhWYkpsRDhWRDM0QWRNbEpSSEpLYXBDMXVyNkNoOGJlTzFpSlRYd0NvYmNaN2FOVE1XNkdzcGhIUlpRc3pDYi1INkhsRy0xMUNFdEVRUnhKWkxBaUVKY2dzMGpsZXItMGdPUldUM3piRmV6d3NMZmhXeHZTTWhwQlE1ZktRWDZJN21xaWNNdUFfb1pUd2sxZzlKYl9HTFhXQmxEWGlBS21MNWpFNlBZSHBzetIBuwFBVV95cUxOcndKRGRyeVB5MnRaWXQ1bnBuWS1DNlgxNjQyMHVSN3EwRDUxWkNqcDBTV3ZIMVVqamhwRWJYM2l4R0JuejZpSGxUbzY4M0JKMG5TdkVrVTRtaDlxeGxMZEpyVFg1aTRUdzNHQTNIX25XTGZYd0NtbHVSRjV2ZDhzSi1pWWZMVEs5YWJkMThTZEdTb1NZY0JFOVJsVmNnM0YwVEZvV2ExSVZIU2tMZmRZQm5yTVlGamdCZkk4?oc=5",
       "source": "Motorplus",
@@ -688,22 +784,6 @@
       "date_kind": "published"
     },
     {
-      "title": "Francesco Bagnaia picks Marc Marquez rivalry as his favourite in MotoGP",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPb29VdTNOTjJPLVc5TTFPNjkwU29PUmx4OGl5VWcwNG9FblRhNEJaN3RBMDFaX015SVQzRmRZNnB1ZUZ1TXRZY0x6bTh2eHNyMFZXNUJNTXdVQWhIV3hzdTJFcGFXVUs0Tml1VEZrUm1NbWFqT1lWbVpFWk1EVDgtbHBEM2tuZHlBUTRKMmNLa05JSGp4czZJQy1pWW0zc2RZcm1oVGRLZC1ycmxVZHZPSm1DWXY2UC00M1dtVA?oc=5",
-      "source": "Motorsport.com",
-      "category": "MotoGP",
-      "date": "2026-12-30T11:00:02+00:00",
-      "date_kind": "published"
-    },
-    {
-      "title": "Pensiun dari MotoGP, Marc Marquez Kini Punya Misi Baru Bersama Yamaha",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPazdVY1J2cDJHdE5Za3Z1MlRfRnpVam5uY0R0MGdxelU2MlIxMXRvajFBQThuUVNQWmVOR0lpcDRBUWN5TnpLU1dRYVVHNmpKc1ZvODFvVGpFQ3hWZkhnc05Da3JON2EzUk90alFNajN5UVNMVUNIU2lYT2VLSV9OMlhkTzdwclVpbnRwemc5M3cxcDkxLXkta3FwSGJLV2xLRnVDaG1qa1VtV3JrLTB5cms3UVl0WWPSAbwBQVVfeXFMT2FDR2FkUm5VeWVtSUVjOV9MMnJzdWpCcEhSeDVnU3AzblpIQ0dsMzRpYUs2ak1McTRoZDJjV3poelQ4bmFtTElibVVJdEtwYWVyZEtQTG1HbnlvTVJGYnItNE9mN01ISHVTZGNrSng3T0hTRkV6WU9iSVZwaVdzWHZJRVRYbXBSNVRBSnhTUDBQNkRac1RGS2l3cjN1dDNrcU84SE5ZN0w4Q25RY2VlVXJLcGdXQkFrRF9WWVM?oc=5",
-      "source": "Cepos Online",
-      "category": "MotoGP",
-      "date": "2026-12-30T10:12:45+00:00",
-      "date_kind": "published"
-    },
-    {
       "title": "Rick Elzinga's 2026 MXGP season review: no points on one bike, 88 on the other",
       "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPZFNUTkFKeGtpQXgybGh0T2Z3aTVTOXdRR1dYLTcwdENWME1iWVZ5dTBvdXdWV3JfTU5udlZNRGdIZFZ0Zk54RkhjUWtWZE15OXVVRzFYQ0VQajZXZDMwNGdQejV6Y1dybm5QTDY2cTY2b2EtbEhYb25zRmU5c1dPWldwVFlOUkdqaXVYTktGZTNWcGhvbmM0RGg5VnhwdUliRmdMbEVTNzY4UzAtNFltTTBOeEdoalJPcnV0SGJLaVpNZVlxR0Q4RDF1RmtkYzR2RURtdXNJMnJqLS1vcEUxNnFidWJWdzlISnotWDViUE9mbl9jSFJvZlZrUjFJdw?oc=5",
       "source": "Dailyhunt",
@@ -720,16 +800,16 @@
       "date_kind": "published"
     },
     {
-      "title": "Asep Robot Kembali Kuasai JU Open Kejurda Drag Bike Jabar 2026 Koleksi Gelar Kini Jadi 6!",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOR3FYaVoxQXdGUzFkT1RGdzhSdTlwV1VUeVhXeE5CQ2I2RXBjZ1FZRnpMd1JmZENZLTE2cFIyWHRFdXpnWVB4eVM4RG5SbW5mRTY5U0J6Q1kzWHczc1dRMXV6cEZEcms0SmZkbzM2aG1tdEp3TmJZaEVJbU8xYl9GdFF4THJ5NVRPd29vaEw3bXd3NS12QmtkcnlvQkRNN0NRZ2FFc0l1eC1LMDcteGhwMGs0S2ZKaTNs?oc=5",
+      "title": "Tag: Asep Robot Koleksi 6 JU Open Kejurda Drag Bike Jabar 2026",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPaDMzUmRpb2t4c0hicXZhbnRCOFFKeWp2QTZfYV81cWhyaWxuY3BrNjVZUk9yV1NxLVFYaktNcUhnVnk1VF9sNXRKZjRJbkk0RkpHaGZsbkY4MlRxM2NHM3h2QWFrTnlTdHZGZHFMR0ROYzBObHZtU3NvZElJdERwVFR2LVBIcVBrYU4yV0lYdw?oc=5",
       "source": "BeritaBalap.com",
       "category": "Drag Bike",
       "date": "2026-12-30T08:04:32+00:00",
       "date_kind": "published"
     },
     {
-      "title": "Tag: Asep Robot Koleksi 6 JU Open Kejurda Drag Bike Jabar 2026",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPaDMzUmRpb2t4c0hicXZhbnRCOFFKeWp2QTZfYV81cWhyaWxuY3BrNjVZUk9yV1NxLVFYaktNcUhnVnk1VF9sNXRKZjRJbkk0RkpHaGZsbkY4MlRxM2NHM3h2QWFrTnlTdHZGZHFMR0ROYzBObHZtU3NvZElJdERwVFR2LVBIcVBrYU4yV0lYdw?oc=5",
+      "title": "Asep Robot Kembali Kuasai JU Open Kejurda Drag Bike Jabar 2026 Koleksi Gelar Kini Jadi 6!",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOR3FYaVoxQXdGUzFkT1RGdzhSdTlwV1VUeVhXeE5CQ2I2RXBjZ1FZRnpMd1JmZENZLTE2cFIyWHRFdXpnWVB4eVM4RG5SbW5mRTY5U0J6Q1kzWHczc1dRMXV6cEZEcms0SmZkbzM2aG1tdEp3TmJZaEVJbU8xYl9GdFF4THJ5NVRPd29vaEw3bXd3NS12QmtkcnlvQkRNN0NRZ2FFc0l1eC1LMDcteGhwMGs0S2ZKaTNs?oc=5",
       "source": "BeritaBalap.com",
       "category": "Drag Bike",
       "date": "2026-12-30T08:04:32+00:00",
@@ -1040,14 +1120,6 @@
       "date_kind": "published"
     },
     {
-      "title": "Kevin Brumann 2026 MXGP season review: 27th",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE52cVNWOFBTdVpjY1ExMnRJYVZCXzYwMHNPYXJyMFRGQkUxNzFoREFfb1c1RG9ZM3Y3dzZ2Umloek9icmJ6dGJCVkwyRFVEeEw2U1pYQTRuMEFUNmNZLWJ2RUN0QllUb1ItUTJYWGdvZjBtbFpRbjdhU2ltVEw?oc=5",
-      "source": "Motorcycle Sports",
-      "category": "Motocross",
-      "date": "2026-12-28T23:06:47+00:00",
-      "date_kind": "published"
-    },
-    {
       "title": "Yuki Kunii ohne WorldSBK-Punkt: Debütsaison 2026 mit Honda auf zwei unbekannten Strecken",
       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPcTU2NXM4MHlJeXZKRVQzaG4wR01ZS2tDVkRTQldEMU5yNW5EUkw5U05qbk9YSmFacFVOSUxXeDRURkh2anNEQjhlZVdHaG5yUGkyWEpCczFReFplQm9yMzl1bWt0LXZ3UVRpMlZyY1cwdlp2RU1JSFZoWmlEa1dfbGNSaF9lcUxiNF9GY25UWW9XbFVVQ213SFliS1RLT0tC?oc=5",
       "source": "Motorcycle Sports",
@@ -1064,43 +1136,11 @@
       "date_kind": "published"
     },
     {
-      "title": "Video: 2027 NBC Supercross Preview show",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1SVDhtTXhXVEluYVQybnRXenpPZF9jc0tEaFNpdU5rQW9VT1NjNkdYUzk0MS1tbFIxX09EU3dxckJHQjRCakViV09nRmRlNGhfT2NLb0tmRXpFYWZsLTYyV2NacFlnMjVBdVE?oc=5",
-      "source": "GateDrop.com",
-      "category": "Motocross",
-      "date": "2026-12-28T22:31:32+00:00",
-      "date_kind": "published"
-    },
-    {
       "title": "Ayo Saksikan Pertandingan Drag Bike BMX, Ajang Mencari Bakat Potensi Anak Labuhanbatu",
       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQMkw0aHRjYkV3a1M2eHlKMFVqeTRaQW5NTnBxOFdlQURYNHYtVlVrV0RjUGNzNzdzaEY1MzBqOENucl9lajVYQi1lY1NVeE55V3J1OVFEZG9ManlVT1huVzRFMktnUHEzam9oRVVBN1djenUtSGpGeUJTcnZ3QV95eWlING9WNWdndG05MEZHLUVhejdzck9hRmEwRkREdFZKMUNvNUpwNzdzMkxXbE5XYU9aVFExbmJSNV90ZFRKWQ?oc=5",
       "source": "bidiknasional.com",
       "category": "Drag Bike",
       "date": "2026-12-28T21:51:19+00:00",
-      "date_kind": "published"
-    },
-    {
-      "title": "Adam Sterry's 2026 MXGP season review: 29 points, collected one or two at a time",
-      "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQajdVS3hxSWttdS1CZmFDN1hScHZBMTJyLUtLV3VaNFBqcXZDU0ZWRG9vbEcta2h5YWc4N3dMZXZEalNzVzFGWW1tOEpOa2RYU3hPaUxzeTNnamhTc0JxdHlLZEVpN3JFbEp2cE9PaS1BZXV4TjRqb0dIeHBfTjJiY1Q1TlJad3libGRFRXcyVHlrZG1SRkhSQnpQMmJqdm83ajJGbWZMbEFHcWJqWW5CQzVkV0UyUjFCbVJRMmhyX29CS1I3eTZ3NkNCVE50ZEFsekZCZHFZY0R6WGpONTBMNHIxNzQ2SGQ0LTBJdTdHM1hjQlhIeXU5OHZyc09Qc3d3?oc=5",
-      "source": "Dailyhunt",
-      "category": "Motocross",
-      "date": "2026-12-28T21:51:14+00:00",
-      "date_kind": "published"
-    },
-    {
-      "title": "Jett Lawrence his foot being improved but not perfect ahead of Supercross return",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOQWw4NTlyT3JmUXV6dUdxVm1fVVBCQ0ttMjV2R3kxeDJfUTk4WmJBU21ERVRaUzFGSE5lWUxnU05jTDhKNGlhYm1Ialh2NmJHdUxRa0JlZEpqbDVBbjYtN1BkeDI4N3NOcHhMQ0ItcEQxa0RKMFJEWFV4aGd5dS1meUVVRQ?oc=5",
-      "source": "GateDrop.com",
-      "category": "Motocross",
-      "date": "2026-12-28T21:44:52+00:00",
-      "date_kind": "published"
-    },
-    {
-      "title": "Beta Announces 2027 Liqui Moly Beta Supercross Team",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxObFRoMVZhYkJNS2dqb1piMmlwa0FaNGdJSVlPdUQtU3pPNjhnM054Q2owNE00a2VHSlNFWjVUV3hQR3Q1SEhFbnZlVVlJTkNqT1JXZlJQZ3N2SGlqX0hSb2NVa19MNnNLRUZQc2Zpc3ZUOTlhNGhFYjUxallKTjZWZw?oc=5",
-      "source": "MX1Onboard.com",
-      "category": "Motocross",
-      "date": "2026-12-28T20:23:30+00:00",
       "date_kind": "published"
     },
     {
@@ -1808,30 +1848,6 @@
       "date_kind": "published"
     },
     {
-      "title": "World Superbike Weapon",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9VYUxDSzh1a3RiS1RSYXAyNkIxaGlwSVVyWkx6amQ3dXZJQ0tFRFgzTkpLNHZpTTU5U1dBSmtDV0RZNU1IOXRXR25GSVltZEt0QnM5bTdGaXZ2U09qNVNN?oc=5",
-      "source": "Cycle World",
-      "category": "WorldSBK",
-      "date": "2026-12-22T08:00:00+00:00",
-      "date_kind": "published"
-    },
-    {
-      "title": "Alvaro Bautista quitte le WorldSBK pour le MotoAmerica",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPWklfR0NmZlU1cGc2M054bXJna1ZHUzhPMkhzeUc3YWhWYXppVWVURGRyckdmeTFhNEhpQXRDTGw0RGh4WGlfeWlUazN0ZTNlanFDQmlJRTZ5ZjJnZU5oMTNWS2lXVGZNeXIyT3RoY1d3aHVMVEJydFNMNlFxTVRHQTlUMkdxVzNwOWJLZGlIMzFiNm5YcXdYY3RlVkJKNVZwVXZUeGtiWkRKM193ZkhRdmNIeXl1aHVidWo2NFBIMG1GY0MyQWQ4?oc=5",
-      "source": "Motors Addict",
-      "category": "WorldSBK",
-      "date": "2026-12-22T08:00:00+00:00",
-      "date_kind": "published"
-    },
-    {
-      "title": "Ducati Will Let You Ride Its Factory WorldSBK Panigale V4 R",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOZWF1VVFYcUtiS3lGOTd0d3NlLWZiWTNxc0dBYTZ0cGVKYlBCZkczN25rSEZYbnFxZV9GNnl3Z2lpOTdhSnFEZWlRRGt6LTlib3JGQjlmaTJJbWxfOGpOaWxsRlYxUGVCZVZYdlNEWGY3N3JDcUE4X05mZlhHaHh4T3RFUndNX0FQbHkwQXFtRzZSaGM1?oc=5",
-      "source": "BikeWale",
-      "category": "WorldSBK",
-      "date": "2026-12-22T03:31:14+00:00",
-      "date_kind": "published"
-    },
-    {
       "title": "Turnamen Balap Motor Gubernur Cup Prix di Luwuk Hadirkan Dua Pembalap Wanita Nasional",
       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNZ2c1ZjlNMHZTQ1Z6SlgxQVlILUgwUXZMaHVzMDNVUlp6eThyeDQ0b0dyN3RRWnQ1UVBjMl85bDFuSFh0MmJmTXZ6dU1EZXZwcUh5Tjdkc244eUl1SUtCU1NoangyY2dJY1ppa0RUbkZXVUV5ZlVUc3o1cTRJT2R6ZGVhdFQ2VnZHcDZZOUNPU2VGWUdGeUhHUTNCWl82ckYzV251WlhBU0l5UHBOenN3RHlvU2Q4TGY5REd2R3FmTFg?oc=5",
       "source": "SultengTerkini",
@@ -1861,14 +1877,6 @@
       "source": "Kompas.com",
       "category": "Road Race",
       "date": "2026-12-21T22:21:52+00:00",
-      "date_kind": "published"
-    },
-    {
-      "title": "Bimota KB998 Rimini Elite Nero: You can now bring the World Superbike Championship home to your garage",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQbjJ4OTVRSk1zb3kwVTNXMTVJYjhxZFhsaW9RUmJCWXEyRXNUZU1CV2QtOVlnRk9ZM3E0VlA2RFU0b0JqcURpNWh5R2p3bXU5VXNyMmdIZEQ4aU41ZVlNMDZQQ1UtYnZGd0c5b0JOb2llanFGdF96UW8tSlNWUHlGYnNlWEJtWHVLdzlPbHFzUHY0Ny1kT2g0QW0ySk1nNnM1OEtYSzNlcldmakxUZFRnYmEwclhNNGJpdXVTcDM1aTliMk8zY0NIaHZSSkI0c05adU5FUFdR?oc=5",
-      "source": "Corsedimoto",
-      "category": "WorldSBK",
-      "date": "2026-12-21T17:50:00+00:00",
       "date_kind": "published"
     },
     {
@@ -2021,14 +2029,6 @@
       "source": "tribunjatim-timur.com",
       "category": "Road Race",
       "date": "2026-12-20T12:11:51+00:00",
-      "date_kind": "published"
-    },
-    {
-      "title": "Umi Laila Buka Grand Final Lampung Dragbike Championship 2026, Diikuti 500 Pembalap",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPbXJ1VDhCSGVVSE5mQ01ud1BJY3VNYXpJSlRGMk40YjB6d2RBMXUzU3dSQnlnVmZLZzh3anpocTBfSWx0NlVjU1hwckEzaUZ4aXVWV3haVU9hcTg2Tmt0dURuMDZKYkw3OEozVmhsMEVyWWo2c0JGcFExbHYzdUt1UXdlcENESU9rd1RfTjVmLWJYMWM?oc=5",
-      "source": "Jempolindo.id",
-      "category": "Drag Bike",
-      "date": "2026-12-20T12:01:42+00:00",
       "date_kind": "published"
     },
     {
